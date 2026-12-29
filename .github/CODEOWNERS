@@ -1,0 +1,5 @@
+# Who reviews changes to which packages. The first line is for everything without a line of its own.
+#
+# *                 @your-org/index-maintainers
+# /fm/t/fmt         @someone
+# /overlays/fmt/    @someone

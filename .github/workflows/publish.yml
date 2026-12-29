@@ -1,0 +1,49 @@
+name: publish
+
+# Signs the index and puts it on GitHub Pages, with a website next to it.
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  pages: write
+
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: AKJ7/cortex/setup-cx@v1
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Sign the index and write the website
+        env:
+          CX_INDEX_KEY: ${{ secrets.CX_INDEX_KEY }}
+          URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          mkdir public
+          git archive HEAD | tar -x -C public
+          rm -rf public/.github public/.gitignore public/README.md
+          cx index search public
+          if [ -n "$CX_INDEX_KEY" ]; then
+            (umask 077 && printf '%s\n' "$CX_INDEX_KEY" > "$RUNNER_TEMP/index.key")
+            cx index sign public --key "$RUNNER_TEMP/index.key"
+            rm "$RUNNER_TEMP/index.key"
+          else
+            echo "::warning::the secret CX_INDEX_KEY is not set, so the index is not signed"
+          fi
+          cx index site public public --url "$URL"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,5 @@
+# Made from the entries when the index is published.
+/search.toml
+*.sig
+/public/
+/site/

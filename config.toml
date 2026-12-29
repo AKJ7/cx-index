@@ -1,0 +1,4 @@
+# A cx registry index: https://github.com/AKJ7/cortex
+#
+# Entries with a `url` are downloaded from there; this is where the others' archives would be.
+dl = "archives/{name}-{version}.tar.gz"
