@@ -1,5 +1,8 @@
-# Who reviews changes to which packages. The first line is for everything without a line of its own.
-#
-# *                 @your-org/index-maintainers
+# Who reviews changes to which packages. The first line is for everything without a line of its own; the last
+# line that matches a file counts, so what protects the index itself stays at the end.
+*                 @AKJ7
 # /fm/t/fmt         @someone
 # /overlays/fmt/    @someone
+
+/.github/         @AKJ7
+/config.toml      @AKJ7

@@ -3,3 +3,6 @@
 *.sig
 /public/
 /site/
+
+# Proposals, kept on the maintainer's machine.
+/docs/roadmap/

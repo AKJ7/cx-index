@@ -1,0 +1,14 @@
+name: Request a package
+description: A library or tool the index should have
+labels: [request]
+body:
+  - type: input
+    id: url
+    attributes: { label: Upstream's repository or website }
+    validations: { required: true }
+  - type: input
+    id: vcpkg
+    attributes: { label: Its name in vcpkg or ConanCenter, if it is there }
+  - type: textarea
+    id: notes
+    attributes: { label: Anything special about it, description: "Features you need, or other libraries it depends on" }

@@ -1,40 +1,37 @@
 # A package index for cx
 
-> **Not launched yet.** The index is being set up: it has no packages, and isn't published anywhere.
+> **Not launched yet.** The first packages are being added. The index is used by cx 1.7.0 and newer.
 
 This is the index of [cx](https://github.com/AKJ7/cortex), a package manager and build tool for C and C++.
-
-One file per package (`fm/t/fmt`), with one entry per version: where upstream's archive is, its SHA-256,
-and the CMake options and targets a project needs. `overlays/` has files that are added to an archive.
-
-## Adding a package
+cx uses it without any setup:
 
 ```sh
-cx index import vcpkg <vcpkg>/ports <NAME>       # or: cx index import conan <recipes> <NAME>
-cx index check <NAME>                            # builds it as a user would
+cx add fmt
 ```
 
-Read the entry, take care of its `# TODO:` lines, and open a pull request. It is built on Linux, macOS and
-Windows. A version that is published is never changed, only yanked (`yanked = true`): projects have its
-checksum in their `cx.lock`.
+Its website, with a page per package, is <https://akj7.github.io/cx-index>.
 
-## Updates
+One file per package (`3/f/fmt`), with one entry per version: where upstream's archive is, its SHA-256,
+and the CMake options and targets a project needs. `overlays/` has files that are added to an archive.
+Nothing here is upstream's source code, and nothing is built in advance.
 
-Every night, `.github/workflows/bump.yml` looks for upstream's new releases and opens a pull request for
-each. `.github/CODEOWNERS` says who reviews which package.
+## Adding or fixing a package
 
-## Publishing
+See [CONTRIBUTING.md](CONTRIBUTING.md). To ask for a package, open an issue.
 
-A push to `main` signs the index and publishes it, with its website, on GitHub Pages:
+## What to rely on
 
-1. In the repository's settings, set Pages to deploy from GitHub Actions, and allow Actions to create pull
-   requests.
-2. Make a key with `cx index keygen --out index.key`. Store the file's text as the secret `CX_INDEX_KEY`,
-   keep the file somewhere safe, and give the public key it prints to your users.
+- **Versions don't change.** A published version can be yanked, but not edited or removed, so a `cx.lock`
+  keeps working.
+- **The index is signed,** and cx checks every archive against the checksum in it.
+- **Archives come from upstream.** If a project deletes a release, new machines can't download it. If you
+  can't accept that, commit your dependencies with `cx vendor` or
+  [use a mirror](https://github.com/AKJ7/cortex/blob/master/docs/src/registries.md#mirrors).
+- **Being listed isn't a security review.** Known vulnerabilities are collected in
+  [cx-advisories](https://github.com/AKJ7/cx-advisories), which covers only some packages. A clean
+  `cx audit` doesn't prove that a package is safe.
 
-```toml
-# ~/.config/cx/config.toml
-[registries.default]
-index = "https://<OWNER>.github.io/<REPOSITORY>"
-keys = ["ed25519:..."]
-```
+## Looking after it
+
+[docs/maintaining.md](docs/maintaining.md) describes the workflows and settings, and
+[docs/key.md](docs/key.md) the signing key.

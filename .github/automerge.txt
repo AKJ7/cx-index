@@ -1,0 +1,2 @@
+# Packages whose patch releases merge without a review, one name per line. Their owner asks for it.
+# .github/scripts/automerge.sh has the other conditions.

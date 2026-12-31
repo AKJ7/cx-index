@@ -1,7 +1,8 @@
 name: check
 
-# Builds the versions a change adds, the way a user would. It runs upstream's build scripts, so it has no
-# secrets and can't write to the repository.
+# Checks what a change adds: first the entries themselves, then whether they build the way a user would build
+# them. It runs upstream's build scripts, so it has no secrets and can't write to the repository. Never make it
+# `pull_request_target`.
 on:
   pull_request:
   workflow_dispatch: # bump.yml starts it: a pull request made by a workflow starts none itself
@@ -9,16 +10,86 @@ on:
 permissions:
   contents: read
 
+env:
+  BASE: origin/${{ github.event.repository.default_branch }}
+
 jobs:
-  check:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
+  lint:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
       - uses: AKJ7/cortex/setup-cx@v1
-      - run: cx index check --changed-since origin/${{ github.event.repository.default_branch }}
+      - run: python3 -m unittest discover -s .github/scripts -p '*_test.py'
+      - run: cx index lint --changed-since "$BASE"
+      # One machine per changed package and system, up to six.
+      - id: plan
+        run: |
+          count=$(git diff --name-only "$BASE...HEAD" -- ':(glob)[0-9]/**' ':(glob)??/**' ':(glob)scopes/**' | wc -l)
+          echo "shards=$(python3 -c "import json; print(json.dumps([f'{i + 1}/{min(6, $count)}' for i in range(min(6, $count))]))")" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: lint
+    if: needs.lint.outputs.shards != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.lint.outputs.shards) }}
+        system: [linux, linux-clang, macos, windows]
+        include:
+          # Without the runner image's many development packages, which hide a dependency that an entry forgot.
+          - { system: linux, os: ubuntu-latest, container: "ubuntu:24.04" }
+          - { system: linux-clang, os: ubuntu-latest, container: "ubuntu:24.04", compiler: "clang@22" }
+          - { system: macos, os: macos-latest }
+          - { system: windows, os: windows-latest }
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.container }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - if: matrix.container
+        run: |
+          apt-get update -q
+          apt-get install -qy --no-install-recommends ca-certificates curl g++ git make openssl python3 zstd
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - uses: AKJ7/cortex/setup-cx@v1
+      - if: matrix.compiler
+        run: |
+          mkdir -p ~/.config/cx
+          printf '[toolchain]\ncompiler = "%s"\n' "${{ matrix.compiler }}" >> ~/.config/cx/config.toml
+      - run: cx index check --changed-since "$BASE" --shard "${{ matrix.shard }}" --feature-sets
+
+  # What will use the new versions. A failure is worth a look, but isn't this change's fault alone.
+  dependents:
+    needs: lint
+    if: needs.lint.outputs.shards != '[]'
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - uses: AKJ7/cortex/setup-cx@v1
+      - run: cx index check --changed-since "$BASE" --dependents --profile debug
+
+  # The one job that the rules of `main` ask for, as the others' names depend on the change.
+  check:
+    needs: [lint, build]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          LINT: ${{ needs.lint.result }}
+          BUILD: ${{ needs.build.result }}
+          SHARDS: ${{ needs.lint.outputs.shards }}
+        run: |
+          echo "lint: $LINT, build: $BUILD"
+          [ "$LINT" = success ]
+          [ "$BUILD" = success ] || { [ "$BUILD" = skipped ] && [ "$SHARDS" = '[]' ]; }

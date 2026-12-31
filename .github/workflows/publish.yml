@@ -3,8 +3,8 @@ name: publish
 # Signs the index and puts it on GitHub Pages, with a website next to it.
 on:
   push:
-    branches: [main, master]
-  workflow_dispatch:
+    branches: [main]
+  workflow_dispatch: # results.yml and automerge start it too
 
 permissions:
   contents: read
@@ -17,33 +17,44 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    environment:
+    environment: # has the key, and only `main` can use it
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: AKJ7/cx-advisories
+          path: .advisories
       - uses: AKJ7/cortex/setup-cx@v1
       - id: pages
-        uses: actions/configure-pages@v5
-      - name: Sign the index and write the website
-        env:
-          CX_INDEX_KEY: ${{ secrets.CX_INDEX_KEY }}
-          URL: ${{ steps.pages.outputs.base_url }}
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Collect the index
         run: |
           mkdir public
-          git archive HEAD | tar -x -C public
-          rm -rf public/.github public/.gitignore public/README.md
+          # Only what cx reads: anything else in the repository would be signed and published with it.
+          git ls-files -z -- config.toml ':(glob)overlays/**' ':(glob)[0-9]/**' ':(glob)??/**' ':(glob)scopes/**' |
+            xargs -0 cp --parents -t public
+          # results.yml keeps the build results on a branch of their own.
+          if git fetch --quiet --depth 1 origin results; then git show FETCH_HEAD:checks.toml > public/checks.toml; fi
           cx index search public
-          if [ -n "$CX_INDEX_KEY" ]; then
-            (umask 077 && printf '%s\n' "$CX_INDEX_KEY" > "$RUNNER_TEMP/index.key")
-            cx index sign public --key "$RUNNER_TEMP/index.key"
-            rm "$RUNNER_TEMP/index.key"
-          else
-            echo "::warning::the secret CX_INDEX_KEY is not set, so the index is not signed"
+      - name: Sign the index
+        env:
+          CX_INDEX_KEY: ${{ secrets.CX_INDEX_KEY }}
+        run: |
+          if [ -z "$CX_INDEX_KEY" ]; then
+            echo "::error::the secret CX_INDEX_KEY is not set; cx refuses this index without its signatures"
+            exit 1
           fi
-          cx index site public public --url "$URL"
-      - uses: actions/upload-pages-artifact@v5
+          (umask 077 && printf '%s\n' "$CX_INDEX_KEY" > "$RUNNER_TEMP/index.key")
+          cx index sign public --key "$RUNNER_TEMP/index.key"
+          rm "$RUNNER_TEMP/index.key"
+      - name: Write the website
+        env:
+          URL: ${{ steps.pages.outputs.base_url }}
+        run: cx index site public public --url "$URL" --advisories .advisories --readme
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: public
       - id: deploy
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

@@ -1,0 +1,16 @@
+name: A package doesn't work
+description: It doesn't build, link or include
+labels: [bug]
+body:
+  - type: input
+    id: package
+    attributes: { label: Package and version, placeholder: fmt 12.2.1 }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: System and compiler, placeholder: "Ubuntu 24.04, GCC 13" }
+    validations: { required: true }
+  - type: textarea
+    id: output
+    attributes: { label: Output of `cx build -v`, render: text }
+    validations: { required: true }

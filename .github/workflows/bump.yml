@@ -1,15 +1,25 @@
 name: bump
 
-# Looks for upstream's new releases, and opens a pull request for each package that has one.
+# Looks for upstream's new releases, and opens a pull request for each package that has one. Started by hand, it
+# can add one version of one package, such as a fix for an older major version.
 on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+    inputs:
+      name:
+        description: Only this package
+      version:
+        description: Upstream's version (with a package; the newest without one)
 
 permissions:
   actions: write
   contents: write
+  issues: write
   pull-requests: write
+
+concurrency:
+  group: bump
 
 jobs:
   bump:
@@ -18,33 +28,27 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       MAIN: origin/${{ github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
       - uses: AKJ7/cortex/setup-cx@v1
       # Only entries are written here; check.yml builds them, without this job's permissions.
-      - run: cx index bump --all --no-check || echo "::warning::some packages could not be updated"
-      - name: Open the pull requests
+      - name: Look for releases
+        env:
+          NAME: ${{ inputs.name }}
+          VERSION: ${{ inputs.version }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for file in $(git diff --name-only); do
-            case "$file" in
-              scopes/*) name="${file#scopes/}" ;;
-              *) name="${file##*/}" ;;
-            esac
-            branch="bump/$name"
-            git checkout --quiet -B "$branch" "$MAIN"
-            git add -- "$file"
-            if [ -d "overlays/${name/\//.}" ]; then git add -- "overlays/${name/\//.}"; fi
-            version="$(git diff --cached -- "$file" | sed -n 's/^+version = "\(.*\)"/\1/p' | tail -n 1)"
-            git commit --quiet -m "$name $version"
-            # The same update may be waiting for its review since yesterday.
-            if git rev-parse --quiet --verify "origin/$branch" >/dev/null &&
-              git diff --quiet "origin/$branch" -- "$file"; then continue; fi
-            git push --quiet --force origin "$branch"
-            gh pr create --head "$branch" --title "$name $version" \
-              --body "Upstream released $version. Check that the entry's options and overlay still fit." ||
-              gh pr edit "$branch" --title "$name $version"
-            gh workflow run check.yml --ref "$branch"
-          done
+          log="$RUNNER_TEMP/bump.log"
+          if [ -n "$NAME" ]; then
+            cx index bump --no-check ${VERSION:+--version "$VERSION"} -- "$NAME"
+          else
+            cx index bump --all --no-check 2> "$log" || true
+            cat "$log"
+            bash .github/scripts/report_log.sh bump "Packages that could not be updated" "$log" \
+              "The nightly update tries them again. docs/maintaining.md says what usually helps."
+          fi
+      - name: Open the pull requests
+        run: bash .github/scripts/open_updates.sh
+      - name: Merge the updates that may merge themselves
+        if: github.event_name == 'schedule'
+        run: bash .github/scripts/automerge.sh

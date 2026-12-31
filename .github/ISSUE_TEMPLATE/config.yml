@@ -1,0 +1,7 @@
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/AKJ7/cx-index/security/advisories/new
+    about: A malicious package, or a weakness of the index. Please don't open a public issue.
+  - name: A problem with cx itself
+    url: https://github.com/AKJ7/cortex/issues
+    about: Its commands, not a package

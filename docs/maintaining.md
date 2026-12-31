@@ -1,0 +1,63 @@
+# Maintaining the index
+
+## Workflows
+
+| Workflow | When | What |
+| --- | --- | --- |
+| `check` | pull requests | lints the entries and builds them on every system |
+| `publish` | a push to `main` | signs the index, writes the website, deploys both |
+| `bump` | every night | a pull request per new upstream release |
+| `results` | a merge, and weekly | records where packages build, on the branch `results` |
+| `archives` | weekly | reports archives that changed or are gone |
+
+`bump`, `results` and `archives` each keep issues up to date with what needs a person.
+
+## Settings
+
+`.github/ruleset.json` has the rules for `main`: pull requests only, the job `check` has to pass, no force
+pushes. With one maintainer it asks for no approval, because nobody could give one. Set
+`required_approving_review_count` to 1 and `require_code_owner_review` to true once there are two.
+
+```sh
+gh api -X POST repos/AKJ7/cx-index/rulesets --input .github/ruleset.json
+```
+
+The key belongs into the environment `github-pages`, limited to `main`, and not into the repository's secrets,
+which every branch's workflows can read:
+
+```sh
+gh api -X PUT repos/AKJ7/cx-index/environments/github-pages --input - <<'JSON'
+{"deployment_branch_policy": {"protected_branches": false, "custom_branch_policies": true}}
+JSON
+gh api -X POST repos/AKJ7/cx-index/environments/github-pages/deployment-branch-policies -f name=main
+gh secret set CX_INDEX_KEY --env github-pages < index.key
+gh secret delete CX_INDEX_KEY
+```
+
+## Going live
+
+1. Release cx 1.7.0, and see that the tag `v1` of cortex exists: the workflows use it.
+2. `gh workflow enable publish.yml` and `gh workflow run publish.yml`.
+3. Check it on a machine without a cx configuration, with an empty cache: `cx search fmt`, then `cx add fmt` and
+   `cx build` in a new project.
+4. `gh workflow enable bump.yml`, and remove "Not launched yet" from the README.
+
+The index's URL is in the `cx.lock` of every project that uses it. Moving it needs a redirect from the old one.
+
+## When something is reported
+
+- **A package can't be updated.** Usually upstream changed the form of its tags or archives. Run `bump` by hand
+  with the package's name and the version, or add the entry yourself.
+- **A package doesn't build any more.** If a new compiler broke it, look for a newer release first. Else leave
+  the platform out with `platforms`.
+- **An archive changed.** Compare the two: another compression is harmless, other files are not. Report the
+  latter to upstream. Then yank the version, and add the next one from an uploaded release file.
+- **An archive is gone.** Yank the version if a newer one exists.
+- **A package turns out to be malicious.** Yank every affected version at once, and add an advisory to
+  [cx-advisories](https://github.com/AKJ7/cx-advisories). Only malicious or illegal content is ever deleted.
+
+## Copies of archives
+
+`cx index archives --out <DIR>` keeps every archive as `<DIR>/archives/<sha256>`. Uploaded to an object store and
+named as `archive-mirror` in `config.toml`, cx uses them when upstream fails. GitHub Pages is too small for them
+(1 GB). There is no such store yet; the weekly report shows whether one is worth its cost.
