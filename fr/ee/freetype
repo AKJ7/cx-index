@@ -4,6 +4,7 @@
 version = "2.15.0"
 description = "A library to render fonts."
 license = "FTL OR GPL-2.0-or-later"
+homepage = "https://www.freetype.org/"
 build = "cmake"
 checksum = "sha256:87c7f1f8699b91e89f773f7dcfa505b044e1dae67f62a55d4e29c3afdcac4fb8"
 published = "2026-12-31T18:00:00Z"

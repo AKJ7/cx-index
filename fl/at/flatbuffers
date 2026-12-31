@@ -3,6 +3,7 @@
 version = "26.12.11"
 description = "FlatBuffers is a cross platform serialization library architected for maximum memory efficiency. It allows you to directly access serialized data without parsing/unpacking it first, while still having great forwards/backwards compatibility."
 license = "Apache-2.0"
+homepage = "https://google.github.io/flatbuffers/"
 build = "cmake"
 checksum = "sha256:e08a67d118193cde575ad720f8c153984cfa2309971343cf7196612e689cb301"
 published = "2026-12-31T18:00:00Z"

@@ -2,6 +2,7 @@
 version = "1.0.3"
 description = "OpenGL Mathematics (GLM)"
 license = "MIT"
+homepage = "https://glm.g-truc.net"
 build = "cmake"
 checksum = "sha256:6775e47231a446fd086d660ecc18bcd076531cfedd912fbd66e576b118607001"
 published = "2026-12-31T18:00:00Z"

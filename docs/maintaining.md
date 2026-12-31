@@ -44,6 +44,14 @@ gh secret delete CX_INDEX_KEY
 
 The index's URL is in the `cx.lock` of every project that uses it. Moving it needs a redirect from the old one.
 
+## The website
+
+`cx index site` writes it on every publish. Its search also lists the libraries of Conan, vcpkg and xmake, in a
+section that says nobody here checked them; that list is as old as the last publish (`gh workflow run
+publish.yml` renews it). It isn't signed, and cx never reads it. "Also available in" on a package's page comes
+from its name and website; `.github/same.toml` has those that are called something else there. Publishing warns
+about lines in it that name nothing any more.
+
 ## When something is reported
 
 - **A package can't be updated.** Usually upstream changed the form of its tags or archives. Run `bump` by hand

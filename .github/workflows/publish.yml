@@ -26,6 +26,38 @@ jobs:
         with:
           repository: AKJ7/cx-advisories
           path: .advisories
+      # For the website's search only: read as text, never signed. Without one of them it finds less.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        continue-on-error: true
+        with:
+          repository: conan-io/conan-center-index
+          path: .outside/conan
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /recipes/*/config.yml
+            /recipes/*/*/conanfile.py
+            /recipes/*/*/conandata.yml
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        continue-on-error: true
+        with:
+          repository: microsoft/vcpkg
+          path: .outside/vcpkg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ports/*/vcpkg.json
+            /ports/*/portfile.cmake
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        continue-on-error: true
+        with:
+          repository: xmake-io/xmake-repo
+          path: .outside/xmake
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /packages/*/*/xmake.lua
+            /packages/*/*/*.txt
       - uses: AKJ7/cortex/setup-cx@v1
       - id: pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
@@ -52,7 +84,11 @@ jobs:
       - name: Write the website
         env:
           URL: ${{ steps.pages.outputs.base_url }}
-        run: cx index site public public --url "$URL" --advisories .advisories --readme
+        run: |
+          mkdir -p .outside
+          cp .github/same.toml .outside/
+          cx index site public public --url "$URL" --advisories .advisories --readme \
+            --intro --repository "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" --outside .outside
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: public

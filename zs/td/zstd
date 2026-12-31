@@ -4,6 +4,7 @@
 version = "1.6.0"
 description = "Zstandard - Fast real-time compression algorithm"
 license = "BSD-3-Clause OR GPL-2.0-only"
+homepage = "https://facebook.github.io/zstd/"
 build = "cmake"
 checksum = "sha256:289bb207935e5b4f241239f9832e665fa6b9636c3f87f479e125371e13842b8e"
 published = "2026-12-31T18:00:00Z"

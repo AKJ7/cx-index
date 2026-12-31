@@ -2,6 +2,7 @@
 version = "5.0.1"
 description = "C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms."
 license = "MPL-2.0"
+homepage = "http://eigen.tuxfamily.org"
 build = "cmake"
 checksum = "sha256:e9c326dc8c05cd1e044c71f30f1b2e34a6161a3b6ecf445d56b53ff1669e3dec"
 published = "2026-12-31T18:00:00Z"

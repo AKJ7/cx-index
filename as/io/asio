@@ -3,6 +3,7 @@
 version = "1.38.2"
 description = "Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach."
 license = "BSL-1.0"
+homepage = "https://think-async.com/Asio/"
 build = "cmake"
 checksum = "sha256:9f2648fa483e58a6bf848d970ee0ea650ca19ed7769dfa520ed4f7b8d27af1db"
 published = "2026-12-31T18:00:00Z"

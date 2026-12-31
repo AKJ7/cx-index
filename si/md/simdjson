@@ -3,6 +3,7 @@
 version = "5.6.0"
 description = "An extremely fast JSON library that can parse gigabytes of JSON per second"
 license = "(Apache-2.0 OR MIT) AND BSL-1.0 AND BSD-3-Clause"
+homepage = "https://simdjson.org"
 build = "cmake"
 checksum = "sha256:c06a2f5a9d06affb1e6025203eb0b3fd7312ff7d69ab0cbd784cf1630a7b5c95"
 published = "2026-12-31T18:00:00Z"

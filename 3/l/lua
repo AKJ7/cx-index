@@ -3,6 +3,7 @@
 version = "5.5.1"
 description = "A powerful, fast, lightweight, embeddable scripting language"
 license = "MIT"
+homepage = "https://www.lua.org"
 build = "cmake"
 checksum = "sha256:1c4b4068d67061f2a2231ad2b5422e77acea1487ea9890f6320af614f4373dce"
 published = "2026-12-31T18:00:00Z"

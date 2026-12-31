@@ -2,6 +2,7 @@
 version = "3.5.3"
 description = "TOML config file parser and serializer for modern C++."
 license = "MIT"
+homepage = "https://marzer.github.io/tomlplusplus/"
 build = "cmake"
 checksum = "sha256:0ba539d97d351fb66484f8331ba5225706d4ec7060dfa544738efa2846675919"
 published = "2026-12-31T18:00:00Z"

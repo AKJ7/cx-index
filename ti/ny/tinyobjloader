@@ -3,6 +3,7 @@
 version = "2.0.1"
 description = "Tiny but powerful single file wavefront obj loader"
 license = "MIT"
+homepage = "https://github.com/tinyobjloader/tinyobjloader"
 build = "cmake"
 checksum = "sha256:ef3b16bf969698337a1107e2f1d16c7cf7c50d87b881ccf2721e02f1244fb116"
 published = "2026-12-31T18:00:00Z"

@@ -1,0 +1,51 @@
+# Which packages of Conan, vcpkg and xmake are one of ours under another name or website, for "Also available
+# in" on the website. Most are found without this: they have the same name and the same website or repository.
+#
+# `conan = false` says that a package with the same name is another library.
+
+[args]
+conan = "taywee-args"
+xmake = "taywee_args"
+
+[docopt]
+conan = "docopt.cpp"
+
+[eigen3]
+conan = "eigen"
+xmake = "eigen"
+
+[libpng]
+conan = "libpng"
+xmake = "libpng"
+
+[libuv]
+conan = "libuv"
+
+[libwebp]
+conan = "libwebp"
+
+[ms-gsl]
+xmake = "microsoft-gsl"
+
+[nghttp2]
+conan = "libnghttp2"
+
+[pegtl]
+conan = "taocpp-pegtl"
+
+[robin-map]
+conan = "tsl-robin-map"
+
+[sdl2]
+xmake = "libsdl2"
+
+[string-view-lite]
+conan = "string-view-lite"
+xmake = "string-view-lite"
+
+[tomlplusplus]
+xmake = "toml++"
+
+[utf8proc]
+conan = "utf8proc"
+xmake = "utf8proc"

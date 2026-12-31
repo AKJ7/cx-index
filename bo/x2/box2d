@@ -4,6 +4,7 @@
 version = "3.2.0"
 description = "An open source C++ engine for simulating rigid bodies in 2D"
 license = "MIT"
+homepage = "https://box2d.org"
 build = "cmake"
 checksum = "sha256:ffec747b27a2267016f8d0240d658c82d187fb2271fa0f69fcbe53fbc067180d"
 published = "2026-12-31T18:00:00Z"

@@ -33,6 +33,7 @@ somebody upstream who still looks after them. They don't have to be popular.
 - **Version:** upstream's. If it isn't a semantic version, `upstream-version` has the original.
 - **`description`, `license`, `targets` and `published`** are required. `license` is an SPDX expression.
   `published` is when the version enters this index, not when upstream released it.
+- **`homepage`** is the library's website. Leave it out when that is its repository, which comes from `url`.
 - **`options`** turn off tests, examples, documentation and tools. They don't change what the library does.
 - **Dependencies** are packages of this index. What a library would find on the system by chance is turned off,
   or listed as a dependency. If upstream looks for a listed dependency with a plain `find_package`, CMake finds
@@ -46,7 +47,7 @@ somebody upstream who still looks after them. They don't have to be popular.
 ## Published versions don't change
 
 Projects have a version's checksum in their `cx.lock`. To fix a mistake, set `yanked = true` and add the fix with
-the next version. Only `yanked`, `platforms`, `description`, `license` and `header` can change later.
+the next version. Only `yanked`, `platforms`, `description`, `license`, `homepage` and `header` can change later.
 
 ## When a library doesn't build as it is
 
