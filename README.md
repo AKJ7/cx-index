@@ -21,9 +21,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). To ask for a package, open an issue.
 
 ## What to rely on
 
-- **Versions don't change.** A published version can be yanked, but not edited or removed, so a `cx.lock`
-  keeps working.
-- **The index is signed,** and cx checks every archive against the checksum in it.
+- **Versions don't change.** A published entry can be yanked, but not edited or removed, so a `cx.lock`
+  keeps working. A repair is a new `revision` of it, which you get with `cx update`.
+- **The index is signed,** and cx checks every archive against the checksum in it. cx also refuses old copies of
+  the index, and one that wasn't signed for 14 days.
 - **Archives come from upstream.** If a project deletes a release, new machines can't download it. If you
   can't accept that, commit your dependencies with `cx vendor` or
   [use a mirror](https://github.com/AKJ7/cortex/blob/master/docs/src/registries.md#mirrors).

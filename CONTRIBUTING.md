@@ -46,8 +46,16 @@ somebody upstream who still looks after them. They don't have to be popular.
 
 ## Published versions don't change
 
-Projects have a version's checksum in their `cx.lock`. To fix a mistake, set `yanked = true` and add the fix with
-the next version. Only `yanked`, `platforms`, `description`, `license`, `homepage` and `header` can change later.
+Projects have the entry in their `cx.lock`. Only `yanked`, `platforms`, `description`, `license`, `homepage` and
+`header` can change later. To repair anything else, such as an option, a target or the overlay, run
+
+```sh
+cx index revise <NAME>@<VERSION>
+```
+
+and make the repair in the copy it adds, with a comment that says what was wrong. The copy is the version's next
+`revision`: new projects and `cx update` take it, and the published entry stays as it is. Set `yanked = true` only
+for a version nobody should use any more.
 
 ## When a library doesn't build as it is
 

@@ -28,7 +28,8 @@ cx index keygen --out spare.key      # prints the public key; the file is the se
 Old versions of cx trust it until they are updated, so a new key alone doesn't help.
 
 1. Delete the secret, disable `publish`, and look through the deployments for one that nobody started.
-2. Publish the index again from `main`, signed with the spare key.
+2. Publish the index again from `main`, signed with the spare key. Within a day at most, it is newer than
+   anything the thief signed, and cx goes on with it.
 3. Release a cx without the leaked key.
 4. Announce it, in cortex's release notes and as a security advisory: users have to update cx, and to compare the
    packages they added since the leak with the index's history.

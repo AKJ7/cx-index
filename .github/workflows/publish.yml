@@ -4,6 +4,8 @@ name: publish
 on:
   push:
     branches: [main]
+  schedule: # the signed list of files is only valid for 14 days
+    - cron: "43 4 * * *"
   workflow_dispatch: # results.yml and automerge start it too
 
 permissions:
@@ -79,7 +81,7 @@ jobs:
             exit 1
           fi
           (umask 077 && printf '%s\n' "$CX_INDEX_KEY" > "$RUNNER_TEMP/index.key")
-          cx index sign public --key "$RUNNER_TEMP/index.key"
+          cx index sign public --key "$RUNNER_TEMP/index.key" --valid-for 14d
           rm "$RUNNER_TEMP/index.key"
       - name: Write the website
         env:

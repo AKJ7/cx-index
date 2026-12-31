@@ -5,10 +5,15 @@
 | Workflow | When | What |
 | --- | --- | --- |
 | `check` | pull requests | lints the entries and builds them on every system |
-| `publish` | a push to `main` | signs the index, writes the website, deploys both |
+| `publish` | a push to `main`, and every day | signs the index, writes the website, deploys both |
 | `bump` | every night | a pull request per new upstream release |
 | `results` | a merge, and weekly | records where packages build, on the branch `results` |
 | `archives` | weekly | reports archives that changed or are gone |
+
+The signature is only valid for 14 days, so `publish` has to run at least that often: after that, cx refuses to
+add or update packages from the index, and only what a `cx.lock` has still builds. GitHub turns schedules off in a
+repository without commits for 60 days. If that happens, `gh workflow enable publish.yml` and
+`gh workflow run publish.yml`.
 
 `bump`, `results` and `archives` each keep issues up to date with what needs a person.
 
@@ -56,10 +61,11 @@ about lines in it that name nothing any more.
 
 - **A package can't be updated.** Usually upstream changed the form of its tags or archives. Run `bump` by hand
   with the package's name and the version, or add the entry yourself.
-- **A package doesn't build any more.** If a new compiler broke it, look for a newer release first. Else leave
-  the platform out with `platforms`.
+- **An entry is wrong.** `cx index revise` and a repair in the copy; see CONTRIBUTING.md.
+- **A package doesn't build any more.** If a new compiler broke it, look for a newer release first, or repair it
+  with a new revision. Else leave the platform out with `platforms`.
 - **An archive changed.** Compare the two: another compression is harmless, other files are not. Report the
-  latter to upstream. Then yank the version, and add the next one from an uploaded release file.
+  latter to upstream. Then add a revision with the new checksum, or one that uses an uploaded release file.
 - **An archive is gone.** Yank the version if a newer one exists.
 - **A package turns out to be malicious.** Yank every affected version at once, and add an advisory to
   [cx-advisories](https://github.com/AKJ7/cx-advisories). Only malicious or illegal content is ever deleted.
