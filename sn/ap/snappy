@@ -1,0 +1,13 @@
+# vcpkg also has rtti as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.2.2"
+description = "A fast compressor/decompressor."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:90f74bc1fbf78a6c56b3c4a082a05103b3a56bb17bca1a27e052ea11723292dc"
+published = "2026-12-31T18:00:00Z"
+targets = ["snappy"]
+url = "https://github.com/google/snappy/archive/1.2.2.tar.gz"
+header = "snappy.h"
+options = { SNAPPY_BUILD_BENCHMARKS = "OFF", SNAPPY_BUILD_TESTS = "OFF", SNAPPY_INSTALL = "OFF" }

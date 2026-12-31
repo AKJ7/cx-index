@@ -1,0 +1,13 @@
+# vcpkg also has diagnostics as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.12.0"
+description = "JSON for Modern C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:4b92eb0c06d10683f7447ce9406cb97cd4b453be18d7279320f7b2f025c10187"
+published = "2026-12-31T18:00:00Z"
+targets = ["nlohmann_json::nlohmann_json"]
+url = "https://github.com/nlohmann/json/archive/v3.12.0.tar.gz"
+header = "nlohmann/json.hpp"
+options = { JSON_BuildTests = "OFF", JSON_Install = "ON", JSON_MultipleHeaders = "ON" }

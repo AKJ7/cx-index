@@ -1,0 +1,10 @@
+[[version]]
+version = "3.3.1"
+description = "A lightweight C++ option parser library, supporting the standard GNU style syntax for options"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3bfc70542c521d4b55a46429d808178916a579b28d048bd8c727ee76c39e2072"
+published = "2026-12-31T18:00:00Z"
+targets = ["cxxopts::cxxopts"]
+url = "https://github.com/jarro2783/cxxopts/archive/v3.3.1.tar.gz"
+options = { CXXOPTS_BUILD_EXAMPLES = "OFF", CXXOPTS_BUILD_TESTS = "OFF", CXXOPTS_CMAKE_DIR = "share/cxxopts", CXXOPTS_ENABLE_WARNINGS = "OFF" }

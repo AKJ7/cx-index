@@ -1,0 +1,12 @@
+# vcpkg also has thread-safe-assertions as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.16.1"
+description = "A modern, C++-native, test framework for unit-tests, TDD and BDD."
+license = "BSL-1.0 AND BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:d16bd1b8b2364918bd472cb216394acb93bde6784890df0d91bccfb3f28d777d"
+published = "2026-12-31T18:00:00Z"
+targets = ["Catch2::Catch2WithMain"]
+url = "https://github.com/catchorg/Catch2/archive/v3.16.1.tar.gz"
+options = { CATCH_INSTALL_DOCS = "OFF", CMAKE_CXX_STANDARD = "17" }

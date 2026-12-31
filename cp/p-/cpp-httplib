@@ -1,0 +1,13 @@
+# vcpkg also has brotli, openssl, zlib, zstd as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.73.0"
+description = "A single file C++11 header-only HTTP/HTTPS server and client library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:edb729bc92a6df6ccc803fca25177a051cc3263397a8e234d12ca1520651da69"
+published = "2026-12-31T18:00:00Z"
+targets = ["httplib::httplib"]
+url = "https://github.com/yhirose/cpp-httplib/archive/v0.73.0.tar.gz"
+header = "httplib.h"
+options = { HTTPLIB_BUILD_MODULES = "OFF", HTTPLIB_COMPILE = "OFF", HTTPLIB_REQUIRE_MBEDTLS = "OFF", HTTPLIB_REQUIRE_WOLFSSL = "OFF", HTTPLIB_TEST = "OFF", HTTPLIB_USE_BROTLI_IF_AVAILABLE = "OFF", HTTPLIB_USE_MBEDTLS_IF_AVAILABLE = "OFF", HTTPLIB_USE_OPENSSL_IF_AVAILABLE = "OFF", HTTPLIB_USE_WOLFSSL_IF_AVAILABLE = "OFF", HTTPLIB_USE_ZLIB_IF_AVAILABLE = "OFF", HTTPLIB_USE_ZSTD_IF_AVAILABLE = "OFF" }

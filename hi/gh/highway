@@ -1,0 +1,12 @@
+# vcpkg also has contrib as features; they are not offered here.
+[[version]]
+version = "1.4.0"
+description = "Performance-portable, length-agnostic SIMD with runtime dispatch"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:e72241ac9524bb653ae52ced768b508045d4438726a303f10181a38f764a453c"
+published = "2026-12-31T18:00:00Z"
+targets = ["hwy"]
+url = "https://github.com/google/highway/archive/1.4.0.tar.gz"
+header = "hwy/highway.h"
+options = { HWY_ENABLE_CONTRIB = "OFF", HWY_ENABLE_EXAMPLES = "OFF", HWY_ENABLE_INSTALL = "OFF", HWY_ENABLE_TESTS = "OFF" }

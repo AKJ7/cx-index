@@ -1,0 +1,9 @@
+[[version]]
+version = "1.0.7"
+description = "A single-producer, single-consumer lock-free queue"
+license = "BSD-2-Clause AND Zlib"
+build = "cmake"
+checksum = "sha256:532224ed052bcd5f4c6be0ed9bb2b8c88dfe7e26e3eb4dd9335303b059df6691"
+published = "2026-12-31T18:00:00Z"
+targets = ["readerwriterqueue"]
+url = "https://github.com/cameron314/readerwriterqueue/archive/v1.0.7.tar.gz"

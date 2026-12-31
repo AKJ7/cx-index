@@ -1,0 +1,11 @@
+[[version]]
+version = "3.11.0"
+description = "A Compile time PCRE (almost) compatible regular expression matcher"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:7d4b30d0bdd8864a47cceb2ab8e7c4d1846f0ec62383f8c45122435d32f19530"
+published = "2026-12-31T18:00:00Z"
+targets = ["ctre::ctre"]
+url = "https://github.com/hanickadot/compile-time-regular-expressions/archive/v3.11.0.tar.gz"
+header = "ctre.hpp"
+options = { CTRE_BUILD_PACKAGE = "OFF", CTRE_BUILD_TESTS = "OFF" }

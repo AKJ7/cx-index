@@ -1,0 +1,13 @@
+[[version]]
+version = "3.6.1"
+description = "A compile-time, header-only, dimensional-analysis and unit-conversion library for C++23 with no dependencies."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e65f61448dddd655d6449cf995566fe79407425e55dd3818cc44e1d8a6b1d63c"
+published = "2026-12-31T18:00:00Z"
+language = "c++"
+standard = 20
+targets = ["units::units"]
+url = "https://github.com/nholthaus/units/archive/v3.6.1.tar.gz"
+header = "units.h"
+options = { UNITS_BUILD_EXAMPLES = "OFF", UNITS_BUILD_TESTS = "OFF" }

@@ -1,0 +1,12 @@
+# vcpkg also has gsl-span, system-gen as features; they are not offered here.
+[[version]]
+version = "1.2.3"
+description = "A C++17 cross-platform implementation for UUIDs"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:b1176597e789531c38481acbbed2a6894ad419aab0979c10410d59eb0ebf40d3"
+published = "2026-12-31T18:00:00Z"
+targets = ["stduuid"]
+url = "https://github.com/mariusbancila/stduuid/archive/v1.2.3.tar.gz"
+header = "uuid.h"
+options = { UUID_BUILD_TESTS = "OFF", UUID_ENABLE_INSTALL = "ON" }

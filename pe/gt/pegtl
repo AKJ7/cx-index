@@ -1,0 +1,11 @@
+[[version]]
+version = "3.2.8"
+description = "The Parsing Expression Grammar Template Library (PEGTL) is a zero-dependency C++ header-only parser combinator library for creating parsers according to a Parsing Expression Grammar (PEG)."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:319e8238daebc3a163f60c88c78922a8012772076fdd64a8dafaf5619cd64773"
+published = "2026-12-31T18:00:00Z"
+targets = ["taocpp::pegtl"]
+url = "https://github.com/taocpp/pegtl/archive/3.2.8.tar.gz"
+header = "tao/pegtl.hpp"
+options = { PEGTL_BUILD_EXAMPLES = "OFF", PEGTL_BUILD_TESTS = "OFF", PEGTL_INSTALL_CMAKE_DIR = "share/pegtl/cmake", PEGTL_INSTALL_DOC_DIR = "share/pegtl" }

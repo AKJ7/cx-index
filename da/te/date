@@ -1,0 +1,11 @@
+# vcpkg also has remote-api as features; they are not offered here.
+[[version]]
+version = "3.0.6"
+description = "A date and time library based on the C++17 <chrono> header"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:19f393877190e346ecbded5df4bbbb9bbfcc5aa57008becafeaacf5ea32d210b"
+published = "2026-12-31T18:00:00Z"
+targets = ["date::date"]
+url = "https://github.com/HowardHinnant/date/archive/v3.0.6.tar.gz"
+header = "date/date.h"

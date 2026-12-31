@@ -1,0 +1,13 @@
+# vcpkg also has brotli, bzip2, error-strings, png, subpixel-rendering, zlib as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.15.0"
+description = "A library to render fonts."
+license = "FTL OR GPL-2.0-or-later"
+build = "cmake"
+checksum = "sha256:87c7f1f8699b91e89f773f7dcfa505b044e1dae67f62a55d4e29c3afdcac4fb8"
+published = "2026-12-31T18:00:00Z"
+targets = ["freetype"]
+url = "https://gitlab.freedesktop.org//freetype/freetype/-/archive/VER-2-15-0/freetype-VER-2-15-0.tar.gz"
+header = "ft2build.h"
+options = { FT_DISABLE_BROTLI = "ON", FT_DISABLE_BZIP2 = "ON", FT_DISABLE_HARFBUZZ = "ON", FT_DISABLE_PNG = "ON", FT_DISABLE_ZLIB = "ON" }

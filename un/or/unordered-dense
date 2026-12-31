@@ -1,0 +1,10 @@
+[[version]]
+version = "5.5.0"
+description = "A fast & densely stored hashmap and hashset"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:12ce4229a1efd4cac2c542ad85c3d67b611bfdbdee7a66be289ca688d94d734f"
+published = "2026-12-31T18:00:00Z"
+targets = ["unordered_dense::unordered_dense"]
+url = "https://github.com/martinus/unordered_dense/archive/v5.5.0.tar.gz"
+header = "ankerl/unordered_dense.h"

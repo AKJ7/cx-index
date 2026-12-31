@@ -1,0 +1,17 @@
+# vcpkg also has apng, tools as features; they are not offered here.
+[[version]]
+version = "1.6.59"
+description = "libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files"
+license = "libpng-2.0"
+build = "cmake"
+checksum = "sha256:2540302a1844ad2b2b501977abecfa850f265f97b78f065a712ab4074a89f5b5"
+published = "2026-12-31T18:00:00Z"
+targets = ["PNG::PNG"]
+url = "https://github.com/pnggroup/libpng/archive/v1.6.59.tar.gz"
+header = "png.h"
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:94b46af2181205148034fb882ae9ffa24b3f15c69b38cf5e22b24c3b18d80c33"

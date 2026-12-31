@@ -1,0 +1,13 @@
+# vcpkg also has crc32c, snappy, zstd as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2026.3.11"
+upstream-version = "2026-03-11"
+description = "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:ae7117a5180fe263d10d77ec03b8109aaf93af8541615ff1361ef120c0506e9f"
+published = "2026-12-31T18:00:00Z"
+targets = ["leveldb"]
+url = "https://github.com/google/leveldb/archive/7ee830d02b623e8ffe0b95d59a74db1e58da04c5.tar.gz"
+options = { LEVELDB_BUILD_BENCHMARKS = "OFF", LEVELDB_BUILD_TESTS = "OFF" }

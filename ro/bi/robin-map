@@ -1,0 +1,10 @@
+[[version]]
+version = "1.4.1"
+description = "A C++ implementation of a fast hash map and hash set using robin hood hashing"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0e3f53a377fdcdc5f9fed7a4c0d4f99e82bbb64175233bd13427fef9a771f4a1"
+published = "2026-12-31T18:00:00Z"
+targets = ["tsl::robin_map"]
+url = "https://github.com/Tessil/robin-map/archive/v1.4.1.tar.gz"
+header = "tsl/robin_map.h"

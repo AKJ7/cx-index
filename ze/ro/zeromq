@@ -1,0 +1,13 @@
+# vcpkg also has curve, draft, sodium, websockets, websockets-secure as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.3.5"
+description = "The ZeroMQ lightweight messaging kernel is a library which extends the standard socket interfaces with features traditionally provided by specialised messaging middleware products"
+license = "MPL-2.0"
+build = "cmake"
+checksum = "sha256:6c972d1e6a91a0ecd79c3236f04cf0126f2f4dfbbad407d72b4606a7ba93f9c6"
+published = "2026-12-31T18:00:00Z"
+targets = ["libzmq-static"]
+url = "https://github.com/zeromq/libzmq/archive/v4.3.5.tar.gz"
+header = "zmq.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", ENABLE_CURVE = "OFF", WITH_DOCS = "OFF", WITH_LIBBSD = "OFF", WITH_LIBSODIUM = "OFF" }

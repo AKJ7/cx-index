@@ -1,0 +1,11 @@
+# vcpkg also has deprecated, exceptions, threads, utf8-validation as features; they are not offered here.
+[[version]]
+version = "5.6.0"
+description = "An extremely fast JSON library that can parse gigabytes of JSON per second"
+license = "(Apache-2.0 OR MIT) AND BSL-1.0 AND BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:c06a2f5a9d06affb1e6025203eb0b3fd7312ff7d69ab0cbd784cf1630a7b5c95"
+published = "2026-12-31T18:00:00Z"
+targets = ["simdjson::simdjson"]
+url = "https://github.com/simdjson/simdjson/archive/v5.6.0.tar.gz"
+options = { SIMDJSON_DEVELOPER_MODE = "OFF", SIMDJSON_DEVELOPMENT_CHECKS = "OFF", SIMDJSON_SANITIZE = "OFF", SIMDJSON_SANITIZE_THREADS = "OFF", SIMDJSON_SANITIZE_UNDEFINED = "OFF", SIMDJSON_VERBOSE_LOGGING = "OFF" }

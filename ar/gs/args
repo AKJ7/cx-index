@@ -1,0 +1,10 @@
+[[version]]
+version = "6.6.1"
+description = "A simple header-only C++ argument parser library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:61cdbb13f55493e6ffe07018c86b17f9ff68a5c1059eb15f4f079e04429915ff"
+published = "2026-12-31T18:00:00Z"
+targets = ["taywee::args"]
+url = "https://github.com/Taywee/args/archive/6.6.1.tar.gz"
+options = { ARGS_BUILD_EXAMPLE = "OFF", ARGS_BUILD_UNITTESTS = "OFF" }

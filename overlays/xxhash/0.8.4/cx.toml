@@ -1,0 +1,7 @@
+# One C file: a cx package is simpler than upstream's CMake, which is in a subdirectory.
+[package]
+name = "xxhash"
+version = "0.8.4"
+language = "c"
+standard = 99
+license = "BSD-2-Clause"

@@ -1,0 +1,12 @@
+[[version]]
+version = "1.4.363"
+upstream-version = "1.4.363.0"
+description = "Machine-readable files for the SPIR-V Registry"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:5b3a0d099f5c7649e29c0938476c462e71d66ad89a0bde42fa1ba3eb476956c9"
+published = "2026-12-31T18:00:00Z"
+targets = ["SPIRV-Headers::SPIRV-Headers"]
+url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/vulkan-sdk-1.4.363.0.tar.gz"
+header = "spirv/unified1/spirv.h"
+options = { SPIRV_HEADERS_ENABLE_TESTS = "OFF" }

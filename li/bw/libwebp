@@ -1,0 +1,13 @@
+# vcpkg also has all, anim, cwebp, dwebp, extras, gif2webp, img2webp, info, libwebpmux, mux, nearlossless, simd, swap16bitcsp, unicode, vwebp, vwebp-sdl as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.6.0"
+description = "WebP codec: library to encode and decode images in WebP format"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:93a852c2b3efafee3723efd4636de855b46f9fe1efddd607e1f42f60fc8f2136"
+published = "2026-12-31T18:00:00Z"
+targets = ["webp", "webpdemux", "libwebpmux"]
+url = "https://github.com/webmproject/libwebp/archive/v1.6.0.tar.gz"
+header = "webp/decode.h"
+options = { WEBP_BUILD_ANIM_UTILS = "OFF", WEBP_BUILD_CWEBP = "OFF", WEBP_BUILD_DWEBP = "OFF", WEBP_BUILD_EXTRAS = "OFF", WEBP_BUILD_GIF2WEBP = "OFF", WEBP_BUILD_IMG2WEBP = "OFF", WEBP_BUILD_LIBWEBPMUX = "ON", WEBP_BUILD_VWEBP = "OFF", WEBP_BUILD_WEBPINFO = "OFF", WEBP_BUILD_WEBPMUX = "OFF" }

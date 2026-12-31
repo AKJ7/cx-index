@@ -1,0 +1,13 @@
+# vcpkg supports it on: !uwp & !android
+[[version]]
+version = "2025.4.14"
+upstream-version = "2025-04-14"
+description = "A beautiful stack trace pretty printer for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:f2e14c3bd12584053ee187ad690e4a85769749601eb282f0417d36d165c9cf74"
+published = "2026-12-31T18:00:00Z"
+targets = ["Backward::Interface"]
+url = "https://github.com/bombela/backward-cpp/archive/0bfd0a07a61551413ccd2ab9a9099af3bad40681.tar.gz"
+header = "backward.hpp"
+options = { BACKWARD_TESTS = "OFF" }

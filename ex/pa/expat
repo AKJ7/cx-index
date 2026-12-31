@@ -1,0 +1,14 @@
+[[version]]
+version = "2.11.0"
+description = "XML parser library written in C"
+license = "MIT AND CC0-1.0"
+build = "cmake"
+checksum = "sha256:4b85df712560046e50a272887c0d558ad0c58528dd49fd40cae3630993d4e813"
+published = "2026-12-31T18:00:00Z"
+targets = ["expat"]
+url = "https://github.com/libexpat/libexpat/archive/R_2_11_0.tar.gz"
+header = "expat.h"
+options = { EXPAT_BUILD_DOCS = "OFF", EXPAT_BUILD_EXAMPLES = "OFF", EXPAT_BUILD_TESTS = "OFF", EXPAT_BUILD_TOOLS = "OFF", EXPAT_SHARED_LIBS = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:9d33d628fe8e50fa4b98a8daccee900f1068c8e1881795ce674233adec17921f"

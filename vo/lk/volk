@@ -1,0 +1,15 @@
+[[version]]
+version = "1.4.363"
+upstream-version = "1.4.363.0"
+description = "Meta loader for Vulkan API."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:1547d8d74395d4048fb3f4a6313da56db626e89b55db238d0d7e8944c8a645f3"
+published = "2026-12-31T18:00:00Z"
+targets = ["volk::volk", "volk::volk_headers"]
+url = "https://github.com/zeux/volk/archive/vulkan-sdk-1.4.363.0.tar.gz"
+options = { VOLK_INSTALL = "ON" }
+
+[version.dependencies]
+vulkan-headers = ">=1.4.363"
+

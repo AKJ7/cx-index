@@ -1,0 +1,11 @@
+[[version]]
+version = "0.10.0"
+description = "Header-only C++17 library provides static reflection for enums, work with any enum type without any macro or boilerplate code."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:931ff9bc24e6e0712d524692dc95943b2679048be7e1732b9637134f6f2a58c1"
+published = "2026-12-31T18:00:00Z"
+targets = ["magic_enum::magic_enum"]
+url = "https://github.com/Neargye/magic_enum/archive/v0.10.0.tar.gz"
+header = "magic_enum/magic_enum.hpp"
+options = { MAGIC_ENUM_OPT_BUILD_EXAMPLES = "OFF", MAGIC_ENUM_OPT_BUILD_TESTS = "OFF", MAGIC_ENUM_OPT_INSTALL = "ON" }

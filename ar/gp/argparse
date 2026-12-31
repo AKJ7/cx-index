@@ -1,0 +1,11 @@
+[[version]]
+version = "3.2.0"
+upstream-version = "3.2"
+description = "Argument parser for modern C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:9dcb3d8ce0a41b2a48ac8baa54b51a9f1b6a2c52dd374e28cc713bab0568ec98"
+published = "2026-12-31T18:00:00Z"
+targets = ["argparse::argparse"]
+url = "https://github.com/p-ranav/argparse/archive/v3.2.tar.gz"
+options = { ARGPARSE_BUILD_TESTS = "OFF" }

@@ -1,0 +1,15 @@
+[[version]]
+version = "2026.12.8"
+upstream-version = "2026-12-08"
+description = "RE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python. It is a C++ library."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:6e566099b4c039ad6854df3cf8bc19899ddb82a84ed0c988e1ba1b69b483c3a4"
+published = "2026-12-31T18:00:00Z"
+targets = ["re2::re2"]
+url = "https://github.com/google/re2/archive/bacc11854a14cb9dc628f95a489c611a15268431.tar.gz"
+options = { RE2_INSTALL = "OFF" }
+
+[version.dependencies]
+abseil = "^20260817.0.0"
+

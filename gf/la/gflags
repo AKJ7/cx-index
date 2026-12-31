@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.3.1"
+description = "A C++ library that implements commandline flags processing"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:1b5e0648d7b94021895086e65479b4eaca7935eecfffd7dd9512eb576181c53d"
+published = "2026-12-31T18:00:00Z"
+targets = ["gflags"]
+url = "https://github.com/gflags/gflags/archive/v2.3.1.tar.gz"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", GFLAGS_BUILD_SHARED_LIBS = "OFF", GFLAGS_BUILD_STATIC_LIBS = "ON", GFLAGS_BUILD_TESTING = "OFF" }

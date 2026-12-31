@@ -1,0 +1,11 @@
+[[version]]
+version = "0.11.0"
+description = "A C++20-like span for C++98, C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:ef4e028e18ff21044da4b4641ca1bc8a2e2d656e2028322876c0e1b9b6904f9d"
+published = "2026-12-31T18:00:00Z"
+targets = ["nonstd::span-lite"]
+url = "https://github.com/martinmoene/span-lite/archive/v0.11.0.tar.gz"
+header = "nonstd/span.hpp"
+options = { SPAN_LITE_OPT_BUILD_EXAMPLES = "OFF", SPAN_LITE_OPT_BUILD_TESTS = "OFF" }

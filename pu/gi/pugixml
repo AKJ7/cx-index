@@ -1,0 +1,12 @@
+# vcpkg also has compact as features; they are not offered here.
+[[version]]
+version = "1.16.0"
+upstream-version = "1.16"
+description = "Light-weight, simple and fast XML parser for C++ with XPath support"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:357bcab8877dc9943f355d3a72daba1b053238ba955f50fa81586afb65090219"
+published = "2026-12-31T18:00:00Z"
+targets = ["pugixml::pugixml"]
+url = "https://github.com/zeux/pugixml/archive/v1.16.tar.gz"
+options = { PUGIXML_BUILD_TESTS = "OFF" }

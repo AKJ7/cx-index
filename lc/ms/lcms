@@ -1,0 +1,11 @@
+# vcpkg also has fastfloat, threaded, tools as features; they are not offered here.
+[[version]]
+version = "2.19.1"
+description = "Little CMS."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:267705e278e2f7c2fb886c259dadcbaeb2be52748bcbc71c79f08aacacb7a709"
+published = "2026-12-31T18:00:00Z"
+targets = ["lcms2_static"]
+url = "https://github.com/mm2/Little-CMS/archive/lcms2.19.1.tar.gz"
+header = "lcms2.h"

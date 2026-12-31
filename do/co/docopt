@@ -1,0 +1,11 @@
+[[version]]
+version = "2025.10.3"
+upstream-version = "2025-10-03"
+description = "Command line arguments parser that will make you smile (C++11 port)."
+license = "MIT OR BSL-1.0"
+build = "cmake"
+checksum = "sha256:3f1a94899db5809cf7191b0e4179ded11d4dd53a811aeac22f26847ccc58ac76"
+published = "2026-12-31T18:00:00Z"
+targets = ["docopt"]
+url = "https://github.com/docopt/docopt.cpp/archive/05d507da0d153faff381f44968833ebffdc03447.tar.gz"
+options = { USE_BOOST_REGEX = "OFF", WITH_EXAMPLE = "OFF", WITH_TESTS = "OFF" }

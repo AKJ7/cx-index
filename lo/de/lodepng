@@ -1,0 +1,14 @@
+[[version]]
+version = "2021.12.4"
+upstream-version = "2021-12-04"
+description = "PNG encoder and decoder in C++"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:f45359be529f5f478ebeb3159859a8f49462df35866e227c12d1440f17451a82"
+published = "2026-12-31T18:00:00Z"
+targets = ["lodepng::lodepng"]
+url = "https://github.com/lvandeve/lodepng/archive/8c6a9e30576f07bf470ad6f09458a2dcd7a6a84a.tar.gz"
+header = "lodepng.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:6493beb0daa8b4d625198b7d4a2bc9f01dac4b471ec8a80cbd3622e3a3a40181"

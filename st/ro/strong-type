@@ -1,0 +1,11 @@
+[[version]]
+version = "17.0.0"
+upstream-version = "17"
+description = "An additive strong typedef library for C++14/17/20"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:bd13739e7a296c1cfcbcde05f8e825e0329e40e0dcfa19bcad789faa7da65d05"
+published = "2026-12-31T18:00:00Z"
+targets = ["strong_type::strong_type"]
+url = "https://github.com/rollbear/strong_type/archive/v17.tar.gz"
+header = "strong_type/strong_type.hpp"

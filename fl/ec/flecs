@@ -1,0 +1,9 @@
+[[version]]
+version = "4.2.0"
+description = "A fast entity component system (ECS) for C & C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:4107b0a36aa25f80ddcd6f939451ccfe1bacafcccdd2695840a4a8c413d05b40"
+published = "2026-12-31T18:00:00Z"
+targets = ["flecs::flecs_static"]
+url = "https://github.com/SanderMertens/flecs/archive/v4.2.0.tar.gz"

@@ -1,0 +1,11 @@
+[[version]]
+version = "0.10.0"
+description = "Expected objects in C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:cfe082e4ffedeeedac47763504102646a39c080599c7c1fe99299d6a1f99af92"
+published = "2026-12-31T18:00:00Z"
+targets = ["nonstd::expected-lite"]
+url = "https://github.com/martinmoene/expected-lite/archive/v0.10.0.tar.gz"
+header = "nonstd/expected.hpp"
+options = { EXPECTED_LITE_OPT_BUILD_EXAMPLES = "OFF", EXPECTED_LITE_OPT_BUILD_TESTS = "OFF" }

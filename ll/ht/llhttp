@@ -1,0 +1,9 @@
+[[version]]
+version = "9.4.4"
+description = "Port of http_parser to llparse."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:5600adb1498f82a9c719b8eb19310021737388e0d92362a6d47be532710d3c96"
+published = "2026-12-31T18:00:00Z"
+targets = ["llhttp::llhttp"]
+url = "https://github.com/nodejs/llhttp/archive/release/v9.4.4.tar.gz"

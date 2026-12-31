@@ -1,0 +1,10 @@
+[[version]]
+version = "3.4.0"
+description = "Efficient binary-decimal and decimal-binary conversion routines for IEEE doubles."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:42fd4d980ea86426e457b24bdfa835a6f5ad9517ddb01cdb42b99ab9c8dd5dc9"
+published = "2026-12-31T18:00:00Z"
+targets = ["double-conversion"]
+url = "https://github.com/google/double-conversion/archive/v3.4.0.tar.gz"
+header = "double-conversion/double-conversion.h"

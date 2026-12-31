@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.7.2"
+description = "CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive interface."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:46eef3101da70852ec7af026e09d485ccee81813331c8c6052d39344443b83da"
+published = "2026-12-31T18:00:00Z"
+targets = ["CLI11::CLI11"]
+url = "https://github.com/CLIUtils/CLI11/archive/v2.7.2.tar.gz"
+options = { CLI11_BUILD_DOCS = "OFF", CLI11_BUILD_EXAMPLES = "OFF", CLI11_BUILD_TESTS = "OFF", CLI11_PRECOMPILED = "ON", CMAKE_CXX_STANDARD = "17" }

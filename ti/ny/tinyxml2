@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "11.0.0"
+description = "A simple, small, efficient, C++ XML parser"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:5556deb5081fb246ee92afae73efd943c889cef0cafea92b0b82422d6a18f289"
+published = "2026-12-31T18:00:00Z"
+targets = ["tinyxml2::tinyxml2"]
+url = "https://github.com/leethomason/tinyxml2/archive/11.0.0.tar.gz"
+options = { tinyxml2_BUILD_TESTING = "OFF" }

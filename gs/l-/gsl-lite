@@ -1,0 +1,9 @@
+[[version]]
+version = "1.1.1"
+description = "ISO C++ Core Guidelines Library implementation for C++98, C++11 up"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:6746753379b00a8148c3b0714a3a9c2bc84735f0cfa82077f2f3b36f8d330a24"
+published = "2026-12-31T18:00:00Z"
+targets = ["gsl-lite::gsl-lite"]
+url = "https://github.com/gsl-lite/gsl-lite/archive/v1.1.1.tar.gz"

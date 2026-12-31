@@ -1,0 +1,11 @@
+[[version]]
+version = "3.0.0"
+description = "A C++17-like variant, a type-safe union for C++98, C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:bd596550369f33ef9455566822f5a4d52852a63a33d3d70ac1fbb529b78abc7b"
+published = "2026-12-31T18:00:00Z"
+targets = ["nonstd::variant-lite"]
+url = "https://github.com/martinmoene/variant-lite/archive/v3.0.0.tar.gz"
+header = "nonstd/variant.hpp"
+options = { VARIANT_LITE_OPT_BUILD_EXAMPLES = "OFF", VARIANT_LITE_OPT_BUILD_TESTS = "OFF" }

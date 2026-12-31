@@ -1,0 +1,11 @@
+[[version]]
+version = "3.5.3"
+description = "TOML config file parser and serializer for modern C++."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0ba539d97d351fb66484f8331ba5225706d4ec7060dfa544738efa2846675919"
+published = "2026-12-31T18:00:00Z"
+targets = ["tomlplusplus::tomlplusplus"]
+url = "https://github.com/marzer/tomlplusplus/archive/v3.5.3.tar.gz"
+header = "toml++/toml.hpp"
+options = { tomlplusplus_BUILD_LIB = "ON" }

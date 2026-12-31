@@ -1,0 +1,13 @@
+# vcpkg also has compression, decompression, gzip, zlib as features; they are not offered here.
+[[version]]
+version = "1.27.0"
+upstream-version = "1.27"
+description = "libdeflate is a library for fast, whole-buffer DEFLATE-based compression and decompression."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ba2050017be82bac2b18b0bb0e27f1991fc2365cbe5ad5582e05371c617ab1cb"
+published = "2026-12-31T18:00:00Z"
+targets = ["libdeflate::libdeflate_static"]
+url = "https://github.com/ebiggers/libdeflate/archive/v1.27.tar.gz"
+header = "libdeflate.h"
+options = { LIBDEFLATE_BUILD_GZIP = "OFF", LIBDEFLATE_USER_SET_RELEASE_FLAGS = "ON" }

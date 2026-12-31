@@ -1,0 +1,12 @@
+# vcpkg also has xcomplex as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "14.3.0"
+description = "Modern, portable C++ wrappers for SIMD intrinsics"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:b3d50e7a73fbf4642ceef30131c93414901d69eee41c2a5302db650b03e2c792"
+published = "2026-12-31T18:00:00Z"
+targets = ["xsimd"]
+url = "https://github.com/xtensor-stack/xsimd/archive/14.3.0.tar.gz"
+options = { BUILD_TESTS = "OFF" }

@@ -1,0 +1,10 @@
+[[version]]
+version = "50.0.0"
+upstream-version = "50"
+description = "A thread-safe header-only mocking framework for C++11/14 using the Boost Software License 1.0"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:bdc43d4581835f2aa60e6bb00cff4931f474358ab4d56c490a0290b523d41898"
+published = "2026-12-31T18:00:00Z"
+targets = ["trompeloeil::trompeloeil"]
+url = "https://github.com/rollbear/trompeloeil/archive/v50.tar.gz"

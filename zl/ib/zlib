@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.4.0"
+upstream-version = "1.4"
+description = "A compression library"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:4331355048e286908260fdbeaa0b8cf75ceaf2907c75855a093a6487c7032aaa"
+published = "2026-12-31T18:00:00Z"
+targets = ["ZLIB::ZLIB"]
+url = "https://github.com/madler/zlib/archive/v1.4.tar.gz"
+options = { ZLIB_BUILD_TESTING = "OFF" }

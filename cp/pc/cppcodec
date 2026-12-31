@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.2.0"
+upstream-version = "0.2"
+description = "Header-only C++11 library to encode/decode base64, base64url, base32, base32hex and hex (a.k.a. base16) as specified in RFC 4648, plus Crockford's base32."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0edaea2a9d9709d456aa99a1c3e17812ed130f9ef2b5c2d152c230a5cbc5c482"
+published = "2026-12-31T18:00:00Z"
+targets = ["cppcodec"]
+url = "https://github.com/tplgy/cppcodec/archive/v0.2.tar.gz"
+options = { BUILD_TESTING = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

@@ -1,0 +1,13 @@
+[[version]]
+version = "4.0.0"
+description = "Gaming meets modern C++ - a fast and reliable entity-component system and much more"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:32a2ff2c72cb047dfd57306006ef238820b70da7c6ce4e7e8a507ac63365212e"
+published = "2026-12-31T18:00:00Z"
+language = "c++"
+standard = 20
+targets = ["EnTT::EnTT"]
+url = "https://github.com/skypjack/entt/archive/v4.0.0.tar.gz"
+header = "entt/entt.hpp"
+options = { ENTT_BUILD_DOCS = "OFF", ENTT_BUILD_TESTBED = "OFF", ENTT_BUILD_TESTING = "OFF", ENTT_INSTALL = "ON" }

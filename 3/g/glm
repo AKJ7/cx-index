@@ -1,0 +1,10 @@
+[[version]]
+version = "1.0.3"
+description = "OpenGL Mathematics (GLM)"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:6775e47231a446fd086d660ecc18bcd076531cfedd912fbd66e576b118607001"
+published = "2026-12-31T18:00:00Z"
+targets = ["glm::glm"]
+url = "https://github.com/g-truc/glm/archive/1.0.3.tar.gz"
+options = { GLM_BUILD_INSTALL = "ON", GLM_BUILD_LIBRARY = "ON", GLM_BUILD_TESTS = "OFF" }

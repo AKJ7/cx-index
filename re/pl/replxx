@@ -1,0 +1,9 @@
+[[version]]
+version = "0.0.4"
+description = "A small, portable GNU readline replacement for Linux, Windows and MacOS which is capable of handling UTF-8 characters."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:a22988b2184e1d256e2d111b5749e16ffb1accbf757c7b248226d73c426844c4"
+published = "2026-12-31T18:00:00Z"
+targets = ["replxx::replxx"]
+url = "https://github.com/AmokHuginnsson/replxx/archive/release-0.0.4.tar.gz"

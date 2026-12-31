@@ -1,0 +1,11 @@
+[[version]]
+version = "7.0.3"
+description = "C++ Functional Terminal User Interface"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e7c62ffe19009759821b4f0f8df7f2a6fb83784c3a9f1477d81f56d3ee723c88"
+published = "2026-12-31T18:00:00Z"
+targets = ["ftxui::component", "ftxui::dom", "ftxui::screen"]
+url = "https://github.com/ArthurSonzogni/FTXUI/archive/v7.0.3.tar.gz"
+header = "ftxui/dom/elements.hpp"
+options = { FTXUI_BUILD_DOCS = "OFF", FTXUI_BUILD_EXAMPLES = "OFF", FTXUI_BUILD_TESTS = "OFF", FTXUI_ENABLE_INSTALL = "ON" }

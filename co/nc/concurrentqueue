@@ -1,0 +1,10 @@
+[[version]]
+version = "1.0.5"
+description = "A fast multi-producer, multi-consumer lock-free concurrent queue for C++11"
+license = "BSD-2-Clause OR BSL-1.0"
+build = "cmake"
+checksum = "sha256:4d6368a27492d86011fde5ca0cf386dce7c49cd425aa3d9b063ca6ec373a6ef3"
+published = "2026-12-31T18:00:00Z"
+targets = ["concurrentqueue"]
+url = "https://github.com/cameron314/concurrentqueue/archive/v1.0.5.tar.gz"
+header = "concurrentqueue.h"

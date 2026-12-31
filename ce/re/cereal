@@ -1,0 +1,10 @@
+[[version]]
+version = "1.3.2"
+description = "a header-only C++11 serialization library (built in support for binary, XML and JSon)"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:16a7ad9b31ba5880dac55d62b5d6f243c3ebc8d46a3514149e56b5e7ea81f85f"
+published = "2026-12-31T18:00:00Z"
+targets = ["cereal::cereal"]
+url = "https://github.com/USCiLab/cereal/archive/v1.3.2.tar.gz"
+options = { JUST_INSTALL_CEREAL = "ON" }

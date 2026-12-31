@@ -1,0 +1,15 @@
+# vcpkg also has xxhsum as features; they are not offered here.
+[[version]]
+version = "0.8.4"
+description = "Extremely fast hash algorithm"
+license = "BSD-2-Clause"
+build = "cx"
+checksum = "sha256:5738270935e7c3d38a79b3adf7c9692566ce7895a25f67de43ad52ab504acd32"
+published = "2026-12-31T18:00:00Z"
+url = "https://github.com/Cyan4973/xxHash/archive/v0.8.4.tar.gz"
+header = "xxhash.h"
+
+[version.overlay]
+"cx.toml" = "sha256:f99776fb8c8a602bbebab96563ac89cea19f4b6ef9adc05a00d776a24b562b32"
+"include/xxhash.h" = "sha256:427c7c28160ee130cef87a9c599de5966435ffd940d21ec4b94f0c3962aa51ed"
+"src/xxhash.c" = "sha256:22edf44c620e419f04a3f6189c6e900986651ff72892c770ee75a3bef4fe1c91"

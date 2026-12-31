@@ -1,0 +1,10 @@
+[[version]]
+version = "12.2.1"
+description = "{fmt} is an open-source formatting library providing a fast and safe alternative to C stdio and C++ iostreams."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:449374d74f31b67796dece454d59b93e6f1538efcce0e9ac78000c98142c139e"
+published = "2026-12-31T18:00:00Z"
+targets = ["fmt::fmt"]
+url = "https://github.com/fmtlib/fmt/archive/12.2.1.tar.gz"
+options = { FMT_CMAKE_DIR = "share/fmt", FMT_DOC = "OFF", FMT_TEST = "OFF" }

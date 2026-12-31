@@ -1,0 +1,10 @@
+[[version]]
+version = "1.9.8"
+description = "JsonCpp is a C++ library that allows manipulating JSON values, including serialization and deserialization to and from strings. It can also preserve existing comment in unserialization/serialization steps, making it a convenient format to store user input files."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:51828cf3574281d2b79ec2a1c56a9e4c20cc1103711321ea96384cffb8d2d904"
+published = "2026-12-31T18:00:00Z"
+targets = ["jsoncpp_static"]
+url = "https://github.com/open-source-parsers/jsoncpp/archive/1.9.8.tar.gz"
+options = { BUILD_OBJECT_LIBS = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", JSONCPP_WITH_POST_BUILD_UNITTEST = "OFF", JSONCPP_WITH_TESTS = "OFF" }

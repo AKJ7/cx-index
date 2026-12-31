@@ -1,0 +1,11 @@
+[[version]]
+version = "1.72.0"
+description = "Implementation of the Hypertext Transfer Protocol version 2 in C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0c26590f19f5f152fc05e67eef1d9bae41ffb334d813b8fbd0cb88c30178a4c5"
+published = "2026-12-31T18:00:00Z"
+targets = ["nghttp2_static"]
+url = "https://github.com/nghttp2/nghttp2/archive/v1.72.0.tar.gz"
+header = "nghttp2/nghttp2.h"
+options = { BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", BUILD_TESTING = "OFF", ENABLE_DOC = "OFF", ENABLE_LIB_ONLY = "ON" }

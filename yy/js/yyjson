@@ -1,0 +1,12 @@
+# vcpkg also has fast-fp-conv, non-standard, reader, writer as features; they are not offered here.
+[[version]]
+version = "0.13.0"
+description = "A high performance JSON library written in ANSI C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:34e0f62a2bc11ab20d601e8ca1cc2b2079503aa45119a19133d89d19b94a0fae"
+published = "2026-12-31T18:00:00Z"
+targets = ["yyjson"]
+url = "https://github.com/ibireme/yyjson/archive/0.13.0.tar.gz"
+header = "yyjson.h"
+options = { YYJSON_BUILD_MISC = "OFF", YYJSON_BUILD_TESTS = "OFF" }

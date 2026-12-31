@@ -1,0 +1,12 @@
+# vcpkg also has tool as features; they are not offered here.
+[[version]]
+version = "1.34.9"
+description = "A C library for asynchronous DNS requests"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:453bab9eb8c2bd4343b527dd97dbd77e1fab6608781dda2dbbfde7e480882c97"
+published = "2026-12-31T18:00:00Z"
+targets = ["c-ares::cares"]
+url = "https://github.com/c-ares/c-ares/archive/v1.34.9.tar.gz"
+header = "ares.h"
+options = { CARES_BUILD_CONTAINER_TESTS = "OFF", CARES_BUILD_TESTS = "OFF" }

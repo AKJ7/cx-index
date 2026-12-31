@@ -1,0 +1,15 @@
+# vcpkg also has utils as features; they are not offered here.
+[[version]]
+version = "1.7.19"
+description = "Ultralightweight JSON parser in ANSI C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:7fa616e3046edfa7a28a32d5f9eacfd23f92900fe1f8ccd988c1662f30454562"
+published = "2026-12-31T18:00:00Z"
+targets = ["cjson::cjson"]
+url = "https://github.com/DaveGamble/cJSON/archive/v1.7.19.tar.gz"
+header = "cJSON.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:7a49456f5553ed04743905fe7934c41a259a0b3bc8437f364ab9b6e16611b1a5"

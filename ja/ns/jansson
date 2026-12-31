@@ -1,0 +1,10 @@
+[[version]]
+version = "2.15.1"
+description = "Jansson is a C library for encoding, decoding and manipulating JSON data"
+license = "MIT AND dtoa"
+build = "cmake"
+checksum = "sha256:dbf95cb0af903f4fb8b61507d96b45b67db7d1479688ede352e1d571394d06f7"
+published = "2026-12-31T18:00:00Z"
+targets = ["jansson::jansson"]
+url = "https://github.com/akheron/jansson/archive/v2.15.1.tar.gz"
+options = { JANSSON_BUILD_DOCS = "OFF", JANSSON_EXAMPLES = "OFF", JANSSON_INSTALL_CMAKE_DIR = "share/jansson", JANSSON_WITHOUT_TESTS = "ON" }

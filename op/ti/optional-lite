@@ -1,0 +1,11 @@
+[[version]]
+version = "3.6.0"
+description = "A C++17-like optional, a nullable object for C++98, C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:2be17fcfc764809612282c3e728cabc42afe703b9dc333cc87c48d882fcfc2c2"
+published = "2026-12-31T18:00:00Z"
+targets = ["nonstd::optional-lite"]
+url = "https://github.com/martinmoene/optional-lite/archive/v3.6.0.tar.gz"
+header = "nonstd/optional.hpp"
+options = { OPTIONAL_LITE_OPT_BUILD_EXAMPLES = "OFF", OPTIONAL_LITE_OPT_BUILD_TESTS = "OFF" }

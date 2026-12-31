@@ -1,0 +1,15 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "1.12.0"
+description = "Lossless compression algorithm, providing compression speed at 400 MB/s per core."
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:90da509d3f0e5d4c6457ab1046a32c986a8e0785ab899086df1cffbcc2220954"
+published = "2026-12-31T18:00:00Z"
+targets = ["lz4_static"]
+url = "https://github.com/lz4/lz4/archive/v1.12.0.tar.gz"
+header = "lz4.h"
+options = { BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", LZ4_BUILD_CLI = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:56987c41be82fd1e8df1027eed8a06c4e4bc3f1117a04660c0d9c2b99a6054d1"

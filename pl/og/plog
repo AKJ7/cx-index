@@ -1,0 +1,10 @@
+[[version]]
+version = "1.1.11"
+description = "Portable, simple and extensible C++ logging library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:d60b8b35f56c7c852b7f00f58cbe9c1c2e9e59566c5b200512d0cdbb6309a7c2"
+published = "2026-12-31T18:00:00Z"
+targets = ["plog::plog"]
+url = "https://github.com/SergiusTheBest/plog/archive/1.1.11.tar.gz"
+options = { PLOG_BUILD_SAMPLES = "OFF" }

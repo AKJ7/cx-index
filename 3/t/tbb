@@ -1,0 +1,12 @@
+# vcpkg also has hwloc as features; they are not offered here.
+[[version]]
+version = "2023.3.0"
+description = "Intel's Threading Building Blocks."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:f2d7d19d8ae965723bf28d39325c29b1eee4c2f7529adbd8a5853017014e0c20"
+published = "2026-12-31T18:00:00Z"
+targets = ["TBB::tbb"]
+url = "https://github.com/oneapi-src/oneTBB/archive/v2023.3.0.tar.gz"
+header = "oneapi/tbb.h"
+options = { TBB_STRICT = "OFF", TBB_TEST = "OFF", TCM_BUILD = "OFF" }

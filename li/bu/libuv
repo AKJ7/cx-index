@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.53.0"
+description = "libuv is a multi-platform support library with a focus on asynchronous I/O."
+license = "MIT AND BSD-2-Clause AND ISC"
+build = "cmake"
+checksum = "sha256:279f3f67a24bb9921fe999ca6cd5e332fade8d515873ef9ba054b70e70a31d9e"
+published = "2026-12-31T18:00:00Z"
+targets = ["uv_a"]
+url = "https://github.com/libuv/libuv/archive/v1.53.0.tar.gz"
+header = "uv.h"
+options = { ASAN = "OFF", LIBUV_BUILD_BENCH = "OFF", LIBUV_BUILD_TESTS = "OFF", QEMU = "OFF", TSAN = "OFF" }

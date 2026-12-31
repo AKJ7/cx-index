@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.2.1"
+description = "a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f"
+published = "2026-12-31T18:00:00Z"
+targets = ["brotlidec", "brotlienc", "brotlicommon"]
+url = "https://github.com/google/brotli/archive/v1.2.1.tar.gz"
+header = "brotli/decode.h"
+options = { BROTLI_DISABLE_TESTS = "ON" }

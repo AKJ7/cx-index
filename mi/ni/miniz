@@ -1,0 +1,10 @@
+[[version]]
+version = "3.1.2"
+description = "Single C source file zlib-replacement library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:98468f8924934b723276680f85238b6c78bf1f8b49b4459cc9b7214a20e2e9fb"
+published = "2026-12-31T18:00:00Z"
+targets = ["miniz"]
+url = "https://github.com/richgel999/miniz/archive/3.1.2.tar.gz"
+options = { BUILD_EXAMPLES = "OFF", BUILD_FUZZERS = "OFF", BUILD_TESTS = "OFF", CMAKE_POLICY_DEFAULT_CMP0057 = "NEW", INSTALL_PROJECT = "ON" }

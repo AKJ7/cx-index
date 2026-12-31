@@ -1,0 +1,11 @@
+# vcpkg also has luksan as features; they are not offered here.
+[[version]]
+version = "2.11.0"
+description = "Library for nonlinear local and global optimization, for functions with and without gradient information."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:53e552d83e9294d67db37f0f4a23f15933a9ef698485301a18b98b40004cf0de"
+published = "2026-12-31T18:00:00Z"
+targets = ["nlopt"]
+url = "https://github.com/stevengj/nlopt/archive/v2.11.0.tar.gz"
+options = { NLOPT_FORTRAN = "OFF", NLOPT_GUILE = "OFF", NLOPT_JAVA = "OFF", NLOPT_MATLAB = "OFF", NLOPT_OCTAVE = "OFF", NLOPT_PYTHON = "OFF", NLOPT_SWIG = "OFF" }

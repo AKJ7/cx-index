@@ -1,0 +1,16 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.6.0"
+description = "Zstandard - Fast real-time compression algorithm"
+license = "BSD-3-Clause OR GPL-2.0-only"
+build = "cmake"
+checksum = "sha256:289bb207935e5b4f241239f9832e665fa6b9636c3f87f479e125371e13842b8e"
+published = "2026-12-31T18:00:00Z"
+targets = ["libzstd_static"]
+url = "https://github.com/facebook/zstd/archive/v1.6.0.tar.gz"
+header = "zstd.h"
+options = { ZSTD_BUILD_CONTRIB = "OFF", ZSTD_BUILD_PROGRAMS = "OFF", ZSTD_BUILD_SHARED = "OFF", ZSTD_BUILD_STATIC = "ON", ZSTD_BUILD_TESTS = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:7980a1bc05823cb0010ce4449d88d573ebfce2cf61ac0ba861fd1e85b59ee52b"

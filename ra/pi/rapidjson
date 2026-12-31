@@ -1,0 +1,14 @@
+[[version]]
+version = "2025.2.26"
+upstream-version = "2025-02-26"
+description = "A fast JSON parser/generator for C++ with both SAX/DOM style API <http://rapidjson.org/>"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:2d2601a82d2d3b7e143a3c8d43ef616671391034bc46891a9816b79cf2d3e7a8"
+published = "2026-12-31T18:00:00Z"
+targets = ["rapidjson::rapidjson"]
+url = "https://github.com/Tencent/rapidjson/archive/24b5e7a8b27f42fa16b96fc70aade9106cf7102f.tar.gz"
+header = "rapidjson/document.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:34e942404685e98b16e76d26264053526804ba44765dcfe73d4563abf8daac76"

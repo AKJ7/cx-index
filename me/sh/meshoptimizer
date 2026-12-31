@@ -1,0 +1,13 @@
+# vcpkg also has gltfpack as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.3.0"
+upstream-version = "1.3"
+description = "Mesh optimization library that makes meshes smaller and faster to render"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ca4f47d451201593904b9e3067fa54b65db94bc34ab5173864950862b748a145"
+published = "2026-12-31T18:00:00Z"
+targets = ["meshoptimizer"]
+url = "https://github.com/zeux/meshoptimizer/archive/v1.3.tar.gz"
+header = "meshoptimizer.h"

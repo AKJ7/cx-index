@@ -1,0 +1,11 @@
+[[version]]
+version = "0.12.0"
+description = "Range library for C++14/17/20, basis for C++20's std::ranges"
+license = "BSL-1.0 AND MIT AND (NCSA OR MIT)"
+build = "cmake"
+checksum = "sha256:612b5d89f58a578240b28a1304ffb0d085686ebe0137adf175ed0e3382b7ed58"
+published = "2026-12-31T18:00:00Z"
+targets = ["range-v3::range-v3"]
+url = "https://github.com/ericniebler/range-v3/archive/a81477931a8aa2ad025c6bda0609f38e09e4d7ec.tar.gz"
+header = "range/v3/all.hpp"
+options = { RANGE_V3_EXAMPLES = "OFF", RANGE_V3_HEADER_CHECKS = "OFF", RANGE_V3_PERF = "OFF", RANGE_V3_TESTS = "OFF" }

@@ -1,0 +1,12 @@
+# vcpkg also has non-posix as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "6.9.10"
+description = "Modern and flexible regular expressions library"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:ad92309d0d13eebc27f6592e875f3efbfa3dda2bf6da5952e00f0a2120c921a8"
+published = "2026-12-31T18:00:00Z"
+targets = ["onig"]
+url = "https://github.com/kkos/oniguruma/archive/v6.9.10.tar.gz"
+header = "oniguruma.h"

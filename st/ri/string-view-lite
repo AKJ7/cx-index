@@ -1,0 +1,11 @@
+[[version]]
+version = "1.8.2"
+description = "A C++17-like string_view for C++98, C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:62852addccb3b73b72030c6afd130e8b63f9b2a00b032b0af4048b0cc6b49f82"
+published = "2026-12-31T18:00:00Z"
+targets = ["nonstd::string-view-lite"]
+url = "https://github.com/nonstd-lite/string-view-lite/archive/v1.8.2.tar.gz"
+header = "nonstd/string_view.hpp"
+options = { STRING_VIEW_LITE_OPT_BUILD_EXAMPLES = "OFF", STRING_VIEW_LITE_OPT_BUILD_TESTS = "OFF" }

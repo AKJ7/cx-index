@@ -1,0 +1,12 @@
+# vcpkg also has override, secure as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.6.1"
+description = "Compact general purpose allocator with excellent performance"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:2672e6a99d4579fb4bb32d9de0d63aa424ce600d31fbfaf06eb74d940d2e07a6"
+published = "2026-12-31T18:00:00Z"
+targets = ["mimalloc-static"]
+url = "https://github.com/microsoft/mimalloc/archive/v3.6.1.tar.gz"
+options = { MI_BUILD_OBJECT = "OFF", MI_BUILD_TESTS = "OFF", MI_INSTALL_TOPLEVEL = "ON", MI_USE_CXX = "ON" }

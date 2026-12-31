@@ -1,0 +1,11 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "1.10.0"
+description = "A library to benchmark code snippets, similar to unit tests."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:acc5c7c0fbed855c4aaa2d7c3c36fb82b0c15c28f4e151e3f679c2fc0aa404af"
+published = "2026-12-31T18:00:00Z"
+targets = ["benchmark::benchmark"]
+url = "https://github.com/google/benchmark/archive/v1.10.0.tar.gz"
+options = { BENCHMARK_ENABLE_TESTING = "OFF", BENCHMARK_ENABLE_WERROR = "OFF", BENCHMARK_INSTALL_DOCS = "OFF" }

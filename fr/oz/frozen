@@ -1,0 +1,11 @@
+[[version]]
+version = "1.2.0"
+description = "Header-only library that provides 0 cost initialization for immutable containers and various algorithms. Frozen provides:immutable (a.k.a. frozen), constexpr-compatible versions of std::set, std::unordered_set, std::map and std::unordered_map and 0-cost initialization version of std::search for frozen needles using Boyer-Moore or Knuth-Morris-Pratt algorithms."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:ed8339c017d7c5fe019ac2c642477f435278f0dc643c1d69d3f3b1e95915e823"
+published = "2026-12-31T18:00:00Z"
+targets = ["frozen::frozen"]
+url = "https://github.com/serge-sans-paille/frozen/archive/1.2.0.tar.gz"
+header = "frozen/map.h"
+options = { "frozen.benchmark" = "OFF", "frozen.coverage" = "OFF", "frozen.installation" = "ON", "frozen.tests" = "OFF" }
