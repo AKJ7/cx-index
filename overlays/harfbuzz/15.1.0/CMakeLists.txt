@@ -1,0 +1,10 @@
+# Upstream's CMake looks for FreeType with find_package, which finds the system's instead of the index's. This is its single-file build.
+cmake_minimum_required(VERSION 3.16)
+project(harfbuzz LANGUAGES CXX)
+find_package(Threads REQUIRED)
+add_library(harfbuzz STATIC src/harfbuzz.cc)
+add_library(harfbuzz::harfbuzz ALIAS harfbuzz)
+target_include_directories(harfbuzz PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src")
+target_compile_features(harfbuzz PUBLIC cxx_std_11)
+target_compile_definitions(harfbuzz PRIVATE HAVE_FREETYPE=1 $<$<BOOL:${UNIX}>:HAVE_PTHREAD=1>)
+target_link_libraries(harfbuzz PUBLIC freetype Threads::Threads)

@@ -1,0 +1,13 @@
+[[version]]
+version = "1.1.1"
+description = "stlab copy-on-write library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:40b298e24bdc0bf4d11449c21afed7f57356a8ac8f92493ddbd9337ee9596680"
+published = "2027-01-01T18:00:00Z"
+targets = ["stlab-copy-on-write::stlab-copy-on-write"]
+url = "https://github.com/stlab/copy-on-write/archive/v1.1.1.tar.gz"
+header = "stlab/copy_on_write.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:34b26f7a92b0ac658beadb07a4928272cbde56bce8a726ed3fa9d0254aa75bf0"

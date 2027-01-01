@@ -1,0 +1,20 @@
+# On Windows, uSockets needs libuv, which isn't set up here.
+# vcpkg has libdeflate, simdutf, ssl, zlib as features; they can't be switched on or off here.
+[[version]]
+version = "20.81.0"
+description = "Simple, secure & standards compliant web I/O for the most demanding of applications"
+license = "Apache-2.0 AND MIT"
+build = "cmake"
+checksum = "sha256:1f33f5d633a912e8c819925ca949d78723c65c66bd82a1214a273bc721a2d7ba"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["uwebsockets::uwebsockets"]
+url = "https://github.com/uNetworking/uWebSockets/archive/v20.81.0.tar.gz"
+header = "App.h"
+
+[version.dependencies]
+usockets = "^0.8.8"
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:179b9ab27e18b525d638db644126613e69e937a215570f5a1d1f27ef0c584ce1"

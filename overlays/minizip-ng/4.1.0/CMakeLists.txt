@@ -1,0 +1,13 @@
+# Upstream's CMake looks for its dependencies with find_package, which finds the system's instead of the index's.
+cmake_minimum_required(VERSION 3.16)
+project(minizip-ng LANGUAGES C)
+if(WIN32)
+    set(sources mz_os_win32.c mz_strm_os_win32.c)
+else()
+    set(sources mz_os_posix.c mz_strm_os_posix.c)
+endif()
+add_library(minizip-ng STATIC mz_crypt.c mz_os.c mz_strm.c mz_strm_buf.c mz_strm_mem.c mz_strm_split.c mz_strm_zlib.c mz_zip.c mz_zip_rw.c ${sources})
+add_library(minizip-ng::minizip-ng ALIAS minizip-ng)
+target_include_directories(minizip-ng PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(minizip-ng PUBLIC HAVE_ZLIB ZLIB_COMPAT PRIVATE MZ_ZIP_NO_ENCRYPTION MZ_ZIP_NO_CRYPTO HAVE_STDINT_H HAVE_INTTYPES_H)
+target_link_libraries(minizip-ng PUBLIC ZLIB::ZLIB)

@@ -1,0 +1,11 @@
+[[version]]
+version = "0.2.0"
+description = "Dependency Injection Container for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:a39bd3a3dd75ed0e845b5ca04cd02388e6b8d87702deaf246232bbec401b130d"
+published = "2027-01-01T18:00:00Z"
+targets = ["dingo::dingo"]
+url = "https://github.com/romanpauk/dingo/archive/v0.2.0.tar.gz"
+header = "dingo/container.h"
+options = { DINGO_INSTALL = "ON" }

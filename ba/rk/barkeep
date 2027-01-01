@@ -1,0 +1,13 @@
+[[version]]
+version = "0.1.6"
+description = "Small C++ header to display async animations, counters, progress bars, and status messages"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:fbb1a1ae1243ac553c8107a5f241793ee3f6d069d37430d0711a8e45feaa4628"
+published = "2027-01-01T18:00:00Z"
+targets = ["barkeep::barkeep"]
+url = "https://github.com/oir/barkeep/archive/v0.1.6.tar.gz"
+header = "barkeep/barkeep.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:eeb5aa9a55b356d8e693f2eae22f5cad24b8bfdd2114165ecef48a7c7a542173"

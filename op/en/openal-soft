@@ -1,0 +1,15 @@
+# On Linux it plays sound only if the development files of ALSA, PulseAudio or PipeWire are installed where it is built.
+# HAVE_WFUNCTION_EFFECTS turns off a check of upstream's own code that fails with Clang and GCC's standard library.
+# vcpkg has pipewire, pulseaudio as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.25.2"
+description = "OpenAL Soft is an LGPL-licensed, cross-platform, software implementation of the OpenAL 3D audio API."
+license = "LGPL-2.0-or-later AND BSD-3-Clause AND MIT"
+build = "cmake"
+checksum = "sha256:fb27e5839aa11f0e5b9d33756965291fad5d6909ab928ea1f796f4a1a6877894"
+published = "2027-01-01T18:00:00Z"
+targets = ["OpenAL::OpenAL"]
+url = "https://github.com/kcat/openal-soft/archive/1.25.2.tar.gz"
+header = "AL/al.h"
+options = { ALSOFT_BACKEND_JACK = "OFF", ALSOFT_BACKEND_OBOE = "OFF", ALSOFT_BACKEND_OSS = "OFF", ALSOFT_BACKEND_PORTAUDIO = "OFF", ALSOFT_BACKEND_SNDIO = "OFF", ALSOFT_BACKEND_SOLARIS = "OFF", ALSOFT_BACKEND_WAVE = "ON", ALSOFT_BACKEND_WINMM = "OFF", ALSOFT_EMBED_HRTF_DATA = "ON", ALSOFT_ENABLE_MODULES = "OFF", ALSOFT_EXAMPLES = "OFF", ALSOFT_INSTALL = "OFF", ALSOFT_INSTALL_AMBDEC_PRESETS = "OFF", ALSOFT_INSTALL_CONFIG = "OFF", ALSOFT_INSTALL_HRTF_DATA = "OFF", ALSOFT_NO_CONFIG_UTIL = "ON", ALSOFT_RTKIT = "OFF", ALSOFT_TESTS = "OFF", ALSOFT_UPDATE_BUILD_VERSION = "OFF", ALSOFT_UTILS = "OFF", HAVE_WFUNCTION_EFFECTS = "OFF", LIBTYPE = "STATIC" }

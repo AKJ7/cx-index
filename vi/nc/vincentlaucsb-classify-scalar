@@ -1,0 +1,13 @@
+[[version]]
+version = "1.1.0"
+description = "High performance policy-driven scalar classification for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:f7b65ba74e501f9f1b37f9043736c3bba72d2700f33938ee987d058575af7cca"
+published = "2027-01-01T18:00:00Z"
+targets = ["vincentlaucsb-classify-scalar::vincentlaucsb-classify-scalar"]
+url = "https://github.com/vincentlaucsb/classify_scalar/archive/1.1.0.tar.gz"
+header = "classify_scalar.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:2cafb9b39f35a263ffa54b51538abd9d47d3e2d57eba5e036066cb800d473031"

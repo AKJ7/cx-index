@@ -1,0 +1,11 @@
+[[version]]
+version = "1.1.4"
+description = "A simple header-only C++ library for reading and writing audio files."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e3749f90a9356b5206ef8928fa0a9c039e7db49e46bb7f32c3963d6c44c5bea8"
+published = "2027-01-01T18:00:00Z"
+targets = ["AudioFile"]
+url = "https://github.com/adamstark/AudioFile/archive/1.1.4.tar.gz"
+header = "AudioFile.h"
+options = { BUILD_EXAMPLES = "OFF", BUILD_TESTS = "OFF" }

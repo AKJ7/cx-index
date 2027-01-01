@@ -1,0 +1,16 @@
+[[version]]
+version = "9.0.1"
+description = "C++11 (and onwards) library for lazy evaluation"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:16cbaf58002ed46d369e8b87df4ac4b1fc47265fdffed0c5009b3ff8c7f013db"
+published = "2027-01-01T18:00:00Z"
+targets = ["cpp-lazy::cpp-lazy"]
+url = "https://github.com/Kaaserne/cpp-lazy/archive/v9.0.1.tar.gz"
+header = "Lz/map.hpp"
+
+[version.dependencies]
+fmt = "^12.2.1"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:986d25b7bad14abd60663b948e1716d798411f2ff321aca9efc1920f356ecffb"

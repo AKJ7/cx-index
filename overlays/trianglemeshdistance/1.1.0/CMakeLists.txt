@@ -1,0 +1,11 @@
+# Upstream's release lacks an #include <cstdint>, which newer compilers need; the option stands in for it.
+cmake_minimum_required(VERSION 3.16)
+project(trianglemeshdistance LANGUAGES CXX)
+add_library(trianglemeshdistance INTERFACE)
+add_library(trianglemeshdistance::trianglemeshdistance ALIAS trianglemeshdistance)
+target_include_directories(trianglemeshdistance INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/TriangleMeshDistance/include")
+if(MSVC)
+    target_compile_options(trianglemeshdistance INTERFACE /FIcstdint)
+else()
+    target_compile_options(trianglemeshdistance INTERFACE "SHELL:-include cstdint")
+endif()

@@ -1,0 +1,10 @@
+[[version]]
+version = "1.12.2"
+description = "A collection of std-like single-header C++ libraries."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3c29ae38f3d437f4eb0cd2660012edd5d0ebcca36ed5e96a3b4af9237bc68a0d"
+published = "2027-01-01T18:00:00Z"
+targets = ["itlib::itlib"]
+url = "https://github.com/iboB/itlib/archive/v1.12.2.tar.gz"
+header = "itlib/flat_map.hpp"

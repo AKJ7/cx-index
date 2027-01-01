@@ -1,0 +1,21 @@
+[[version]]
+version = "2.3.1"
+description = "TagLib Audio Meta-Data Library"
+license = "LGPL-2.1-only OR MPL-1.1"
+homepage = "https://taglib.org/"
+build = "cmake"
+checksum = "sha256:72c3176432b065978dee670b674aaeae7d9a9f37c721ee578181e9231832bca1"
+published = "2027-01-01T18:00:00Z"
+targets = ["tag"]
+url = "https://github.com/taglib/taglib/archive/v2.3.1.tar.gz"
+header = "fileref.h"
+options = { BUILD_BINDINGS = "OFF", BUILD_EXAMPLES = "OFF", BUILD_TESTING = "OFF" }
+
+[version.dependencies]
+utfcpp = "^5.0.2"
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:d3916f121d00ad63d806a975b5250f53e4691ac661cdfb30d9f5345c455ee112"
+"cmake/modules/FindZLIB.cmake" = "sha256:1bef251d56df48eb34ca366a1e0b616695298eaf612e6bd9f55867ea491c52cc"
+"cmake/modules/Findutf8cpp.cmake" = "sha256:61f2862d0496d972268e6700bc41221e30e03b9107a7bf57cb2a05b17348702b"

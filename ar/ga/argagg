@@ -1,0 +1,11 @@
+[[version]]
+version = "0.4.7"
+description = "A simple C++11 command line argument parser"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:5e740b904128eb2716750c72f19d33da49d904d34f1734f7e9113e9943cf3f7c"
+published = "2027-01-01T18:00:00Z"
+targets = ["argagg::argagg"]
+url = "https://github.com/vietjtnguyen/argagg/archive/0.4.7.tar.gz"
+header = "argagg/argagg.hpp"
+options = { ARGAGG_BUILD_DOCS = "OFF", ARGAGG_BUILD_EXAMPLES = "OFF", ARGAGG_BUILD_TESTS = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

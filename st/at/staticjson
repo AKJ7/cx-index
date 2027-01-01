@@ -1,0 +1,16 @@
+[[version]]
+version = "1.0.0"
+description = "Fast, direct and static typed parsing of JSON with C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:9739bc9d63c15642d2df9352bead29ba66c17d1286f3bd698e9a9e03c8249a95"
+published = "2027-01-01T18:00:00Z"
+targets = ["staticjson::staticjson"]
+url = "https://github.com/netheril96/StaticJSON/archive/v1.0.0.tar.gz"
+header = "staticjson/staticjson.hpp"
+
+[version.dependencies]
+rapidjson = "*"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1e7a45959ff7ea17d96ae4ea856dadf719a08628c41ac06fcbd0f07ba8323703"

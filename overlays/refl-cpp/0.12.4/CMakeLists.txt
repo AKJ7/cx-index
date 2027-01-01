@@ -1,0 +1,12 @@
+# Upstream's release lacks an #include <cstdint>, which newer compilers need; the option stands in for it.
+cmake_minimum_required(VERSION 3.16)
+project(refl-cpp LANGUAGES CXX)
+add_library(refl-cpp INTERFACE)
+add_library(refl-cpp::refl-cpp ALIAS refl-cpp)
+target_include_directories(refl-cpp INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_compile_features(refl-cpp INTERFACE cxx_std_17)
+if(MSVC)
+    target_compile_options(refl-cpp INTERFACE /FIcstdint)
+else()
+    target_compile_options(refl-cpp INTERFACE "SHELL:-include cstdint")
+endif()

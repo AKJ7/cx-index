@@ -1,0 +1,42 @@
+# Upstream's CMake refuses to be part of another build. This builds the portable C code, both APIs in one library.
+cmake_minimum_required(VERSION 3.16)
+project(libjpeg-turbo VERSION 3.2.2 LANGUAGES C)
+set(JPEG_LIB_VERSION 62)
+set(VERSION "${PROJECT_VERSION}")
+math(EXPR LIBJPEG_TURBO_VERSION_NUMBER "${PROJECT_VERSION_MAJOR} * 1000000 + ${PROJECT_VERSION_MINOR} * 1000 + ${PROJECT_VERSION_PATCH}")
+set(C_ARITH_CODING_SUPPORTED 1)
+set(D_ARITH_CODING_SUPPORTED 1)
+set(BUILD cx)
+set(COPYRIGHT_YEAR 2026)
+set(SIZE_T ${CMAKE_SIZEOF_VOID_P})
+set(SIMD_ARCHITECTURE NONE)
+if(MSVC)
+    set(INLINE __forceinline)
+    set(THREAD_LOCAL "__declspec(thread)")
+    set(HAVE_INTRIN_H 1)
+else()
+    set(INLINE "__inline__ __attribute__((always_inline))")
+    set(HIDDEN "__attribute__((visibility(\"hidden\")))")
+    set(THREAD_LOCAL __thread)
+    set(HAVE_BUILTIN_CTZL 1)
+endif()
+foreach(name jconfig jconfigint jversion)
+    configure_file(src/${name}.h.in ${name}.h)
+endforeach()
+set(sources src/jcapimin.c src/jchuff.c src/jcicc.c src/jcinit.c src/jclhuff.c src/jcmarker.c src/jcmaster.c src/jcomapi.c
+    src/jcparam.c src/jcphuff.c src/jctrans.c src/jdapimin.c src/jdatadst.c src/jdatasrc.c src/jdhuff.c src/jdicc.c
+    src/jdinput.c src/jdlhuff.c src/jdmarker.c src/jdmaster.c src/jdphuff.c src/jdtrans.c src/jerror.c src/jfdctflt.c
+    src/jmemmgr.c src/jmemnobs.c src/jpeg_nbits.c src/jaricom.c src/jcarith.c src/jdarith.c
+    src/turbojpeg.c src/transupp.c src/jdatadst-tj.c src/jdatasrc-tj.c src/rdbmp.c src/wrbmp.c src/spng/spng.c)
+file(GLOB wrappers CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/wrapper/j*.c" "${CMAKE_CURRENT_SOURCE_DIR}/src/wrapper/rdp*.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/wrapper/wrp*.c")
+add_library(turbojpeg-static STATIC ${sources} ${wrappers})
+add_library(libjpeg-turbo::turbojpeg-static ALIAS turbojpeg-static)
+add_library(libjpeg-turbo::jpeg-static ALIAS turbojpeg-static)
+target_include_directories(turbojpeg-static PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src" "${CMAKE_CURRENT_BINARY_DIR}"
+    PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src/spng")
+target_compile_definitions(turbojpeg-static PRIVATE BMP_SUPPORTED PNG_SUPPORTED PPM_SUPPORTED SPNG_STATIC)
+target_link_libraries(turbojpeg-static PUBLIC ZLIB::ZLIB)
+if(UNIX)
+    target_link_libraries(turbojpeg-static PUBLIC m)
+endif()

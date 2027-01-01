@@ -1,0 +1,13 @@
+[[version]]
+version = "0.4.0"
+description = "Semantic Versioning 2.0.0 library for modern C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:9885062b640a4a26dbefa1a07f9c1f0a0e092762d13f2974fdf3fdf0c01ced8d"
+published = "2027-01-01T18:00:00Z"
+targets = ["z4kn4fein-semver::z4kn4fein-semver"]
+url = "https://github.com/z4kn4fein/cpp-semver/archive/v0.4.0.tar.gz"
+header = "semver/semver.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:68abe7061a9006c8ce43bf96b2665e56aa2e1fe654ca93afcfb21bdb1bd4418b"

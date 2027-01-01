@@ -1,0 +1,20 @@
+[[version]]
+version = "1.6.5"
+upstream-version = "1.6.5.1"
+description = "A set of additional tools for SObjectizer framework."
+license = "BSD-3-Clause"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:7838ace9d3222a8e893eff135f8d712b7aa04d4e628761f44595627a5d955603"
+published = "2027-01-01T18:00:00Z"
+targets = ["so5extra::so5extra"]
+url = "https://github.com/stiffstream/so5extra/archive/v1.6.5.1.tar.gz"
+header = "so_5_extra/async_op/time_unlimited.hpp"
+
+[version.dependencies]
+asio = "^1.38.2"
+sobjectizer = ">=5.8.7"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:11c309b1399e793e106c9cb0a4450db56650da8abb01f4392e02ac8bb8325b92"

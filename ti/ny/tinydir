@@ -1,0 +1,13 @@
+[[version]]
+version = "1.2.6"
+description = "Lightweight, portable and easy to integrate C directory and file reader"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:1ecbdf8d04b079f8a9404662708d2333d6b72b956effb0d5296d063db3a02b4e"
+published = "2027-01-01T18:00:00Z"
+targets = ["tinydir::tinydir"]
+url = "https://github.com/cxong/tinydir/archive/1.2.6.tar.gz"
+header = "tinydir.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:539aefab3aeb3a1588835bad54d5527c76ce2a8023aadb27d01accd0eb5583ee"

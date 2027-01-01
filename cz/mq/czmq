@@ -1,0 +1,19 @@
+# vcpkg has curl, draft, httpd, lz4, tool, uuid as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.2.1"
+description = "High-level C binding for ZeroMQ"
+license = "MPL-2.0"
+build = "cmake"
+checksum = "sha256:83457cd32a2c2615b8d7ebcf91b198cb0d8df383a2072b96835ab250164d8a83"
+published = "2027-01-01T18:00:00Z"
+targets = ["czmq-static"]
+url = "https://github.com/zeromq/czmq/archive/v4.2.1.tar.gz"
+header = "czmq.h"
+options = { BUILD_TESTING = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5", CZMQ_BUILD_SHARED = "OFF", CZMQ_BUILD_STATIC = "ON", CZMQ_WITH_LIBCURL = "OFF", CZMQ_WITH_LIBMICROHTTPD = "OFF", CZMQ_WITH_LZ4 = "OFF", CZMQ_WITH_NSS = "OFF", CZMQ_WITH_SYSTEMD = "OFF", CZMQ_WITH_UUID = "OFF" }
+
+[version.dependencies]
+zeromq = "^4.3.5"
+
+[version.overlay]
+"Findlibzmq.cmake" = "sha256:01f7896c8ea0bfa73f856bfa9757eaa67c7777c9b3e086677f23d085545d56e4"

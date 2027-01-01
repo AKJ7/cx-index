@@ -1,0 +1,15 @@
+# Clang refuses its headers, so it doesn't build with Xcode's compiler.
+[[version]]
+version = "4.1.1"
+description = "Reactive Extensions for C++"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:054a9be63e66904ecaa552ce56d6458b4545d6da5ea32f5103c7fc379cebb374"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(not(target_os = \"macos\"))"]
+targets = ["rxcpp::rxcpp"]
+url = "https://github.com/ReactiveX/RxCpp/archive/v4.1.1.tar.gz"
+header = "rxcpp/rx.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:3f0483fb549a30fd7d496531204e7e6565b468e04f382fcdfe35316de396fcd9"

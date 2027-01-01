@@ -1,0 +1,18 @@
+# vcpkg has mariadb, mysql, postgresql, sqlite3 as features; they can't be switched on or off here.
+[[version]]
+version = "0.66.0"
+upstream-version = "0.66"
+description = "A type safe embedded domain specific language for SQL queries and results in C++."
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:f0692bc223c3787e1c60cba5341f0b4420292535620b93ca99b1a054f6ca0726"
+published = "2027-01-01T18:00:00Z"
+targets = ["sqlpp11::sqlpp11"]
+url = "https://github.com/rbock/sqlpp11/archive/0.66.tar.gz"
+header = "sqlpp11/sqlpp11.h"
+
+[version.dependencies]
+date = "^3.0.6"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:cac8cf3ce432722171f81c9cd3c9ef4019810870a23888add785ae93a29c0c14"

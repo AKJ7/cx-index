@@ -1,0 +1,11 @@
+[[version]]
+version = "0.1.1"
+description = "Header-only C++17 library provides a string class with std::array fixed-size semantic."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:358509cb08c0ff99083c9e1e1c5caf8dbfdafdd8760b72681a4eefff8c414159"
+published = "2027-01-01T18:00:00Z"
+targets = ["fixed_string::fixed_string"]
+url = "https://github.com/unterumarmung/fixed_string/archive/v0.1.1.tar.gz"
+header = "fixed_string.hpp"
+options = { FIXED_STRING_OPT_BUILD_EXAMPLES = "OFF", FIXED_STRING_OPT_BUILD_TESTS = "OFF", FIXED_STRING_OPT_INSTALL = "ON" }

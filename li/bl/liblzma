@@ -1,0 +1,15 @@
+# vcpkg has tools as features; they can't be switched on or off here.
+[[version]]
+version = "5.8.5"
+description = "Compression library with an API similar to that of zlib."
+license = "0BSD"
+homepage = "https://tukaani.org/xz/"
+build = "cmake"
+checksum = "sha256:bb8cd43164df8cc54ed3359a66a78e8805a1fed0d40c7bac04ba89fac837c4f1"
+published = "2027-01-01T18:00:00Z"
+targets = ["LibLZMA::LibLZMA"]
+url = "https://github.com/tukaani-project/xz/archive/v5.8.5.tar.gz"
+header = "lzma.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:aebded7099562eac7e0399befa08b98ea494843341d94478142ee2baca1f9e51"

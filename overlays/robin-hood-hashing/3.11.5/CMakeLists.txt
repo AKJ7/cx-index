@@ -1,0 +1,11 @@
+# Upstream's release lacks an #include <cstdint>, which newer compilers need; the option stands in for it.
+cmake_minimum_required(VERSION 3.16)
+project(robin-hood-hashing LANGUAGES CXX)
+add_library(robin-hood-hashing INTERFACE)
+add_library(robin-hood-hashing::robin-hood-hashing ALIAS robin-hood-hashing)
+target_include_directories(robin-hood-hashing INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/src/include")
+if(MSVC)
+    target_compile_options(robin-hood-hashing INTERFACE /FIcstdint)
+else()
+    target_compile_options(robin-hood-hashing INTERFACE "SHELL:-include cstdint")
+endif()

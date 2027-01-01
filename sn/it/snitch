@@ -1,0 +1,13 @@
+[[version]]
+version = "1.3.2"
+description = "Lightweight C++20 testing framework."
+license = "BSL-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:5b3a0af7e5637f02ac95652f2238b89eb227b4881bf4e5ffc6935f184ff11626"
+published = "2027-01-01T18:00:00Z"
+targets = ["snitch::snitch"]
+url = "https://github.com/snitch-org/snitch/archive/v1.3.2.tar.gz"
+header = "snitch/snitch.hpp"
+options = { CMAKE_CXX_STANDARD = "20", SNITCH_DEFINE_MAIN = "0", SNITCH_DO_TEST = "OFF" }

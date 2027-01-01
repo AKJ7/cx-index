@@ -1,0 +1,13 @@
+[[version]]
+version = "1.4.0"
+description = "A simple C++ header-only template library implementing matching using wildcards"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:da8846215df2c1493e9796392d9e17ca2da8cfeae0f718fe1d6e0544cbcfaa0f"
+published = "2027-01-01T18:00:00Z"
+targets = ["wildcards::wildcards"]
+url = "https://github.com/zemasoft/wildcards/archive/v1.4.0.tar.gz"
+header = "wildcards.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:22185de67d8207c187d7563f7527ae69ff9ea29f698eedf754d292dd7c606664"

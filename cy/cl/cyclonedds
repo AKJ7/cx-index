@@ -1,0 +1,15 @@
+# vcpkg has ddsperf, deadline-missed, idlc, ipv6, lifespan, security, shm, source-specific-multicast, ssl, topic-discovery, type-discovery as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg supports it on: !uwp & !(arm64 & windows)
+[[version]]
+version = "0.10.5"
+description = "Eclipse Cyclone DDS is a very performant and robust open-source implementation of the OMG DDS specification"
+license = "EPL-2.0 OR BSD-3-Clause"
+homepage = "https://cyclonedds.io"
+build = "cmake"
+checksum = "sha256:ec3ec898c52b02f939a969cd1a276e219420e5e8419b21cea276db35b4821848"
+published = "2027-01-01T18:00:00Z"
+targets = ["CycloneDDS::ddsc"]
+url = "https://github.com/eclipse-cyclonedds/cyclonedds/archive/0.10.5.tar.gz"
+header = "dds/dds.h"
+options = { BUILD_DDSPERF = "OFF", BUILD_DOCS = "OFF", BUILD_EXAMPLES = "OFF", BUILD_IDLC = "OFF", BUILD_TESTING = "OFF", ENABLE_SECURITY = "OFF", ENABLE_SHM = "OFF", ENABLE_SSL = "OFF", WERROR = "OFF" }

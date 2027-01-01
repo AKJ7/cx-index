@@ -1,0 +1,14 @@
+# vcpkg has winapi as features; they can't be switched on or off here.
+[[version]]
+version = "4.0.1"
+upstream-version = "4.0.1.0"
+description = "Lightweight TIFF reader/writer library"
+license = "LGPL-3.0-only"
+homepage = "https://jkriege2.github.io/TinyTIFF/"
+build = "cmake"
+checksum = "sha256:6272640f308345c3eb21a3d2575eb07ad5780f32bca674f06e00df3bdf0c595c"
+published = "2027-01-01T18:00:00Z"
+targets = ["TinyTIFF"]
+url = "https://github.com/jkriege2/TinyTIFF/archive/4.0.1.0.tar.gz"
+header = "tinytiffwriter.h"
+options = { TinyTIFF_BUILD_TESTS = "OFF" }

@@ -1,0 +1,13 @@
+# vcpkg has docs as features; they can't be switched on or off here.
+[[version]]
+version = "0.1.2"
+description = "Transducers for C++"
+license = "BSL-1.0"
+homepage = "https://sinusoid.es/zug/"
+build = "cmake"
+checksum = "sha256:75ff666a4ce1615b3ca26abbb17b10f5cb5cf5f86c9c293ec430c34750d3ea27"
+published = "2027-01-01T18:00:00Z"
+targets = ["zug"]
+url = "https://github.com/arximboldi/zug/archive/v0.1.2.tar.gz"
+header = "zug/compose.hpp"
+options = { zug_BUILD_EXAMPLES = "OFF", zug_BUILD_TESTS = "OFF" }

@@ -1,0 +1,10 @@
+[[version]]
+version = "1.8.0"
+description = "A C++11 header-only single file port of Flatbush"
+license = "MIT AND BSL-1.0"
+build = "cmake"
+checksum = "sha256:bca785ed8d0b402cb91ba66e639a2c269f8c82cd9230c87cb1269f9454b25c1b"
+published = "2027-01-01T18:00:00Z"
+targets = ["flatbush"]
+url = "https://github.com/chusitoo/flatbush/archive/v1.8.0.tar.gz"
+header = "flatbush.h"

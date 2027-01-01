@@ -1,0 +1,11 @@
+[[version]]
+version = "0.9.6"
+description = "Header-only C++17 dual-number library for exact forward-mode automatic differentiation"
+license = "MPL-2.0"
+build = "cmake"
+checksum = "sha256:5db3375a8c54dd50fce12040401ae8ae2412a13ee92467f11c04ecc14c7538a7"
+published = "2027-01-01T18:00:00Z"
+targets = ["cppduals::duals"]
+url = "https://gitlab.com/tesch1/cppduals/-/archive/v0.9.6/cppduals-v0.9.6.tar.gz"
+header = "duals/dual"
+options = { CPPDUALS_BENCHMARK = "OFF", CPPDUALS_TESTING = "OFF" }

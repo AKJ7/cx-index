@@ -1,0 +1,19 @@
+# Its dependency curl is for Unix only in this index.
+[[version]]
+version = "0.5.3"
+description = "Simple REST client for C++. It wraps libcurl for HTTP requests."
+license = "MIT"
+homepage = "https://code.mrtazz.com/restclient-cpp/"
+build = "cmake"
+checksum = "sha256:ca450e15d9b9724234d234686f22862eef97b776cbebb433382830974949d6f2"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["restclient-cpp::restclient-cpp"]
+url = "https://github.com/mrtazz/restclient-cpp/archive/0.5.3.tar.gz"
+header = "restclient-cpp/restclient.h"
+
+[version.dependencies]
+curl = "^8.24.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1ff46d0815290b20cfc46a94a68753120d8ef56a1a43ea42b951d5105cd3c9c1"

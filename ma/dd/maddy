@@ -1,0 +1,10 @@
+[[version]]
+version = "1.6.0"
+description = "C++ Markdown to HTML header-only parser library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:811b19efbc2fbf1957486ed78aabaf5d164d15f84464f7b4a7033b44591845c5"
+published = "2027-01-01T18:00:00Z"
+targets = ["maddy"]
+url = "https://github.com/progsource/maddy/archive/1.6.0.tar.gz"
+header = "maddy/parser.h"

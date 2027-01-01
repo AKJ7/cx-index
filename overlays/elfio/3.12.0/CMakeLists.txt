@@ -1,0 +1,11 @@
+# Upstream's release lacks an #include <cstdint>, which newer compilers need; the option stands in for it.
+cmake_minimum_required(VERSION 3.16)
+project(elfio LANGUAGES CXX)
+add_library(elfio INTERFACE)
+add_library(elfio::elfio ALIAS elfio)
+target_include_directories(elfio INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}")
+if(MSVC)
+    target_compile_options(elfio INTERFACE /FIcstdint)
+else()
+    target_compile_options(elfio INTERFACE "SHELL:-include cstdint")
+endif()

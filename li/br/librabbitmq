@@ -1,0 +1,13 @@
+# vcpkg has ssl as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.18.2"
+description = "A C-language AMQP client library for use with v2.0+ of the RabbitMQ broker."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:eacc03355e911d7b03fbc7ba34a33ea8c7d7f416511cb25d580d6a0a7dcd058b"
+published = "2027-01-01T18:00:00Z"
+targets = ["rabbitmq::rabbitmq-static"]
+url = "https://github.com/alanxz/rabbitmq-c/archive/v0.18.2.tar.gz"
+header = "rabbitmq-c/amqp.h"
+options = { BUILD_EXAMPLES = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", BUILD_TESTING = "OFF", BUILD_TOOLS = "OFF", ENABLE_SSL_SUPPORT = "OFF" }

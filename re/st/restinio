@@ -1,0 +1,19 @@
+[[version]]
+version = "0.7.10"
+description = "A header-only C++17 library that gives you an embedded HTTP/Websocket server targeted primarily for asynchronous processing of HTTP-requests."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:f680281dfdf211172746869e6b975ba7a417c0ab659611dfc28483af30d64d6c"
+published = "2027-01-01T18:00:00Z"
+targets = ["restinio::restinio"]
+url = "https://github.com/stiffstream/restinio/archive/v0.7.10.tar.gz"
+header = "restinio/core.hpp"
+
+[version.dependencies]
+asio = "^1.38.2"
+expected-lite = "^0.10.0"
+fmt = "^12.2.1"
+llhttp = "^9.4.4"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:e44e738866cf5155a7d048474353e8488aa2b4657471d5b52fc680d91550a536"

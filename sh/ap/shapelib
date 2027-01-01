@@ -1,0 +1,13 @@
+# vcpkg has contrib, tools as features; they can't be switched on or off here.
+[[version]]
+version = "1.6.3"
+description = "Shapefile C Library is simple C API for reading and writing ESRI Shapefiles"
+license = "MIT OR LGPL-2.0-or-later"
+homepage = "https://download.osgeo.org/shapelib"
+build = "cmake"
+checksum = "sha256:b8d7c886a0344a51116f68757a9bedbe2015a93a843dbffd556ab62025cce19d"
+published = "2027-01-01T18:00:00Z"
+targets = ["shp"]
+url = "http://download.osgeo.org/shapelib/shapelib-1.6.3.zip"
+header = "shapefil.h"
+options = { BUILD_APPS = "OFF", BUILD_SHAPELIB_CONTRIB = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_TESTING = "OFF", USE_RPATH = "OFF" }

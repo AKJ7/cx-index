@@ -1,0 +1,10 @@
+[[version]]
+version = "1.5.3"
+description = "Drop-in replacement for std::optional that does not waste memory unnecessarily"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:159974ea51fc1273cb4e642666d4f00b3bb1adbf15c0a35ec7315fec67e7c9ac"
+published = "2027-01-01T18:00:00Z"
+targets = ["tiny-optional::tiny-optional"]
+url = "https://github.com/Sedeniono/tiny-optional/archive/v1.5.3.tar.gz"
+header = "tiny/optional.h"

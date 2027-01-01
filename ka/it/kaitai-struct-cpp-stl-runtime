@@ -1,0 +1,20 @@
+# Strings are not converted from other encodings, which needs iconv.
+# vcpkg has iconv as features; they can't be switched on or off here.
+[[version]]
+version = "0.11.0"
+upstream-version = "0.11"
+description = "Kaitai Struct is a declarative language used for describe various binary data structures, laid out in files or in memory. This library implements Kaitai Struct API for C++ using STL"
+license = "MIT"
+homepage = "https://kaitai.io"
+build = "cmake"
+checksum = "sha256:55f62b0d97e9f8df6db4e4577c6343d6ad95705a4ce6437bf25bf184c06840d2"
+published = "2027-01-01T18:00:00Z"
+targets = ["kaitai-struct-cpp-stl-runtime::kaitai-struct-cpp-stl-runtime"]
+url = "https://github.com/kaitai-io/kaitai_struct_cpp_stl_runtime/archive/0.11.tar.gz"
+header = "kaitai/kaitaistruct.h"
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:445f45cf8c3bdf1ba051125f636d15a310fc197f6ee199cb54b66e61d47dc4e0"

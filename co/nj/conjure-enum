@@ -1,0 +1,15 @@
+[[version]]
+version = "1.2.0"
+description = "Lightweight header-only C++20 enum and typename reflection."
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:f02a90737ce1431f1866aa3b0add87af43d041613808c9c24e89ff4f3cb44231"
+published = "2027-01-01T18:00:00Z"
+targets = ["conjure-enum::conjure-enum"]
+url = "https://github.com/fix8mt/conjure_enum/archive/v1.2.0.tar.gz"
+header = "fix8/conjure_enum.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a7e664ecf4a5a4839a72c93b46aa9460c7c25dca7e146d80d4b7dabf5baea291"

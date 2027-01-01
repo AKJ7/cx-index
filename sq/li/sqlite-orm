@@ -1,0 +1,17 @@
+[[version]]
+version = "1.10.0"
+upstream-version = "1.10"
+description = "SQLite ORM light header only library for modern C++"
+license = "AGPL-3.0-or-later OR MIT"
+build = "cmake"
+checksum = "sha256:03cb5de12a1aba05b4a3b3e00206417dcd4d66f753f5d97dc702eaadfb4bd3e9"
+published = "2027-01-01T18:00:00Z"
+targets = ["sqlite-orm::sqlite-orm"]
+url = "https://github.com/fnc12/sqlite_orm/archive/v1.10.tar.gz"
+header = "sqlite_orm/sqlite_orm.h"
+
+[version.dependencies]
+sqlite3 = "^3.55.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:e617756b278311a09504e95c48a37bb0775d586d973a5245c8e29156ad78e81f"

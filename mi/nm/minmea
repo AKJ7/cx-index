@@ -1,0 +1,13 @@
+[[version]]
+version = "1.0.0"
+description = "minmea, a lightweight GPS NMEA 0183 parser library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:db1295d849d296ab22652a03b779215125e671eccbf2384f5d21af0041fd66f9"
+published = "2027-01-01T18:00:00Z"
+targets = ["minmea::minmea"]
+url = "https://github.com/kosma/minmea/archive/v1.0.0.tar.gz"
+header = "minmea.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:8dedd7e0fe5a497b7778e48217cd5a70f3048dd45b3eb5f0517e041a93b4179e"

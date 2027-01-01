@@ -1,0 +1,15 @@
+# macOS and Windows need other settings than the ones in the overlay.
+[[version]]
+version = "3.2.0"
+description = "libmodbus is a free software library to send/receive data with a device which respects the Modbus protocol"
+license = "LGPL-2.1-or-later"
+build = "cmake"
+checksum = "sha256:0c61007b2815daf452618f8b877d15cdcd376b71ad5dbd06b330d70f53b2ccaa"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(target_os = \"linux\")"]
+targets = ["libmodbus::libmodbus"]
+url = "https://github.com/stephane/libmodbus/archive/v3.2.0.tar.gz"
+header = "modbus.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:aea9ea138c6554cf02ca292eaf57a04827c5d19ea394141aaf25ba29dd13e16e"

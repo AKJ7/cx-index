@@ -1,0 +1,10 @@
+# Upstream's target doesn't say where its headers are.
+cmake_minimum_required(VERSION 3.16)
+project(usrsctp LANGUAGES C)
+find_package(Threads REQUIRED)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/usrsctplib/*.c" "${CMAKE_CURRENT_SOURCE_DIR}/usrsctplib/netinet/*.c" "${CMAKE_CURRENT_SOURCE_DIR}/usrsctplib/netinet6/*.c")
+add_library(usrsctp STATIC ${sources})
+add_library(usrsctp::usrsctp ALIAS usrsctp)
+target_include_directories(usrsctp PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/usrsctplib")
+target_compile_definitions(usrsctp PRIVATE __Userspace__ SCTP_SIMPLE_ALLOCATOR SCTP_PROCESS_LEVEL_LOCKS)
+target_link_libraries(usrsctp PUBLIC Threads::Threads)

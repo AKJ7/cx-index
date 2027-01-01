@@ -1,0 +1,14 @@
+[[version]]
+version = "3.12.0"
+upstream-version = "3.12"
+description = "A header-only C++ library intended for reading and generating files in the ELF binary format."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e4ebc9ce3d6916461bc3e7765bb45e6210f0a9b93978bf91e59b05388c024489"
+published = "2027-01-01T18:00:00Z"
+targets = ["elfio::elfio"]
+url = "https://github.com/serge1/ELFIO/archive/Release_3.12.tar.gz"
+header = "elfio/elfio.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:bc07c46c12e8ab4c6b1256cca9f01d699e5a234bc5fdc5820eb269bfe05c1943"

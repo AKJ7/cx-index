@@ -1,0 +1,13 @@
+# Upstream's target doesn't say where its headers are.
+cmake_minimum_required(VERSION 3.16)
+project(unittest-cpp LANGUAGES CXX)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/UnitTest++/*.cpp")
+if(WIN32)
+    file(GLOB platform CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/UnitTest++/Win32/*.cpp")
+else()
+    file(GLOB platform CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/UnitTest++/Posix/*.cpp")
+endif()
+list(APPEND sources ${platform})
+add_library(unittest-cpp STATIC ${sources})
+add_library(unittest-cpp::unittest-cpp ALIAS unittest-cpp)
+target_include_directories(unittest-cpp PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")

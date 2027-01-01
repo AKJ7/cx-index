@@ -1,0 +1,11 @@
+[[version]]
+version = "1.26.0"
+upstream-version = "1.26"
+description = "Dirent is a C/C++ programming interface that allows programmers to retrieve information about files and directories under Linux/UNIX. This project provides Linux compatible Dirent interface for Microsoft Windows."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:a91662ee5243d2dae5aee7ed8527f95097afda517cc5cc7ca2699648a74a419c"
+published = "2027-01-01T18:00:00Z"
+targets = ["dirent"]
+url = "https://github.com/tronkko/dirent/archive/1.26.tar.gz"
+header = "dirent.h"

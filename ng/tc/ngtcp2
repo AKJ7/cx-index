@@ -1,0 +1,13 @@
+# The transport alone: a TLS library has to be connected by its user.
+# vcpkg has gnutls, openssl, wolfssl as features; they can't be switched on or off here.
+[[version]]
+version = "1.27.1"
+description = "ngtcp2 project is an effort to implement RFC9000 QUIC protocol."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:01a8357d3a99f3acff9ab030964ce956c323e339a91fbacb159e6b0e1e7956ed"
+published = "2027-01-01T18:00:00Z"
+targets = ["ngtcp2_static"]
+url = "https://github.com/ngtcp2/ngtcp2/archive/v1.27.1.tar.gz"
+header = "ngtcp2/ngtcp2.h"
+options = { BUILD_TESTING = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Libev = "ON", CMAKE_DISABLE_FIND_PACKAGE_Libnghttp3 = "ON", CMAKE_INSTALL_DOCDIR = "share/ngtcp2", ENABLE_LIB_ONLY = "ON", ENABLE_OPENSSL = "OFF", ENABLE_SHARED_LIB = "OFF", ENABLE_STATIC_LIB = "ON" }

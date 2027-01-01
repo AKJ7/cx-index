@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.0.0"
+description = "A lightweight Chinese/Cantonese to Pinyin library."
+license = "Apache-2.0 AND CC-BY-SA-4.0 AND CC-BY-SA-3.0"
+build = "cmake"
+checksum = "sha256:f2b96e5891f6c0626bb2bee532ddd02b21060b2e86b11f3db7169bf09abe053a"
+published = "2027-01-01T18:00:00Z"
+targets = ["cpp-pinyin2::cpp-pinyin2"]
+url = "https://github.com/wolfgitpr/cpp-pinyin/archive/v2.0.0.tar.gz"
+header = "cpp-pinyin2/core/Engine.h"

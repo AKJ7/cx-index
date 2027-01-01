@@ -1,0 +1,14 @@
+# Foundation, XML, JSON, Util and Net. The others need OpenSSL or a database.
+# vcpkg has activerecord, activerecord-compiler, cpp-parser, crypto, data, encodings, encodings-compiler, json, jwt, mariadb, mongodb, mysql, net, netssl, odbc, pagecompiler, pagecompiler-file2page, pdf, pocodoc, postgresql, prometheus, redis, sevenzip, sqlite, util, xml, zip as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.15.4"
+description = "Modern, powerful open source C++ class libraries for building network and internet-based applications that run on desktop, server, mobile and embedded systems."
+license = "BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT AND Zlib"
+build = "cmake"
+checksum = "sha256:4635007f593646b3db8754bbb31ded34cd533487519d4d4a45c788dbff3fe07f"
+published = "2027-01-01T18:00:00Z"
+targets = ["Poco::Foundation", "Poco::XML", "Poco::JSON", "Poco::Util", "Poco::Net"]
+url = "https://github.com/pocoproject/poco/archive/poco-1.15.4-release.tar.gz"
+header = "Poco/Foundation.h"
+options = { ENABLE_ACTIVERECORD = "OFF", ENABLE_ACTIVERECORD_COMPILER = "OFF", ENABLE_APACHECONNECTOR = "OFF", ENABLE_CPPPARSER = "OFF", ENABLE_CRYPTO = "OFF", ENABLE_DATA = "OFF", ENABLE_DATA_MYSQL = "OFF", ENABLE_DATA_ODBC = "OFF", ENABLE_DATA_POSTGRESQL = "OFF", ENABLE_DATA_SQLITE = "OFF", ENABLE_DATA_SQL_SERVER_BIG_STRINGS = "OFF", ENABLE_DNSSD = "OFF", ENABLE_DNSSD_AVAHI = "OFF", ENABLE_ENCODINGS_COMPILER = "OFF", ENABLE_FASTLOGGER = "OFF", ENABLE_JSON = "ON", ENABLE_JWT = "OFF", ENABLE_MONGODB = "OFF", ENABLE_NET = "ON", ENABLE_NETSSL = "OFF", ENABLE_PAGECOMPILER = "OFF", ENABLE_PAGECOMPILER_FILE2PAGE = "OFF", ENABLE_POCODOC = "OFF", ENABLE_PROMETHEUS = "OFF", ENABLE_REDIS = "OFF", ENABLE_SAMPLES = "OFF", ENABLE_TESTS = "OFF", ENABLE_UTIL = "ON", ENABLE_XML = "ON", ENABLE_ZIP = "OFF", POCO_MINIMAL_BUILD = "ON", POCO_UNBUNDLED = "OFF" }

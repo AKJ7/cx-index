@@ -1,0 +1,13 @@
+# Upstream has only Autotools.
+cmake_minimum_required(VERSION 3.16)
+project(libmodbus LANGUAGES C)
+set(LIBMODBUS_VERSION_MAJOR 3)
+set(LIBMODBUS_VERSION_MINOR 2)
+set(LIBMODBUS_VERSION_MICRO 0)
+set(LIBMODBUS_VERSION 3.2.0)
+configure_file(src/modbus-version.h.in "${CMAKE_CURRENT_BINARY_DIR}/modbus-version.h" @ONLY)
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/config.h" "#define _GNU_SOURCE 1\n#define HAVE_ACCEPT4 1\n#define HAVE_NETINET_IN_H 1\n#define HAVE_NETINET_IP_H 1\n#define HAVE_NETINET_TCP_H 1\n#define HAVE_ARPA_INET_H 1\n#define HAVE_DECL_TIOCSRS485 0\n#define HAVE_DECL_TIOCM_RTS 0\n")
+add_library(libmodbus STATIC src/modbus.c src/modbus-data.c src/modbus-rtu.c src/modbus-tcp.c)
+add_library(libmodbus::libmodbus ALIAS libmodbus)
+target_include_directories(libmodbus PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src" "${CMAKE_CURRENT_BINARY_DIR}")
+target_compile_definitions(libmodbus PRIVATE _GNU_SOURCE HAVE_ACCEPT4 HAVE_NETINET_IN_H HAVE_NETINET_IP_H)

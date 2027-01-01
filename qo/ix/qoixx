@@ -1,0 +1,15 @@
+[[version]]
+version = "0.1.7"
+description = "Single Header Quite Fast QOI(Quite OK Image Format) Implementation written in C++20"
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:9da53e0fc035f4b75f872a196a76cd870b63568612254035dadc84e46f47d779"
+published = "2027-01-01T18:00:00Z"
+targets = ["qoixx::qoixx"]
+url = "https://github.com/wx257osn2/qoixx/archive/v0.1.7.tar.gz"
+header = "qoixx.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:655e52aadb3cfc61744f0bb4299c06efb6d986b4e8adb53c8c72769f9c9f4774"

@@ -1,0 +1,13 @@
+# Without the renderer, which needs fontconfig.
+# vcpkg has gdi, renderer as features; they can't be switched on or off here.
+[[version]]
+version = "1.1.2"
+description = "Portable ARIB STD-B24 caption decoder/renderer"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:649b50bde99272b97c66af2a8400163e2f84eae072d252daa26baaaf0866a1c2"
+published = "2027-01-01T18:00:00Z"
+targets = ["aribcaption::aribcaption"]
+url = "https://github.com/xqq/libaribcaption/archive/v1.1.2.tar.gz"
+header = "aribcaption/aribcaption.h"
+options = { ARIBCC_BUILD_TESTS = "OFF", ARIBCC_NO_RENDERER = "ON", ARIBCC_SHARED_LIBRARY = "OFF", ARIBCC_USE_EMBEDDED_FREETYPE = "OFF", ARIBCC_USE_FONTCONFIG = "OFF", ARIBCC_USE_FREETYPE = "OFF" }

@@ -1,0 +1,10 @@
+# Upstream's target doesn't say where its headers are, one of which its configuration writes.
+cmake_minimum_required(VERSION 3.16)
+project(fruit-top LANGUAGES CXX)
+set(BUILD_SHARED_LIBS OFF)
+include(GNUInstallDirs)
+include_directories("${CMAKE_CURRENT_SOURCE_DIR}/include" "${CMAKE_CURRENT_BINARY_DIR}/include")
+add_subdirectory(configuration)
+add_subdirectory(src)
+target_include_directories(fruit PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include" "${CMAKE_CURRENT_BINARY_DIR}/include")
+target_compile_features(fruit PUBLIC cxx_std_11)

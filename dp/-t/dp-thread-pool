@@ -1,0 +1,13 @@
+[[version]]
+version = "0.8.0"
+description = "dp::thread_pool - fast, lightweight C++20 thread pool."
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:3554d65497d5b6bc7bccb00f90ed9f5af5d429deecb8887c5cd49a9a2a550e2b"
+published = "2027-01-01T18:00:00Z"
+targets = ["dp::thread-pool"]
+url = "https://github.com/ptsouchlos/thread-pool/archive/0.8.0.tar.gz"
+header = "thread_pool/thread_pool.h"
+options = { TP_BUILD_BENCHMARKS = "OFF", TP_BUILD_EXAMPLES = "OFF", TP_BUILD_TESTS = "OFF", TP_CXX_STANDARD = "20" }

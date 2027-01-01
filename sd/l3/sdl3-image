@@ -1,0 +1,18 @@
+# JPEG and PNG are read with the stb_image that it contains. AVIF, JPEG XL, TIFF and WebP are left out.
+# vcpkg has avif, jpeg, jxl, png, tiff, webp as features; they can't be switched on or off here.
+[[version]]
+version = "3.4.10"
+description = "SDL_image is an image file loading library. It loads images as SDL surfaces and textures, and supports the following formats: AVIF, BMP, GIF, JPEG, JPEG XL, LBM, PCX, PNG, PNM, TGA, TIFF, WEBP, XCF, XPM, XV"
+license = "Zlib AND MIT"
+build = "cmake"
+checksum = "sha256:c7e91e0ab75b8f7dd47b55a269bc5991b13543df8af73adaed8d640dde315411"
+published = "2027-01-01T18:00:00Z"
+targets = ["sdl3-image::sdl3-image"]
+url = "https://github.com/libsdl-org/SDL_image/archive/release-3.4.10.tar.gz"
+header = "SDL3_image/SDL_image.h"
+
+[version.dependencies]
+sdl3 = "^3.4.22"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a5b251ac1cc2f02b11b14c076038fa5fba70140074a270c46ffe6fd35dcb9517"

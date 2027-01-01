@@ -1,0 +1,10 @@
+# Upstream's target doesn't say where its headers are.
+cmake_minimum_required(VERSION 3.16)
+project(libdmtx LANGUAGES C)
+add_library(libdmtx STATIC dmtx.c)
+add_library(libdmtx::libdmtx ALIAS libdmtx)
+target_include_directories(libdmtx PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(libdmtx PRIVATE VERSION="0.7.8")
+if(UNIX)
+    target_link_libraries(libdmtx PUBLIC m)
+endif()

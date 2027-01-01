@@ -1,0 +1,13 @@
+# vcpkg has gens-emulator, gx-emulator, mame-ym2608-emulator, mame-ym2612-emulator, midi-sequencer, mus, np2-emulator, nuked-emulator, pmdwin-emulator, xmi as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.5.1"
+description = "libOPNMIDI is a free Software MIDI synthesizer library with OPN2 (YM2612) and OPNA (YM2608) emulation"
+license = "LGPL-2.1-or-later OR GPL-2.0-or-later OR GPL-3.0-or-later OR MIT"
+build = "cmake"
+checksum = "sha256:be287f68fae1c9c4927203d15411d52019cc23a8ef98e20685e5213531a7a0d7"
+published = "2027-01-01T18:00:00Z"
+targets = ["OPNMIDI_static"]
+url = "https://github.com/Wohlstand/libOPNMIDI/archive/v1.5.1.tar.gz"
+header = "opnmidi.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", USE_VGM_FILE_DUMPER = "OFF", WITH_WOPN2HPP = "OFF" }

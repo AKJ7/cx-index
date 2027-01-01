@@ -1,0 +1,19 @@
+# Without the SIMD code, which needs NASM: several times slower, same results.
+# vcpkg has jpeg7, jpeg8, tools, turbojpeg as features; they can't be switched on or off here.
+[[version]]
+version = "3.2.2"
+description = "libjpeg-turbo is a JPEG image codec that uses SIMD instructions (MMX, SSE2, NEON, AltiVec) to accelerate baseline JPEG compression and decompression on x86, x86-64, ARM, and PowerPC systems."
+license = "BSD-3-Clause AND IJG"
+homepage = "https://libjpeg-turbo.org/"
+build = "cmake"
+checksum = "sha256:4472c52069c5e42ceb073ecf56cfb88c832227c7e04a6d2b53fe32cd47c7e4d9"
+published = "2027-01-01T18:00:00Z"
+targets = ["libjpeg-turbo::turbojpeg-static"]
+url = "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/3.2.2.tar.gz"
+header = "turbojpeg.h"
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:70c47a5f3ae4e2ccfea4d0ac2e95c9d113ebb7ab2ce8f66be51c0512caff2eaf"

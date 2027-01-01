@@ -1,0 +1,19 @@
+# Without HarfBuzz and PlutoSVG: no complex scripts and no color emoji.
+# vcpkg has harfbuzz, svg as features; they can't be switched on or off here.
+[[version]]
+version = "3.2.2"
+description = "A library for rendering TrueType fonts with SDL"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:ff6b81d3dc39d843cc3ead6dedd68043a79513d266792ea89445547ef4e9b073"
+published = "2027-01-01T18:00:00Z"
+targets = ["sdl3-ttf::sdl3-ttf"]
+url = "https://github.com/libsdl-org/SDL_ttf/archive/release-3.2.2.tar.gz"
+header = "SDL3_ttf/SDL_ttf.h"
+
+[version.dependencies]
+freetype = "^2.15.0"
+sdl3 = "^3.4.22"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:b8e11a93d48aba305695003b4a3ae867ddf6585f8b5a171206637e9b559d13fc"

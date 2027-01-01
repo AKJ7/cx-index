@@ -1,0 +1,14 @@
+# The API and the SDK. The exporters are left out: they need curl, protobuf or gRPC.
+# vcpkg has elasticsearch, etw, geneva, opentracing, otlp-file, otlp-grpc, otlp-http, prometheus, user-events, zipkin as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.30.0"
+description = "OpenTelemetry is a collection of tools, APIs, and SDKs."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:85aae7a42d7b71d17e510ddebc85db622d9078cc6d29cf9fb7373014b063859f"
+published = "2027-01-01T18:00:00Z"
+targets = ["opentelemetry_api", "opentelemetry_sdk", "opentelemetry_trace", "opentelemetry_metrics", "opentelemetry_logs"]
+url = "https://github.com/open-telemetry/opentelemetry-cpp/archive/v1.30.0.tar.gz"
+header = "opentelemetry/trace/provider.h"
+options = { BUILD_TESTING = "OFF", OTELCPP_BUILD_TESTING = "OFF", OTELCPP_INSTALL = "OFF", OTELCPP_WITH_ABSEIL = "OFF", OTELCPP_WITH_BENCHMARK = "OFF", OTELCPP_WITH_EXAMPLES = "OFF", OTELCPP_WITH_FUNC_TESTS = "OFF" }

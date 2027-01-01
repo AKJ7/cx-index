@@ -1,0 +1,16 @@
+[[version]]
+version = "3.2.0"
+description = "A simple, cross-platform wrapper over TCP/IP sockets."
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:195036ba82322e03fd3562149634fb582e5e9298ccc6cb2c5e362bf40c5018be"
+published = "2027-01-01T18:00:00Z"
+targets = ["sdl3-net::sdl3-net"]
+url = "https://github.com/libsdl-org/SDL_net/archive/release-3.2.0.tar.gz"
+header = "SDL3_net/SDL_net.h"
+
+[version.dependencies]
+sdl3 = "^3.4.22"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:3bfb1057d8e5140100ea3186f16b635a66cb02507ac07d11e1241c84fa07da10"

@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.3.5"
+description = "Light and self-contained implementation of C++17 parallel algorithms."
+license = "BSD-2-Clause OR BSL-1.0 OR MIT"
+build = "cmake"
+checksum = "sha256:9a732edc2814f4e4c24351e558853fe1b7f06271054fd109ca97c752dde99efd"
+published = "2027-01-01T18:00:00Z"
+targets = ["poolSTL::poolSTL"]
+url = "https://github.com/alugowski/poolSTL/archive/v0.3.5.tar.gz"
+header = "poolstl/poolstl.hpp"

@@ -1,0 +1,10 @@
+[[version]]
+version = "1.3.1"
+description = "Just another header-only C++17 CSV parser."
+license = "Unlicense"
+build = "cmake"
+checksum = "sha256:10e6019515ef0c16349b96ffb11f75ab58f546faf28b275ad4be3eb00b17a36c"
+published = "2027-01-01T18:00:00Z"
+targets = ["commata"]
+url = "https://github.com/furfurylic/commata/archive/v1.3.1.tar.gz"
+header = "commata/parse_csv.hpp"

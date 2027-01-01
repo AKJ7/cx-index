@@ -1,0 +1,19 @@
+# Its dependency openssl is for Unix only in this index.
+[[version]]
+version = "1.5.1"
+description = "JSON Web Token library for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:7e5ec6891254c8f00128952ed6b9a73d827539136c3b804563521a0042abe72c"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["cpp-jwt::cpp-jwt"]
+url = "https://github.com/arun11299/cpp-jwt/archive/v1.5.1.tar.gz"
+header = "jwt/jwt.hpp"
+
+[version.dependencies]
+nlohmann-json = "^3.12.0"
+openssl = "^3.5.10"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:13104d05d83641ba446c3686929b51204e0862af1312ce6b15b62c57dfc699fe"

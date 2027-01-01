@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.4.6"
+description = "MIDI software synthesizer library."
+license = "LGPL-3.0-only"
+build = "cmake"
+checksum = "sha256:051b8c51699af594ddd3e4e3b06bad3564e9499c3c6b9e6f880cb2f92bcfa9c8"
+published = "2027-01-01T18:00:00Z"
+targets = ["libwildmidi-static"]
+url = "https://github.com/Mindwerks/wildmidi/archive/wildmidi-0.4.6.tar.gz"
+header = "wildmidi_lib.h"
+options = { BUILD_SHARED_LIBS = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5", WANT_PLAYER = "OFF", WANT_STATIC = "ON" }

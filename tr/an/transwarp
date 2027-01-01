@@ -1,0 +1,13 @@
+[[version]]
+version = "2.2.3"
+description = "A header-only C++ library for task concurrency"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:258ef6d511390bf813e4c33faed37556812acd273126cc02c3aea51fee359400"
+published = "2027-01-01T18:00:00Z"
+targets = ["transwarp::transwarp"]
+url = "https://github.com/bloomen/transwarp/archive/2.2.3.tar.gz"
+header = "transwarp.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:9e7cabd2a71e3676f48f8ce9c2064e4c2f20c5c6265c69f87887b8bd261bc144"

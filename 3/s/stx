@@ -1,0 +1,12 @@
+# vcpkg has backtrace as features; they can't be switched on or off here.
+[[version]]
+version = "1.0.5"
+description = "STX is a collection of libraries and utilities designed to make working with C++ easier and less error-prone."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:d21a1895bc7057c8c6118a042ec39f364b2ad768394d4facb2fd64b73b07d97f"
+published = "2027-01-01T18:00:00Z"
+targets = ["stx::stx"]
+url = "https://github.com/lamarrr/STX/archive/v1.0.5.tar.gz"
+header = "stx/result.h"
+options = { STX_BUILD_DOCS = "OFF", STX_BUILD_TESTS = "OFF", STX_ENABLE_BACKTRACE = "OFF" }

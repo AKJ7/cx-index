@@ -1,0 +1,24 @@
+# With OpenSSL and zlib. HTTP/2, HTTP/3, Brotli, Zstandard, SSH, IDN and LDAP are left out.
+# HAVE_... are answers to upstream's questions about OpenSSL, which isn't built yet when CMake asks them.
+# vcpkg has brotli, c-ares, gnutls, gsasl, gssapi, http2, http3, httpsrr, idn, idn2, ldap, mbedtls, openssl, psl, ssh, ssl, ssls-export, sspi, tool, websockets, winidn, wolfssl, zstd as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "8.24.0"
+description = "A library for transferring data with URLs"
+license = "curl AND ISC AND BSD-3-Clause"
+homepage = "https://curl.se/"
+build = "cmake"
+checksum = "sha256:879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["CURL::libcurl"]
+url = "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz"
+header = "curl/curl.h"
+options = { BUILD_CURL_EXE = "OFF", BUILD_EXAMPLES = "OFF", BUILD_LIBCURL_DOCS = "OFF", BUILD_MISC_DOCS = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", BUILD_TESTING = "OFF", CURL_BROTLI = "OFF", CURL_DISABLE_INSTALL = "ON", CURL_DISABLE_LDAP = "ON", CURL_DISABLE_LDAPS = "ON", CURL_ENABLE_EXPORT_TARGET = "OFF", CURL_USE_GSASL = "OFF", CURL_USE_GSSAPI = "OFF", CURL_USE_LIBPSL = "OFF", CURL_USE_LIBSSH = "OFF", CURL_USE_LIBSSH2 = "OFF", CURL_USE_LIBUV = "OFF", CURL_USE_OPENSSL = "ON", CURL_USE_PKGCONFIG = "OFF", CURL_WERROR = "OFF", CURL_ZLIB = "ON", CURL_ZSTD = "OFF", ENABLE_ARES = "OFF", ENABLE_CURL_MANUAL = "OFF", HAVE_AWSLC = "OFF", HAVE_BORINGSSL = "OFF", HAVE_DES_ECB_ENCRYPT = "ON", HAVE_LIBRESSL = "OFF", HAVE_SSL_SET0_WBIO = "ON", HAVE_SSL_SET_QUIC_TLS_CBS = "OFF", USE_LIBIDN2 = "OFF", USE_NGHTTP2 = "OFF", USE_NGTCP2 = "OFF" }
+
+[version.dependencies]
+openssl = "^3.5.10"
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMake/FindZLIB.cmake" = "sha256:7da8141490fa3952a79045b18b9e39a6513e53effdfd865ef8cf3568bd9f5576"

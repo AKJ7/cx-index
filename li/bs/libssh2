@@ -1,0 +1,22 @@
+# Its dependency openssl is for Unix only in this index.
+# vcpkg has openssl, zlib as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.11.1"
+description = "libssh2 is a client-side C library implementing the SSH2 protocol."
+license = "BSD-3-Clause"
+homepage = "https://www.libssh2.org"
+build = "cmake"
+checksum = "sha256:82b35c61c78b475647bdc981a183c5b5ab0d979e1caee94186e8f9150f2b0d0d"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["libssh2_static"]
+url = "https://github.com/libssh2/libssh2/archive/libssh2-1.11.1.tar.gz"
+header = "libssh2.h"
+options = { BUILD_EXAMPLES = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "ON", BUILD_TESTING = "OFF", CRYPTO_BACKEND = "OpenSSL", ENABLE_DEBUG_LOGGING = "OFF", ENABLE_ZLIB_COMPRESSION = "OFF", LINT = "OFF" }
+
+[version.dependencies]
+openssl = "^3.5.10"
+
+[version.overlay]
+"cmake/FindZLIB.cmake" = "sha256:ff88b1dfdf001c03a96f02e3a697aaeba53a4678c40d485db5ad9b3d05e60a76"

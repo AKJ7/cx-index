@@ -1,0 +1,15 @@
+# vcpkg has pthreads as features; they can't be switched on or off here.
+[[version]]
+version = "3.6.8"
+description = "An open source, portable, easy to use, readable and flexible SSL library"
+license = "Apache-2.0 OR GPL-2.0-or-later"
+homepage = "https://www.trustedfirmware.org/projects/mbed-tls/"
+build = "cmake"
+checksum = "sha256:c598679966bb634caa89714fb1b67dc355e99514457f989e0770fd79d2939474"
+published = "2027-01-01T18:00:00Z"
+targets = ["MbedTLS::mbedtls"]
+url = "https://github.com/Mbed-TLS/mbedtls/archive/v3.6.8.tar.gz"
+header = "mbedtls/ssl.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:59cb5459a7906c31cf531c559c2ba34592966f42ca5a142638f8c8bdaecdba5d"

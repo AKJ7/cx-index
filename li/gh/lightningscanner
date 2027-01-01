@@ -1,0 +1,13 @@
+# vcpkg supports it on: !arm
+[[version]]
+version = "1.0.2"
+description = "A lightning-fast memory signature/pattern scanner, capable of scanning gigabytes of data per second."
+license = "MIT"
+homepage = "https://localcc.github.io/LightningScanner/"
+build = "cmake"
+checksum = "sha256:09d2f0d8b84e64542bce6096922efb8c7a6683038f2f11321931928a815055ac"
+published = "2027-01-01T18:00:00Z"
+targets = ["LightningScanner"]
+url = "https://github.com/localcc/LightningScanner/archive/v1.0.2.tar.gz"
+header = "LightningScanner/LightningScanner.hpp"
+options = { LIGHTNING_SCANNER_BUILD_BENCH = "OFF", LIGHTNING_SCANNER_BUILD_DOCS = "OFF", LIGHTNING_SCANNER_BUILD_TESTS = "OFF", LIGHTNING_SCANNER_INSTALL = "ON" }

@@ -1,0 +1,13 @@
+[[version]]
+version = "1.2.0"
+description = "Type-safe bitmask and arithmetic operators for enum types."
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:1f431343153b38c020470c7435b013af87ef833e0882e0f17c19ddca062c33f0"
+published = "2027-01-01T18:00:00Z"
+targets = ["stlab-enum-ops::stlab-enum-ops"]
+url = "https://github.com/stlab/stlab-enum-ops/archive/v1.2.0.tar.gz"
+header = "stlab/enum_ops.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a1538b3f121d37028f62c1f08c2459ffb6c7c6294ca3a02383725233a62d7b9e"

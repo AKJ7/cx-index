@@ -1,0 +1,15 @@
+# Clang refuses its headers, so it doesn't build with Xcode's compiler.
+[[version]]
+version = "3.7.1"
+description = "Fruit, a dependency injection framework for C++ by Google"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:ed4c6b7ebfbf75e14a74e21eb74ce2703b8485bfc9e660b1c36fb7fe363172d0"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(not(target_os = \"macos\"))"]
+targets = ["fruit"]
+url = "https://github.com/google/fruit/archive/v3.7.1.tar.gz"
+header = "fruit/fruit.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4a140dfe3abc9eea1375eebd8e6e151f8aa276cdd1230afb854e4765c7166062"

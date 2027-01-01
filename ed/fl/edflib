@@ -1,0 +1,16 @@
+# vcpkg has tools as features; they can't be switched on or off here.
+[[version]]
+version = "1.27.0"
+upstream-version = "1.27"
+description = "A C library to read/write EDF/EDF+/BDF/BDF+ files"
+license = "BSD-3-Clause"
+homepage = "https://www.teuniz.net/edflib/"
+build = "cmake"
+checksum = "sha256:f38731e6928faeb145e048f0d64c0141e9b7f74506b0abb476d369fdd20b07a3"
+published = "2027-01-01T18:00:00Z"
+targets = ["edflib::edflib"]
+url = "https://gitlab.com/Teuniz/EDFlib/-/archive/v1.27/EDFlib-v1.27.tar.gz"
+header = "edflib.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:00887a3182f93875b9e254350b4e4e0865aabb39f10b8a96224a148840930c5a"

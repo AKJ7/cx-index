@@ -1,0 +1,17 @@
+[[version]]
+version = "0.2.39"
+description = "Cross-platform C library for reading values from and writing values to .xlsx files"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:bf62dd1b715df488919dfa63a225bb028ef2584ec456baff8856cd4049a7ffa5"
+published = "2027-01-01T18:00:00Z"
+targets = ["xlsxio::xlsxio"]
+url = "https://github.com/brechtsanders/xlsxio/archive/0.2.39.tar.gz"
+header = "xlsxio_read.h"
+
+[version.dependencies]
+expat = "^2.11.0"
+libzip = "^1.11.4"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:ee359e86e07295636db566e70368196aa6397a9d227abdbedf569df11c7c27e0"

@@ -1,0 +1,17 @@
+# It doesn't know Lua 5.5 yet, so it asks for 5.4.
+[[version]]
+version = "3.5.0"
+description = "Sol3 (sol2 v3.0) - a C++ <-> Lua API wrapper with advanced features and top notch performance"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:86c0f6d2836b184a250fc2907091c076bf53c9603dd291eaebade36cc342e13c"
+published = "2027-01-01T18:00:00Z"
+targets = ["sol2::sol2"]
+url = "https://github.com/ThePhD/sol2/archive/v3.5.0.tar.gz"
+header = "sol/sol.hpp"
+
+[version.dependencies]
+lua = "~5.4.9"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a75624f748332e4278c6d6343b006cf74d1f062c80f8a0b991cdbf4a48dbfc8d"

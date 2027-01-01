@@ -1,0 +1,19 @@
+# The library only. Generate the code for it with protoc 37.1, which upstream offers for download.
+# vcpkg has libprotoc, zlib as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "7.37.1"
+upstream-version = "37.1"
+description = "Protocol Buffers, Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data"
+license = "BSD-3-Clause"
+homepage = "https://protobuf.dev"
+build = "cmake"
+checksum = "sha256:860ce50b453364b758cec7edd13d9adbb999e00eca5a535bc5bbe5c0d2e7cb61"
+published = "2027-01-01T18:00:00Z"
+targets = ["protobuf::libprotobuf"]
+url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protobuf-37.1.tar.gz"
+header = "google/protobuf/message.h"
+options = { protobuf_BUILD_LIBUPB = "OFF", protobuf_BUILD_PROTOC_BINARIES = "OFF", protobuf_BUILD_SHARED_LIBS = "OFF", protobuf_BUILD_TESTS = "OFF", protobuf_INSTALL = "OFF", protobuf_LOCAL_DEPENDENCIES_ONLY = "ON", protobuf_WITH_ZLIB = "OFF", utf8_range_ENABLE_INSTALL = "OFF", utf8_range_ENABLE_TESTS = "OFF" }
+
+[version.dependencies]
+abseil = "^20260817.0.0"

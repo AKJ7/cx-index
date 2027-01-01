@@ -1,0 +1,15 @@
+[[version]]
+version = "4.0.516"
+description = "Oracle, Odbc and DB2-CLI Template Library"
+license = "ISC"
+homepage = "https://otl.sourceforge.net/"
+build = "cmake"
+checksum = "sha256:a3bc48ad9eb2f9f2d82989e6a10fb9c5f7b63af9f0b5520f5865434401e2cdf0"
+published = "2027-01-01T18:00:00Z"
+targets = ["otl::otl"]
+url = "http://otl.sourceforge.net/otlv4_40516.zip"
+strip-prefix = ""
+header = "otlv40516.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:57d1e39567cde7819190407f64563171afd100d91b5b1610bb2044212c849ced"

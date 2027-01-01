@@ -1,0 +1,13 @@
+[[version]]
+version = "0.12.4"
+description = "Static reflection for C++17 (compile-time enumeration, attributes, proxies, overloads, template functions, metaprogramming)."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:8f6e02535ac3d1e51c1d8288d755378b914bb72f817020d2dec261de33f78b5c"
+published = "2027-01-01T18:00:00Z"
+targets = ["refl-cpp::refl-cpp"]
+url = "https://github.com/veselink1/refl-cpp/archive/v0.12.4.tar.gz"
+header = "refl.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:8daef21713736e0ca466c8055efc41148e40bf963da71bee8cae1085092edf6b"

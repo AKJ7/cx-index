@@ -1,0 +1,14 @@
+# vcpkg has lockfree as features; they can't be switched on or off here.
+[[version]]
+version = "0.0.2"
+description = "Modern and efficient C++ Thread Pool Library"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:8c1cec7c570d6d84be1d29283af5039ea27c3e69703bd446d396424bf619816e"
+published = "2027-01-01T18:00:00Z"
+targets = ["vit-vit-ctpl::vit-vit-ctpl"]
+url = "https://github.com/vit-vit/ctpl/archive/ctpl_v.0.0.2.tar.gz"
+header = "ctpl_stl.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:fe7829d52f8235874b040faf72f87a62ca1058c5263aabf00a3e1e1ac664821e"

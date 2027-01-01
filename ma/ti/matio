@@ -1,0 +1,14 @@
+# Without HDF5 and zlib: it reads and writes uncompressed files up to version 5, not 7.3.
+# vcpkg has extended-sparse, mat73, zlib as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.5.30"
+description = "MATLAB MAT File I/O Library"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:cd514c42e13bb39477e7d8fdeaa1502014c552a6a53f0678809cce6951db2bc1"
+published = "2027-01-01T18:00:00Z"
+targets = ["matio::matio"]
+url = "https://github.com/tbeu/matio/archive/v1.5.30.tar.gz"
+header = "matio.h"
+options = { MATIO_BUILD_TESTING = "OFF", MATIO_MAT73 = "OFF", MATIO_PIC = "OFF", MATIO_SHARED = "OFF", MATIO_USE_CONAN = "OFF", MATIO_WITH_HDF5 = "OFF", MATIO_WITH_ZLIB = "OFF" }

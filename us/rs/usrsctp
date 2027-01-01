@@ -1,0 +1,14 @@
+[[version]]
+version = "0.9.5"
+upstream-version = "0.9.5.0"
+description = "A userland SCTP stack supporting FreeBSD, Linux, Mac OS X and Windows."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:260107caf318650a57a8caa593550e39bca6943e93f970c80d6c17e59d62cd92"
+published = "2027-01-01T18:00:00Z"
+targets = ["usrsctp::usrsctp"]
+url = "https://github.com/sctplab/usrsctp/archive/0.9.5.0.tar.gz"
+header = "usrsctp.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:23cadf8183a750f8f5b2ffbc9002de2391a31d52daf10cf00c44e9dcb9cb7cac"

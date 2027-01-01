@@ -1,0 +1,18 @@
+# Its dependency openssl is for Unix only in this index.
+# vcpkg has spdlog as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.5.29"
+description = "A non-blocking I/O cross-platform TCP network library, using C++14"
+license = "BSD-3-Clause AND BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:0e6b9cc32720cbca61ac2e04d4d9b8e1afac3f4007b5978a91461d3eb21d653b"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["trantor"]
+url = "https://github.com/an-tao/trantor/archive/v1.5.29.tar.gz"
+header = "trantor/net/TcpServer.h"
+options = { BUILD_C-ARES = "OFF", BUILD_DOC = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_TESTING = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Doxygen = "ON", TRANTOR_USE_TLS = "openssl", USE_SPDLOG = "OFF" }
+
+[version.dependencies]
+openssl = "^3.5.10"

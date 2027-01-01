@@ -1,0 +1,14 @@
+# vcpkg has depackers, prowizard as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.7.3"
+description = "Libxmp is a library that renders module files to PCM data."
+license = "MIT AND 0BSD AND BSD-3-Clause AND ISC AND LicenseRef-Public-Domain"
+homepage = "https://sourceforge.net/projects/xmp/"
+build = "cmake"
+checksum = "sha256:716b013943bac9dbe0616fccf828451d15aa862d5bac42b5286dac4572bfbd8b"
+published = "2027-01-01T18:00:00Z"
+targets = ["libxmp::xmp_static"]
+url = "https://github.com/libxmp/libxmp/archive/libxmp-4.7.3.tar.gz"
+header = "xmp.h"
+options = { BUILD_LITE = "OFF", BUILD_SHARED = "OFF", BUILD_STATIC = "ON", CMAKE_POLICY_VERSION_MINIMUM = "3.5", LIBXMP_DOCS = "OFF", WITH_UNIT_TESTS = "OFF" }

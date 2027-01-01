@@ -1,0 +1,11 @@
+[[version]]
+version = "2.1.1"
+description = "A Lightweight Tuple Library for Modern C++"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:2df403ffeed38a9687a3f2a7d2a68419ba029f519244e9bcd30caa0e8ec2ead3"
+published = "2027-01-01T18:00:00Z"
+targets = ["tuplet::tuplet"]
+url = "https://github.com/codeinred/tuplet/archive/v2.1.1.tar.gz"
+header = "tuplet/tuple.hpp"
+options = { BUILD_TESTING = "OFF", CMAKE_INSTALL_INCLUDEDIR = "include" }

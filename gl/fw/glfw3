@@ -1,0 +1,16 @@
+# On Linux it can open windows only if the development files of X11 and its extensions are installed where it is built
+# (libxrandr, libxinerama, libxcursor and libxi). Wayland is left out.
+# vcpkg has wayland as features; they can't be switched on or off here.
+[[version]]
+version = "3.5.1"
+description = "GLFW is a free, Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan application development. It provides a simple, platform-independent API for creating windows, contexts and surfaces, reading input, handling events, etc."
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:5234f4f29473e9a06bc7847d8371858dd135d38466eeeaa652fdc9f8f9ff0c20"
+published = "2027-01-01T18:00:00Z"
+targets = ["glfw"]
+url = "https://github.com/glfw/glfw/archive/3.5.1.tar.gz"
+header = "GLFW/glfw3.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:61c3ed6b0143c9686e803c11fcbbe495092d3e6f01f4cdb38b238ecf2ee5001c"

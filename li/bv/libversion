@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg supports it on: !(windows & static)
+[[version]]
+version = "3.0.5"
+description = "Advanced version string comparison library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:b2da53a5adc8189332dbdf9bddd4f7ce897bcefac3755d8bcaf2a9a620682acd"
+published = "2027-01-01T18:00:00Z"
+targets = ["libversion"]
+url = "https://github.com/repology/libversion/archive/3.0.5.tar.gz"
+header = "libversion/version.h"

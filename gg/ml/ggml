@@ -1,0 +1,13 @@
+# vcpkg has blas, cuda, metal, opencl, openmp, vulkan as features; they can't be switched on or off here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.2.0"
+description = "Tensor library for machine learning"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ed0e3f032e719572b14b420f4c01b16ac3cc38e8164c2ed4e0f7ea126102db42"
+published = "2027-01-01T18:00:00Z"
+targets = ["ggml::ggml"]
+url = "https://github.com/ggml-org/ggml/archive/v1.2.0.tar.gz"
+header = "ggml.h"
+options = { GGML_ACCELERATE = "OFF", GGML_AVX = "OFF", GGML_AVX2 = "OFF", GGML_AVX512 = "OFF", GGML_BLAS = "OFF", GGML_BMI2 = "OFF", GGML_BUILD_EXAMPLES = "OFF", GGML_BUILD_NUMBER = "1", GGML_BUILD_TESTS = "OFF", GGML_CCACHE = "OFF", GGML_CUDA_NCCL = "OFF", GGML_F16C = "OFF", GGML_FMA = "OFF", GGML_HIP = "OFF", GGML_METAL = "OFF", GGML_NATIVE = "OFF", GGML_OPENCL_ADRENO_BIN_KERNELS_FETCH = "OFF", GGML_OPENMP = "OFF", GGML_SSE42 = "OFF", GGML_SYCL = "OFF" }

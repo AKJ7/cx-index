@@ -1,4 +1,20 @@
 # vcpkg also has cpp, tools as features; they are not offered here.
+# For projects and libraries that don't know 5.5 yet.
+[[version]]
+version = "5.4.9"
+description = "A powerful, fast, lightweight, embeddable scripting language"
+license = "MIT"
+homepage = "https://www.lua.org"
+build = "cmake"
+checksum = "sha256:2335b6c582a52654f94612bf10d2f4672805d05329aa6568b1d8cd9e5c6fb8e6"
+published = "2027-01-01T18:00:00Z"
+targets = ["lua::lua"]
+url = "https://www.lua.org/ftp/lua-5.4.9.tar.gz"
+header = "lua.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:850072e33bb46b14c53647addc6577d7a6e4bf5404eb1e1bec56b6dd9a0b52c5"
+
 [[version]]
 version = "5.5.1"
 description = "A powerful, fast, lightweight, embeddable scripting language"

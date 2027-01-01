@@ -1,0 +1,18 @@
+# Its own build needs Perl and make. On Windows it would need nmake, which isn't set up here.
+# It looks for certificates in /etc/ssl.
+# vcpkg has fips, ssl3, tools, weak-ssl-ciphers as features; they can't be switched on or off here.
+[[version]]
+version = "3.5.10"
+description = "OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library."
+license = "Apache-2.0"
+homepage = "https://www.openssl.org"
+build = "cmake"
+checksum = "sha256:809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["OpenSSL::SSL", "OpenSSL::Crypto"]
+url = "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz"
+header = "openssl/ssl.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:82e25925755eb9e035b6febdfb03c9f96225679b246def6861bebf64f5b4a81f"

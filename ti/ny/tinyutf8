@@ -1,0 +1,13 @@
+# Clang refuses its headers, so it doesn't build with Xcode's compiler.
+[[version]]
+version = "4.4.3"
+description = "TINYUTF8 is a library for extremely easy integration of Unicode into an arbitrary C++11 project."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:8e3f61651909c9f3105d3501932a96aa65733127fb6e7cf94cb1b0a2dff42c8f"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(not(target_os = \"macos\"))"]
+targets = ["tinyutf8::tinyutf8"]
+url = "https://github.com/DuffsDevice/tiny-utf8/archive/v4.4.3.tar.gz"
+header = "tinyutf8/tinyutf8.h"
+options = { TINYUTF8_BUILD_DOC = "OFF", TINYUTF8_BUILD_TESTING = "OFF" }

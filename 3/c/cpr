@@ -1,0 +1,18 @@
+# On Windows it needs the index's openssl, which is for Unix only.
+# vcpkg has ssl as features; they can't be switched on or off here.
+[[version]]
+version = "1.15.1"
+description = "C++ Requests is a simple wrapper around libcurl inspired by the excellent Python Requests project."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c2fc62a030c4ca5d7c3517e8068531297f938bf4ab52bf951d4fc9bbc9222716"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["cpr::cpr"]
+url = "https://github.com/libcpr/cpr/archive/1.15.1.tar.gz"
+header = "cpr/cpr.h"
+options = { ADDRESS_SANITIZER_AVAILABLE = "OFF", ALL_SANITIZERS_AVAILABLE = "OFF", BUILD_SHARED_LIBS = "OFF", CPR_BUILD_TESTS = "OFF", CPR_CURL_USE_LIBPSL = "OFF", CPR_ENABLE_INSTALL = "OFF", CPR_ENABLE_SSL = "ON", CPR_FORCE_OPENSSL_BACKEND = "ON", CPR_USE_EXISTING_CURL_TARGET = "ON", CPR_USE_SYSTEM_CURL = "ON", CPR_WARNINGS_AS_ERRORS = "OFF", LEAK_SANITIZER_AVAILABLE = "OFF", THREAD_SANITIZER_AVAILABLE = "OFF", UNDEFINED_BEHAVIOUR_SANITIZER_AVAILABLE = "OFF" }
+
+[version.dependencies]
+curl = "^8.24.0"
+openssl = "^3.5.10"

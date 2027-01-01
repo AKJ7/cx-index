@@ -1,0 +1,13 @@
+[[version]]
+version = "3.11.5"
+description = "Fast & memory efficient hashtable based on robin hood hashing for C++11/14/17/20"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3693e44dda569e9a8b87ce8263f7477b23af448a3c3600c8ab9004fe79c20ad0"
+published = "2027-01-01T18:00:00Z"
+targets = ["robin-hood-hashing::robin-hood-hashing"]
+url = "https://github.com/martinus/robin-hood-hashing/archive/3.11.5.tar.gz"
+header = "robin_hood.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:64a43c5fbe9afee1b31e27e4ad34f2f7def4b0ce5319e19f6ab1902f4546e2e7"

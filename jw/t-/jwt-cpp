@@ -1,0 +1,19 @@
+# Its dependency openssl is for Unix only in this index.
+# vcpkg has picojson as features; they can't be switched on or off here.
+[[version]]
+version = "0.7.3"
+description = "A header only library for creating and validating json web tokens in c++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:d24f49f05e18f283935f511af0f62f73a042d512123a1865a8ce929f56a52735"
+published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["jwt-cpp::jwt-cpp"]
+url = "https://github.com/Thalhammer/jwt-cpp/archive/v0.7.3.tar.gz"
+header = "jwt-cpp/jwt.h"
+
+[version.dependencies]
+openssl = "^3.5.10"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:966cd52a902ecfa28b2a143da10cd2b3031a883dab9c671ac48722a6554456d4"

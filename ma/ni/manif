@@ -1,0 +1,17 @@
+[[version]]
+version = "0.0.5"
+description = "A small C++11 header-only library for Lie theory."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:246a781c54a5c57179d48096faca0d108944e120f69d8fd7fb69e3cb4a0a67fb"
+published = "2027-01-01T18:00:00Z"
+targets = ["manif::manif"]
+url = "https://github.com/artivis/manif/archive/0.0.5.tar.gz"
+header = "manif/manif.h"
+
+[version.dependencies]
+eigen3 = "^5.0.1"
+tl-optional = "^1.1.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:0cc77ca7d6f318a8aa1357f978810676f092e9ab8889d0f41df30cba5401a595"

@@ -1,0 +1,12 @@
+# Upstream's release lacks an #include <cstdint>, which newer compilers need; the option stands in for it.
+cmake_minimum_required(VERSION 3.16)
+project(z4kn4fein-semver LANGUAGES CXX)
+add_library(z4kn4fein-semver INTERFACE)
+add_library(z4kn4fein-semver::z4kn4fein-semver ALIAS z4kn4fein-semver)
+target_include_directories(z4kn4fein-semver INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_compile_features(z4kn4fein-semver INTERFACE cxx_std_17)
+if(MSVC)
+    target_compile_options(z4kn4fein-semver INTERFACE /FIcstdint)
+else()
+    target_compile_options(z4kn4fein-semver INTERFACE "SHELL:-include cstdint")
+endif()

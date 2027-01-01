@@ -1,0 +1,11 @@
+# Upstream's CMake needs a submodule that isn't in the archive. This is one library instead of its three.
+cmake_minimum_required(VERSION 3.16)
+project(mbedtls LANGUAGES C)
+find_package(Threads REQUIRED)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/library/*.c")
+add_library(mbedtls STATIC ${sources})
+foreach(name mbedtls mbedx509 mbedcrypto)
+    add_library(MbedTLS::${name} ALIAS mbedtls)
+endforeach()
+target_include_directories(mbedtls PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include" PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/library" "${CMAKE_CURRENT_SOURCE_DIR}/3rdparty/everest/include" "${CMAKE_CURRENT_SOURCE_DIR}/3rdparty/p256-m")
+target_link_libraries(mbedtls PUBLIC Threads::Threads $<$<PLATFORM_ID:Windows>:bcrypt> $<$<PLATFORM_ID:Windows>:ws2_32>)
