@@ -1,0 +1,12 @@
+[[version]]
+version = "2.0.5"
+description = "An elegant unit testing framework for C with support for mock objects"
+license = "Apache-2.0"
+homepage = "https://cmocka.org"
+build = "cmake"
+checksum = "sha256:23d358a6313c831b600a7ef0d148c85133c072032dbaa942ddc42d8c17c9586f"
+published = "2027-01-01T12:00:00Z"
+targets = ["cmocka::cmocka"]
+url = "https://gitlab.com/cmocka/cmocka/-/archive/cmocka-2.0.5/cmocka-cmocka-2.0.5.tar.gz"
+header = "cmocka.h"
+options = { PICKY_DEVELOPER = "OFF", UNIT_TESTING = "OFF", WITH_EXAMPLES = "OFF" }

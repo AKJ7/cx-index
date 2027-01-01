@@ -1,0 +1,13 @@
+[[version]]
+version = "4.3.2"
+description = "C library for parsing INI-style files"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e9eb6be555c30fbef87e5a07333fcff6ef8c5bbbdc5710321bbad7ebae0612a7"
+published = "2027-01-01T12:00:00Z"
+targets = ["iniparser::iniparser"]
+url = "https://github.com/ndevilla/iniparser/archive/v4.3.2.tar.gz"
+header = "iniparser.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:caf1e1dd457f9544a87dd935865ea338eee928068ba9134b884891b70ec0664f"

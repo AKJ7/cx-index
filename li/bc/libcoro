@@ -1,0 +1,15 @@
+# vcpkg also has networking, tls as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.17.0"
+description = "C++20 coroutine library"
+license = "Apache-2.0 AND CC0-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:9cfc46c0ed9b008769eb0552909d20123b785f71c023e99402cd1128703660ee"
+published = "2027-01-01T12:00:00Z"
+targets = ["libcoro"]
+url = "https://github.com/jbaldwin/libcoro/archive/v0.17.0.tar.gz"
+header = "coro/coro.hpp"
+options = { CMAKE_DISABLE_FIND_PACKAGE_Git = "ON", LIBCORO_BUILD_EXAMPLES = "OFF", LIBCORO_BUILD_TESTS = "OFF", LIBCORO_EXTERNAL_DEPENDENCIES = "ON", LIBCORO_FEATURE_NETWORKING = "OFF", LIBCORO_FEATURE_TLS = "OFF", LIBCORO_RUN_GITCONFIG = "OFF", PROJECT_VERSION = "0.17.0" }

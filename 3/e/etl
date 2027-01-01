@@ -1,0 +1,12 @@
+[[version]]
+version = "20.49.0"
+description = "A C++ template library for embedded applications"
+license = "MIT"
+homepage = "https://www.etlcpp.com"
+build = "cmake"
+checksum = "sha256:b3e7a5544795ec8f4a1b2ab46f6e88fdb78be5a07738f008ce11dd37ed14b6e4"
+published = "2027-01-01T12:00:00Z"
+targets = ["etl::etl"]
+url = "https://github.com/ETLCPP/etl/archive/20.49.0.tar.gz"
+header = "etl/vector.h"
+options = { BUILD_TESTS = "OFF" }

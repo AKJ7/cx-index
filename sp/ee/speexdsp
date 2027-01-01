@@ -1,0 +1,14 @@
+[[version]]
+version = "1.2.1"
+description = "A patent-free, Open Source/Free Software DSP library."
+license = "BSD-3-Clause"
+homepage = "https://speex.org/"
+build = "cmake"
+checksum = "sha256:8c777343e4a6399569c72abc38a95b24db56882c83dbdb6c6424a5f4aeb54d3d"
+published = "2027-01-01T12:00:00Z"
+targets = ["speexdsp::speexdsp"]
+url = "https://downloads.xiph.org/releases/speex/speexdsp-1.2.1.tar.gz"
+header = "speex/speex_preprocess.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:7258016454ca24267d9fa0b65af16898532511e8aaa0142ca154f0caa19ad1fd"

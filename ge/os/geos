@@ -1,0 +1,13 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.15.1"
+description = "Geometry Engine Open Source"
+license = "LGPL-2.1-only AND (Apache-2.0 OR BSL-1.0)"
+homepage = "https://libgeos.org"
+build = "cmake"
+checksum = "sha256:7ee91689f55f651fc4cdd2797be71182851a80872eacac8bd05268ddb76e620c"
+published = "2027-01-01T12:00:00Z"
+targets = ["GEOS::geos_c"]
+url = "https://github.com/libgeos/geos/archive/3.15.1.tar.gz"
+header = "geos_c.h"
+options = { BUILD_BENCHMARKS = "OFF", BUILD_GEOSOP = "OFF", BUILD_TESTING = "OFF" }

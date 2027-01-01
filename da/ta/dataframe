@@ -1,0 +1,14 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.2.0"
+description = "C++ DataFrame for statistical, Financial, and ML analysis in modern C++"
+license = "BSD-3-Clause"
+language = "c++"
+standard = 23
+build = "cmake"
+checksum = "sha256:d55243eef9a2e11f34a7aeb4b8f96c7210ee7df721dd22e9d72bac54d8cc2939"
+published = "2027-01-01T12:00:00Z"
+targets = ["DataFrame::DataFrame"]
+url = "https://github.com/hosseinmoein/DataFrame/archive/4.2.0.tar.gz"
+header = "DataFrame/DataFrame.h"
+options = { HMDF_TESTING = "OFF" }

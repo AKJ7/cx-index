@@ -1,0 +1,13 @@
+# Upstream's multithreaded solver, cpHastySpace.c, includes a header that Linux no longer has; it is left out.
+cmake_minimum_required(VERSION 3.16)
+project(chipmunk LANGUAGES C)
+find_package(Threads REQUIRED)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.c")
+list(FILTER sources EXCLUDE REGEX "cpHastySpace\\.c$")
+add_library(chipmunk STATIC ${sources})
+add_library(chipmunk::chipmunk ALIAS chipmunk)
+target_include_directories(chipmunk PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_link_libraries(chipmunk PUBLIC Threads::Threads)
+if(UNIX)
+    target_link_libraries(chipmunk PUBLIC m)
+endif()

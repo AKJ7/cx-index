@@ -1,0 +1,16 @@
+[[version]]
+version = "3.5.0"
+description = "lunasvg is a standalone SVG rendering library in C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:1abf1472ee6c4d19797916e8cc3c2e4b628e0d81178ffac60bdb0d457e32c690"
+published = "2027-01-01T12:00:00Z"
+targets = ["lunasvg::lunasvg"]
+url = "https://github.com/sammycage/lunasvg/archive/v3.5.0.tar.gz"
+header = "lunasvg.h"
+
+[version.dependencies]
+plutovg = "^1.3.3"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4e9441ed9d892d809af2bb4879712d2d421220fb9d83e3cf2b387c1e18a310bc"

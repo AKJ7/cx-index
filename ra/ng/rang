@@ -1,0 +1,11 @@
+[[version]]
+version = "3.3.0"
+upstream-version = "3.3"
+description = "Colors for your Terminal."
+license = "Unlicense"
+build = "cmake"
+checksum = "sha256:e835f79e71e1befb0b0c2906cfaa5cb07e12c6f88789931cd3c86c80c852453a"
+published = "2027-01-01T12:00:00Z"
+targets = ["rang"]
+url = "https://github.com/agauniyal/rang/archive/v3.3.tar.gz"
+header = "rang.hpp"

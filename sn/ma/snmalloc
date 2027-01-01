@@ -1,0 +1,12 @@
+# vcpkg also has static-shim as features; they are not offered here.
+[[version]]
+version = "0.7.6"
+description = "A high-performance, message passing based allocator"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:41eb07b22c835051e7f28e812b2436c56f7476fe1dde4aeafb5a5c1ebcec1547"
+published = "2027-01-01T12:00:00Z"
+targets = ["snmalloc"]
+url = "https://github.com/microsoft/snmalloc/archive/0.7.6.tar.gz"
+header = "snmalloc/snmalloc.h"
+options = { SNMALLOC_BUILD_TESTING = "OFF" }

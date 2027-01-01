@@ -1,0 +1,13 @@
+[[version]]
+version = "3.2.2"
+description = "Yoga is a cross-platform layout engine which implements Flexbox"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c3be76f38cdecb52f0462619f4df9e5c307da2faa4d22ed45c549d72eb9dcf0e"
+published = "2027-01-01T12:00:00Z"
+targets = ["yogacore"]
+url = "https://github.com/facebook/yoga/archive/v3.2.2.tar.gz"
+header = "yoga/Yoga.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:08b4cc4faee45d48bda6d4148ce7341b4785bd3403723d1abb77b14be87379ee"

@@ -1,0 +1,18 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.3.7"
+description = "Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed audio format"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:270c76933d0934e42c5ee0a54a36280e2d87af1de3cc3e584806357e237afd13"
+published = "2027-01-01T12:00:00Z"
+targets = ["vorbisenc", "vorbisfile", "vorbis"]
+url = "https://github.com/xiph/vorbis/archive/v1.3.7.tar.gz"
+header = "vorbis/vorbisenc.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }
+
+[version.dependencies]
+libogg = "^1.3.6"
+
+[version.overlay]
+"cmake/FindOgg.cmake" = "sha256:6e0eef30a313ddf8dfc2107a80c7c5119baaa9fd36edd8fae5f66d667875c4b5"

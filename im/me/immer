@@ -1,0 +1,13 @@
+# vcpkg also has docs as features; they are not offered here.
+[[version]]
+version = "0.9.1"
+description = "Postmodern immutable and persistent data structures for C++"
+license = "BSL-1.0"
+homepage = "https://sinusoid.es/immer/"
+build = "cmake"
+checksum = "sha256:b18b92ba60ec3186dc36ef671d3c2ae542cbb63eb6dc0e258476c6111a67c971"
+published = "2027-01-01T12:00:00Z"
+targets = ["immer"]
+url = "https://github.com/arximboldi/immer/archive/v0.9.1.tar.gz"
+header = "immer/vector.hpp"
+options = { DISABLE_WERROR = "ON", ENABLE_BOOST_COROUTINE = "OFF", ENABLE_GUILE = "OFF", ENABLE_PYTHON = "OFF", immer_BUILD_EXAMPLES = "OFF", immer_BUILD_EXTRAS = "OFF", immer_BUILD_TESTS = "OFF" }

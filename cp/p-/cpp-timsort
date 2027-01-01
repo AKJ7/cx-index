@@ -1,0 +1,13 @@
+[[version]]
+version = "3.0.1"
+description = "A C++ implementation of timsort"
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:f44aa826f2add2f15cf44f6547ea1e233dae6638e3a5c502fe3b272e17efaaf2"
+published = "2027-01-01T12:00:00Z"
+targets = ["gfx::timsort"]
+url = "https://github.com/timsort/cpp-TimSort/archive/v3.0.1.tar.gz"
+header = "gfx/timsort.hpp"
+options = { BUILD_TESTING = "OFF" }

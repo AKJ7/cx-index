@@ -1,0 +1,11 @@
+[[version]]
+version = "4.4.0"
+description = "A C++11 header-only toml parser/encoder depending only on C++ standard library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:815bfe6792aa11a13a133b86e7f0f45edc5d71eb78f5fb6686c49c7f792b9049"
+published = "2027-01-01T12:00:00Z"
+targets = ["toml11::toml11"]
+url = "https://github.com/ToruNiina/toml11/archive/v4.4.0.tar.gz"
+header = "toml.hpp"
+options = { CMAKE_CXX_STANDARD = "11" }

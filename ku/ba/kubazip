@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.3.16"
+description = "A portable, simple zip library written in C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:447257615c8b67f20c8d3ea921e8b5159c8b6aadb3702e136a689383dd3db3eb"
+published = "2027-01-01T12:00:00Z"
+targets = ["zip::zip"]
+url = "https://github.com/kuba--/zip/archive/v0.3.16.tar.gz"
+header = "zip.h"
+options = { CMAKE_DISABLE_TESTING = "ON" }

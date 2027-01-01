@@ -1,0 +1,13 @@
+[[version]]
+version = "0.8.0"
+description = "A tiny embeddable printf replacement written in C99"
+license = "Unlicense OR 0BSD"
+build = "cmake"
+checksum = "sha256:a805c5f4fd79d07d1fe915e71914359a4d364ff63c03de161e6a7870a6a2c68d"
+published = "2027-01-01T12:00:00Z"
+targets = ["nanoprintf::nanoprintf"]
+url = "https://github.com/charlesnicholson/nanoprintf/archive/v0.8.0.tar.gz"
+header = "nanoprintf.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:427414c7280652a4f544fe257efaeb723c6be6fb8923acf19771691ee5d13eaa"

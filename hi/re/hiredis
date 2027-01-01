@@ -1,0 +1,13 @@
+# vcpkg also has ssl as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.5.1"
+description = "Hiredis is a minimalistic C client library for the Redis database."
+license = "BSD-3-Clause AND MIT"
+build = "cmake"
+checksum = "sha256:f5ec19151c0f4f15ca018c22b17b6f6739a672a4fc0c085b692aef69a154ebef"
+published = "2027-01-01T12:00:00Z"
+targets = ["hiredis::hiredis"]
+url = "https://github.com/redis/hiredis/archive/v1.5.1.tar.gz"
+header = "hiredis.h"
+options = { BUILD_SHARED_LIBS = "OFF", DISABLE_TESTS = "ON" }

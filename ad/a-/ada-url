@@ -1,0 +1,16 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.0.0"
+description = "WHATWG-compliant and fast URL parser written in modern C++"
+license = "MIT OR Apache-2.0"
+homepage = "https://ada-url.com/"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:6d6c7ef7dd2e329320d34eb2ab29ccdc879ee3935af9dfb894a6640e58dc381d"
+published = "2027-01-01T12:00:00Z"
+targets = ["ada::ada"]
+url = "https://github.com/ada-url/ada/archive/v4.0.0.tar.gz"
+header = "ada.h"
+options = { ADA_BENCHMARKS = "OFF", ADA_TESTING = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Python3 = "ON" }

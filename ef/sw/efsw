@@ -1,0 +1,11 @@
+[[version]]
+version = "1.7.5"
+description = "efsw is a C++ cross-platform file system watcher and notifier."
+license = "MIT AND Zlib"
+build = "cmake"
+checksum = "sha256:a419a7ddb7ba5b2c2008812e119bc825b28e209a19650be063884a176804f667"
+published = "2027-01-01T12:00:00Z"
+targets = ["efsw"]
+url = "https://github.com/SpartanJ/efsw/archive/1.7.5.tar.gz"
+header = "efsw/efsw.h"
+options = { BUILD_SHARED_LIBS = "OFF", BUILD_STATIC_LIBS = "OFF", BUILD_TEST_APP = "OFF", VERBOSE = "OFF" }

@@ -1,0 +1,19 @@
+# vcpkg also has tbb, xsimd as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.28.0"
+description = "C++ tensors with broadcasting and lazy computing"
+license = "BSD-3-Clause"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:f8e47e376dc6d7ab7f8d4df93a326d887085668dc8a23adddfe6b3debf8498fb"
+published = "2027-01-01T12:00:00Z"
+targets = ["xtensor"]
+url = "https://github.com/xtensor-stack/xtensor/archive/0.28.0.tar.gz"
+header = "xtensor/containers/xtensor.hpp"
+options = { BUILD_BENCHMARK = "OFF", BUILD_TESTS = "OFF", DEFAULT_COLUMN_MAJOR = "OFF", DISABLE_VS2017 = "OFF", DOWNLOAD_GBENCHMARK = "OFF", DOWNLOAD_GTEST = "OFF", XTENSOR_CHECK_DIMENSION = "OFF", XTENSOR_ENABLE_ASSERT = "OFF" }
+
+[version.dependencies]
+nlohmann-json = "^3.12.0"
+xtl = "^0.8.2"

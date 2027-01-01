@@ -1,0 +1,13 @@
+# Upstream's target doesn't say where its headers are.
+cmake_minimum_required(VERSION 3.16)
+project(libsigcpp LANGUAGES CXX)
+set(SIGCXX_MAJOR_VERSION 3)
+set(SIGCXX_MINOR_VERSION 8)
+set(SIGCXX_MICRO_VERSION 1)
+configure_file(sigc++config.h.cmake "${CMAKE_CURRENT_BINARY_DIR}/include/sigc++config.h")
+add_library(libsigcpp STATIC sigc++/connection.cc sigc++/scoped_connection.cc sigc++/signal_base.cc sigc++/trackable.cc sigc++/functors/slot_base.cc)
+add_library(libsigcpp::libsigcpp ALIAS libsigcpp)
+target_include_directories(libsigcpp PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_features(libsigcpp PUBLIC cxx_std_17)
+target_compile_definitions(libsigcpp PUBLIC LIBSIGCXX_STATIC)
+target_include_directories(libsigcpp PUBLIC "${CMAKE_CURRENT_BINARY_DIR}/include")

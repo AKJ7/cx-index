@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.2.13"
+description = "Header-only library for encoding/decoding Morton codes in/from 2D/3D coordinates"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3b003b54d8624e85d45047249a13da7b30b2814cba220138dcfd75ecbafe7c1e"
+published = "2027-01-01T12:00:00Z"
+targets = ["libmorton::libmorton"]
+url = "https://github.com/Forceflow/libmorton/archive/v0.2.13.tar.gz"
+header = "libmorton/morton.h"
+options = { BUILD_TESTING = "OFF" }

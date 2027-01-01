@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.11.1"
+description = "Celero is a modern cross-platform (Windows, Linux, MacOS) Microbenchmarking library for C++14 and later."
+license = "Apache-2.0 AND BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:e20ab544c34a99d01ad1d02dd598e7acb44f774f87af9ef5cc075fd105eeeca4"
+published = "2027-01-01T12:00:00Z"
+targets = ["celero"]
+url = "https://github.com/DigitalInBlue/Celero/archive/v2.11.1.tar.gz"
+header = "celero/Celero.h"
+options = { CELERO_ENABLE_EXPERIMENTS = "OFF", CELERO_ENABLE_TESTS = "OFF", CELERO_ENABLE_WARNINGS_AS_ERRORS = "OFF" }

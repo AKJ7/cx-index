@@ -1,0 +1,11 @@
+[[version]]
+version = "1.9.0"
+description = "A C++, header-only library for constructing JSON and JSON-like text and binary data formats, with JSON Pointer, JSON Patch, JSON Schema, JSONPath, JMESPath, CSV, MessagePack, CBOR, BSON, UBJSON"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:f1017b36e4e034acd5c0f5f616bacf5d7a161d6d3a43ff9ddb73fd8dca4d3cd9"
+published = "2027-01-01T12:00:00Z"
+targets = ["jsoncons"]
+url = "https://github.com/danielaparker/jsoncons/archive/v1.9.0.tar.gz"
+header = "jsoncons/json.hpp"
+options = { JSONCONS_BUILD_TESTS = "OFF" }

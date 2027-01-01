@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.6.6"
+description = "Signalsmith Audio's C++ linear algebra and FFT support library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e6d6a914189894fd728111b2a3209445ecd065aa9a5c1958f41b64ac3cef8b32"
+published = "2027-01-01T12:00:00Z"
+targets = ["signalsmith-linear"]
+url = "https://github.com/Signalsmith-Audio/linear/archive/0.6.6.tar.gz"
+header = "signalsmith-linear/fft.h"

@@ -1,0 +1,14 @@
+[[version]]
+version = "5.34.0"
+upstream-version = "5.34"
+description = "Very fast, high-quality hash function, discrete-incremental and streamed hashing-capable"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c1a0c8228f3211d0c908dfe7249b9a98e2bea46ef342d241036f78c20d01c4d1"
+published = "2027-01-01T12:00:00Z"
+targets = ["komihash::komihash"]
+url = "https://github.com/avaneev/komihash/archive/5.34.tar.gz"
+header = "komihash.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:28b50789436eaa9204d99fa74cc4af03a5527998b27ebf6a5ed2b62880f0ed22"

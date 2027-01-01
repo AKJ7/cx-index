@@ -1,0 +1,13 @@
+[[version]]
+version = "4.3.1"
+description = "An open-source image or raster format which supports rapid encoding and decoding for any pixel type"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:38daedd29f8ad4648fe7176a5a0a846b6b9472d26ada08c626dde899cece0806"
+published = "2027-01-01T12:00:00Z"
+targets = ["lerc::lerc"]
+url = "https://github.com/Esri/lerc/archive/v4.3.1.tar.gz"
+header = "Lerc_c_api.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4c250cef3c676617e79f16b4e9356fffad7c621a8e2dfe6c8d9c88dd57985df1"

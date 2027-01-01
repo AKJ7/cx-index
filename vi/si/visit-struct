@@ -1,0 +1,13 @@
+[[version]]
+version = "1.2.0"
+description = "A header-only library providing structure visitors for C++11 and C++14"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:aa0f4cc674ee584e0498604971c8bbdc0eeb7d6d6386c95695211b0418ff2bef"
+published = "2027-01-01T12:00:00Z"
+targets = ["visit-struct::visit-struct"]
+url = "https://github.com/cbeck88/visit_struct/archive/1.2.0.tar.gz"
+header = "visit_struct/visit_struct.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a64832872ca32a48f3cad0e781b5a3e65bbf6d8181f63b3f6736d588f0754ed2"

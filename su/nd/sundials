@@ -1,0 +1,12 @@
+[[version]]
+version = "7.9.0"
+description = "SUNDIALS (SUite of Nonlinear and DIfferential/ALgebraic equation Solvers)"
+license = "BSD-3-Clause"
+homepage = "https://computing.llnl.gov/projects/sundials"
+build = "cmake"
+checksum = "sha256:01fe0742edac64f0d2976436be74ddd3ac6bcdde0e6638ba56b5942aefea42aa"
+published = "2027-01-01T12:00:00Z"
+targets = ["SUNDIALS::cvode_static", "SUNDIALS::ida_static", "SUNDIALS::arkode_static", "SUNDIALS::kinsol_static"]
+url = "https://github.com/LLNL/sundials/archive/v7.9.0.tar.gz"
+header = "cvode/cvode.h"
+options = { BUILD_SHARED_LIBS = "OFF", SUNDIALS_ENABLE_CXX_EXAMPLES = "OFF", SUNDIALS_ENABLE_C_EXAMPLES = "OFF", SUNDIALS_TEST_UNITTESTS = "OFF", _BUILD_EXAMPLES = "OFF" }

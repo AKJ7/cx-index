@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.1.0"
+description = "A 3D physics engine for games"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:df232c7618c0d0d3927b798044559ee56eabadeb9d8ff9dc526d4b384d7b415d"
+published = "2027-01-01T12:00:00Z"
+targets = ["box3d::box3d"]
+url = "https://github.com/erincatto/box3d/archive/v0.1.0.tar.gz"
+header = "box3d/box3d.h"
+options = { BOX3D_BENCHMARKS = "OFF", BOX3D_COMPILE_WARNING_AS_ERROR = "OFF", BOX3D_DOCS = "OFF", BOX3D_PROFILE = "OFF", BOX3D_SAMPLES = "OFF", BOX3D_UNIT_TESTS = "OFF", BOX3D_VALIDATE = "OFF" }

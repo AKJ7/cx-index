@@ -1,0 +1,17 @@
+# vcpkg also has double as features; they are not offered here.
+[[version]]
+version = "0.21.1"
+description = "Header-only library for using Keras models in C++."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0b3390eb07d0e832e81956a63b942259f9e2c2326d956042f86cb2f91a57152c"
+published = "2027-01-01T12:00:00Z"
+targets = ["frugally-deep::fdeep"]
+url = "https://github.com/Dobiasd/frugally-deep/archive/v0.21.1.tar.gz"
+header = "fdeep/fdeep.hpp"
+options = { FDEEP_BUILD_UNITTEST = "OFF", FDEEP_USE_TOOLCHAIN = "ON" }
+
+[version.dependencies]
+eigen3 = "^5.0.1"
+functionalplus = "^0.2.28"
+nlohmann-json = "^3.12.0"

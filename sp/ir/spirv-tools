@@ -1,0 +1,17 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.4.363"
+upstream-version = "1.4.363.0"
+description = "API and commands for processing SPIR-V modules"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:e6c83a215538fbfd265ccf398d3877985055df1273dbed73912bd05307664688"
+published = "2027-01-01T12:00:00Z"
+targets = ["SPIRV-Tools-opt", "SPIRV-Tools-link"]
+url = "https://github.com/KhronosGroup/SPIRV-Tools/archive/vulkan-sdk-1.4.363.0.tar.gz"
+header = "spirv-tools/libspirv.hpp"
+options = { SPIRV_SKIP_EXECUTABLES = "ON", SPIRV_SKIP_TESTS = "ON", SPIRV_TOOLS_BUILD_STATIC = "ON", SPIRV_WERROR = "OFF" }
+
+[version.dependencies]
+spirv-headers = "^1.4.363"

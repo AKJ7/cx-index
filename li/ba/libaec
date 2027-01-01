@@ -1,0 +1,11 @@
+[[version]]
+version = "1.1.8"
+description = "Adaptive Entropy Coding library"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:7f99d00fdc3217de5204f40a1eb35ba24b7efac4321df5ed1967f0c34f486c09"
+published = "2027-01-01T12:00:00Z"
+targets = ["libaec::aec"]
+url = "https://github.com/Deutsches-Klimarechenzentrum/libaec/archive/v1.1.8.tar.gz"
+header = "libaec.h"
+options = { BUILD_TESTING = "OFF" }

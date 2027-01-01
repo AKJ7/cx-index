@@ -1,0 +1,12 @@
+[[version]]
+version = "0.2.2"
+description = "Sample Rate Converter for audio"
+license = "BSD-2-Clause"
+homepage = "http://libsndfile.github.io/libsamplerate/"
+build = "cmake"
+checksum = "sha256:16e881487f184250deb4fcb60432d7556ab12cb58caea71ef23960aec6c0405a"
+published = "2027-01-01T12:00:00Z"
+targets = ["SampleRate::samplerate"]
+url = "https://github.com/libsndfile/libsamplerate/archive/0.2.2.tar.gz"
+header = "samplerate.h"
+options = { BUILD_TESTING = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5", LIBSAMPLERATE_EXAMPLES = "OFF" }

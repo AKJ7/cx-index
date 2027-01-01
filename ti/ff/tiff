@@ -1,0 +1,14 @@
+# vcpkg also has cxx, jpeg, lerc, libdeflate, lzma, tools, webp, zip, zstd as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.7.2"
+description = "A library that supports the manipulation of TIFF image files"
+license = "libtiff"
+homepage = "https://libtiff.gitlab.io/libtiff/"
+build = "cmake"
+checksum = "sha256:62b15f44c10106065211efa22a2dc77937bd97ee1f6e3afd2c9659010de112eb"
+published = "2027-01-01T12:00:00Z"
+targets = ["TIFF::tiff"]
+url = "https://gitlab.com/libtiff/libtiff/-/archive/v4.7.2/libtiff-v4.7.2.tar.gz"
+header = "tiffio.h"
+options = { CMAKE_DISABLE_FIND_PACKAGE_GLUT = "ON", CMAKE_DISABLE_FIND_PACKAGE_JPEG = "ON", CMAKE_DISABLE_FIND_PACKAGE_OpenGL = "ON", ZSTD_HAVE_DECOMPRESS_STREAM = "ON", jbig = "OFF", tiff-contrib = "OFF", tiff-docs = "OFF", tiff-tests = "OFF" }

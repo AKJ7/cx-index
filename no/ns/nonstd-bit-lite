@@ -1,0 +1,11 @@
+[[version]]
+version = "3.1.0"
+description = "C++20/C++23/C++29 bit operations for C++98 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:6c6d851392a420e1b3f1779405b1d35cc5b17dde46ca7277d3d7c2651673a795"
+published = "2027-01-01T12:00:00Z"
+targets = ["nonstd::bit-lite"]
+url = "https://github.com/nonstd-lite/bit-lite/archive/v3.1.0.tar.gz"
+header = "nonstd/bit.hpp"
+options = { BIT_LITE_OPT_BUILD_EXAMPLES = "OFF", BIT_LITE_OPT_BUILD_TESTS = "OFF" }

@@ -1,0 +1,14 @@
+# The HTTP server and the push client are left out: they need civetweb and curl.
+# vcpkg also has compression, pull, push, tests as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.3.0"
+description = "Prometheus Client Library for Modern C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ac6e958405a29fbbea9db70b00fa3c420e16ad32e1baf941ab233ba031dd72ee"
+published = "2027-01-01T12:00:00Z"
+targets = ["prometheus-cpp::core"]
+url = "https://github.com/jupp0r/prometheus-cpp/archive/v1.3.0.tar.gz"
+header = "prometheus/counter.h"
+options = { ENABLE_COMPRESSION = "OFF", ENABLE_PULL = "OFF", ENABLE_PUSH = "OFF", ENABLE_TESTING = "OFF", ENABLE_WARNINGS_AS_ERRORS = "OFF", GENERATE_PKGCONFIG = "ON", USE_THIRDPARTY_LIBRARIES = "OFF" }

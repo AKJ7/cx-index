@@ -1,0 +1,10 @@
+[[version]]
+version = "2.140.0"
+description = "Set of header-only algorithms used in daw-utf8-range and daw-json-link."
+license = "BSL-1.0 AND Apache-2.0 WITH LLVM-exception"
+build = "cmake"
+checksum = "sha256:13a362c64bf3fae12665d8e5f188681135f5242fd2bb2fd307ece09253bbd92e"
+published = "2027-01-01T12:00:00Z"
+targets = ["daw::daw-header-libraries"]
+url = "https://github.com/beached/header_libraries/archive/v2.140.0.tar.gz"
+header = "daw/daw_string_view.h"

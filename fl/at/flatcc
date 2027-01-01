@@ -1,0 +1,14 @@
+[[version]]
+version = "0.6.4"
+description = "FlatBuffers Compiler and Library in C for C"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:463c1cbc95777a01e103a6c961325f28e8876cb44a195b5c0f8d1117ae019580"
+published = "2027-01-01T12:00:00Z"
+targets = ["flatcc::flatcc"]
+url = "https://github.com/dvidelabs/flatcc/archive/v0.6.4.tar.gz"
+header = "flatcc/flatcc_builder.h"
+options = { FLATCC_ALLOW_WERROR = "OFF", FLATCC_INSTALL = "OFF", FLATCC_RTONLY = "ON", FLATCC_TEST = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:b0e45f059ebfdec26eeb84bde229336650e26fd7f11ed68dae35bd28e28e5dce"

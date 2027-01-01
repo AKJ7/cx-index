@@ -1,0 +1,15 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "1.0.1"
+description = "LMDB is an extraordinarily fast, memory-efficient database."
+license = "OLDAP-2.8"
+homepage = "https://www.symas.com/mdb"
+build = "cmake"
+checksum = "sha256:7ce1db4b8c13f60e0881f12537340c73fb5e0125dba4daa6649a2314341855db"
+published = "2027-01-01T12:00:00Z"
+targets = ["lmdb::lmdb"]
+url = "https://github.com/LMDB/lmdb/archive/LMDB_1.0.1.tar.gz"
+header = "lmdb.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:5f9f3c2b068a1228fe62d4620bc161d24d781d2a63588fafdba4d8dd71333423"

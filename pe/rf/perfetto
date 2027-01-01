@@ -1,0 +1,16 @@
+# vcpkg supports it on: !uwp & !x86
+[[version]]
+version = "53.0.0"
+upstream-version = "53.0"
+description = "System profiling, app tracing and trace analysis"
+license = "Apache-2.0"
+homepage = "https://perfetto.dev"
+build = "cmake"
+checksum = "sha256:b25023f3281165a1a7d7cde9f3ed2dfcfce022ffd727e77f6589951e0ba6af9a"
+published = "2027-01-01T12:00:00Z"
+targets = ["perfetto::perfetto"]
+url = "https://github.com/google/perfetto/archive/v53.0.tar.gz"
+header = "perfetto.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:29e53c3e2004623bba3a056c53eef774d2c6f8efb23d53662aa3fbe97f33983b"

@@ -1,0 +1,12 @@
+[[version]]
+version = "3.2.0"
+description = "a library to provide abstract access to various archives"
+license = "Zlib"
+homepage = "https://icculus.org/physfs/"
+build = "cmake"
+checksum = "sha256:1991500eaeb8d5325e3a8361847ff3bf8e03ec89252b7915e1f25b3f8ab5d560"
+published = "2027-01-01T12:00:00Z"
+targets = ["PhysFS::PhysFS"]
+url = "https://github.com/icculus/physfs/archive/release-3.2.0.tar.gz"
+header = "physfs.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", PHYSFS_BUILD_DOCS = "OFF", PHYSFS_BUILD_TEST = "OFF" }

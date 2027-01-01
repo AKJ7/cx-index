@@ -1,0 +1,15 @@
+# vcpkg also has 64-bit-index-type, as-compiled-library as features; they are not offered here.
+[[version]]
+version = "2.1.0"
+description = "Constrained Delaunay Triangulation"
+license = "MPL-2.0 AND BSD-3-Clause AND Apache-2.0 WITH LLVM-exception"
+build = "cmake"
+checksum = "sha256:4b17289c589fbaf3a961f250809f55a9e6ceccc627fbc36ded3a151c81fa7d43"
+published = "2027-01-01T12:00:00Z"
+targets = ["CDT::CDT"]
+url = "https://github.com/artem-ogre/CDT/archive/2.1.0.tar.gz"
+header = "CDT.h"
+options = { CMAKE_DISABLE_FIND_PACKAGE_Doxygen = "ON" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:3a7d4e9a381fbb9f31a0f5bec9d15dd30662a69951fab41d663a09c74517026a"

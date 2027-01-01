@@ -1,0 +1,17 @@
+[[version]]
+version = "2.5.0"
+description = "The quantities and units library for C++"
+license = "MIT"
+homepage = "https://mpusz.github.io/mp-units"
+language = "c++"
+standard = 23
+build = "cmake"
+checksum = "sha256:a6bd48bee699f11f0ed5b04b8c5006d15f76e6d898e058db3880554d2e47a400"
+published = "2027-01-01T12:00:00Z"
+targets = ["mp-units::mp-units"]
+url = "https://github.com/mpusz/mp-units/archive/v2.5.0.tar.gz"
+header = "mp-units/core.h"
+options = { MP_UNITS_API_CONTRACTS = "NONE", MP_UNITS_API_FREESTANDING = "OFF", MP_UNITS_API_STD_FORMAT = "ON", MP_UNITS_BUILD_CXX_MODULES = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:b8adf68e0e9744a07169b7ea1c9b8bcfecb58e3d45a366dea5dbc46dcc176be2"

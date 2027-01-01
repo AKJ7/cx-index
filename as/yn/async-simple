@@ -1,0 +1,14 @@
+[[version]]
+version = "1.4.0"
+upstream-version = "1.4"
+description = "Simple, light-weight and easy-to-use asynchronous components."
+license = "Apache-2.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:6188f7a5f4211754fee758dfebf73759b74ce78c208719b5cc37d5ab4775d550"
+published = "2027-01-01T12:00:00Z"
+targets = ["async_simple_static"]
+url = "https://github.com/alibaba/async_simple/archive/1.4.tar.gz"
+header = "async_simple/Try.h"
+options = { ASYNC_SIMPLE_BUILD_DEMO_EXAMPLE = "OFF", ASYNC_SIMPLE_DISABLE_AIO = "ON", ASYNC_SIMPLE_ENABLE_ASAN = "OFF", ASYNC_SIMPLE_ENABLE_TESTS = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Aio = "ON", CMAKE_DISABLE_FIND_PACKAGE_Benchmark = "ON" }

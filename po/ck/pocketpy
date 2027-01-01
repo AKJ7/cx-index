@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.4.6"
+description = "pkpy is a lightweight(~15K LOC) Python interpreter for game scripting, built on C++17 with STL."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:363adb747189a8a397405b21b7f31972808e1d42c2d9bd84786b589e2c0550ee"
+published = "2027-01-01T12:00:00Z"
+targets = ["pocketpy"]
+url = "https://github.com/pocketpy/pocketpy/archive/v1.4.6.tar.gz"
+header = "pocketpy.h"
+options = { PK_ENABLE_OS = "OFF", PK_INSTALL = "ON", PK_USE_CJSON = "OFF" }

@@ -1,0 +1,13 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.4.370"
+upstream-version = "1.4.370.0"
+description = "SPIRV-Reflect is a lightweight library that provides a C/C++ reflection API for SPIR-V shader bytecode in Vulkan applications."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:958d707efc1d43b245d233b750f66ca3b3f9faf17617874a38b25b765a6f4b94"
+published = "2027-01-01T12:00:00Z"
+targets = ["spirv-reflect-static"]
+url = "https://github.com/KhronosGroup/SPIRV-Reflect/archive/vulkan-sdk-1.4.370.0.tar.gz"
+header = "spirv_reflect.h"
+options = { SPIRV_REFLECT_BUILD_TESTS = "OFF", SPIRV_REFLECT_EXAMPLES = "OFF", SPIRV_REFLECT_STATIC_LIB = "ON" }

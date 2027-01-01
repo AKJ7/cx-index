@@ -1,0 +1,12 @@
+[[version]]
+version = "1.3.0"
+upstream-version = "1.3"
+description = "Fast C OBJ parser - a single-header C/C++ library for loading Wavefront .obj files."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:f0f175edbe60db2099b3d8266ff0085b21862a17d9a1dc00fd195258c5b622b1"
+published = "2027-01-01T12:00:00Z"
+targets = ["fast_obj_lib"]
+url = "https://github.com/thisistherk/fast_obj/archive/v1.3.tar.gz"
+header = "fast_obj.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

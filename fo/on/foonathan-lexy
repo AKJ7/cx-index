@@ -1,0 +1,11 @@
+[[version]]
+version = "2025.5.0"
+description = "C++ parsing DSL"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:ae867846b890b7564d633cf28d39dfc4938fe7c54515126f720c1762de5eab30"
+published = "2027-01-01T12:00:00Z"
+targets = ["foonathan::lexy"]
+url = "https://github.com/foonathan/lexy/archive/v2025.05.0.tar.gz"
+header = "lexy/dsl.hpp"
+options = { LEXY_BUILD_BENCHMARKS = "OFF", LEXY_BUILD_EXAMPLES = "OFF", LEXY_BUILD_TESTS = "OFF" }

@@ -1,0 +1,10 @@
+[[version]]
+version = "1.0.13"
+description = "Simple header-only C++ ini parser and generator"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:656c5d82db48f4da8ed70482839ad0da95ea1d576a3c890c272e9b9e0fb89571"
+published = "2027-01-01T12:00:00Z"
+targets = ["inipp::inipp"]
+url = "https://github.com/mcmtroffaes/inipp/archive/1.0.13.tar.gz"
+header = "inipp.h"

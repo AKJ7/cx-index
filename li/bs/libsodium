@@ -1,0 +1,14 @@
+[[version]]
+version = "1.0.23"
+description = "A modern and easy-to-use crypto library"
+license = "ISC"
+homepage = "https://libsodium.org/"
+build = "cmake"
+checksum = "sha256:c0c33f431c74b54b02375168589293bacba0cfb17dd5b0e801e4b06d47829b53"
+published = "2027-01-01T12:00:00Z"
+targets = ["libsodium::libsodium"]
+url = "https://github.com/jedisct1/libsodium/archive/1.0.23-RELEASE.tar.gz"
+header = "sodium.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:cfe7143433b2b30ec06d990a16fd6d1dfe0b1891ef8a6eed2b4820546c0dcf47"

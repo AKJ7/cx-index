@@ -1,0 +1,11 @@
+# Upstream's CMake looks for zlib with find_package, which finds the system's instead of the index's.
+cmake_minimum_required(VERSION 3.16)
+project(hdr-histogram LANGUAGES C)
+find_package(Threads REQUIRED)
+add_library(hdr-histogram STATIC src/hdr_encoding.c src/hdr_histogram.c src/hdr_histogram_log.c src/hdr_interval_recorder.c src/hdr_thread.c src/hdr_time.c src/hdr_writer_reader_phaser.c)
+add_library(hdr-histogram::hdr-histogram ALIAS hdr-histogram)
+target_include_directories(hdr-histogram PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_link_libraries(hdr-histogram PUBLIC ZLIB::ZLIB Threads::Threads)
+if(UNIX)
+    target_link_libraries(hdr-histogram PUBLIC m)
+endif()

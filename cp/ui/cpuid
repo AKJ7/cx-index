@@ -1,0 +1,13 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg supports it on: !uwp & !(windows & arm)
+[[version]]
+version = "0.8.2"
+description = "Provides CPU identification for the x86 (and x86_64)"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:f23e212e22ca22942cca87b18decdbce8a76d2b004c344a0789d0d26d14930d6"
+published = "2027-01-01T12:00:00Z"
+targets = ["cpuid"]
+url = "https://github.com/anrieff/libcpuid/archive/v0.8.2.tar.gz"
+header = "libcpuid.h"
+options = { CMAKE_INSTALL_INCLUDEDIR = "include", LIBCPUID_BUILD_DRIVERS = "OFF", LIBCPUID_ENABLE_DOCS = "OFF", LIBCPUID_ENABLE_TESTS = "OFF" }

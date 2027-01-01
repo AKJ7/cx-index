@@ -1,0 +1,16 @@
+[[version]]
+version = "4.11.0"
+description = "Header-only C++ binding for ZeroMQ"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0fff4ff311a7c88fdb76fceefba0e180232d56984f577db371d505e4d4c91afd"
+published = "2027-01-01T12:00:00Z"
+targets = ["cppzmq::cppzmq"]
+url = "https://github.com/zeromq/cppzmq/archive/v4.11.0.tar.gz"
+header = "zmq.hpp"
+
+[version.dependencies]
+zeromq = "^4.3.5"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1877478b21f27ae97e5b8f5ae9acf5d164de1c8c8623333c5d9c2b2811d5484c"

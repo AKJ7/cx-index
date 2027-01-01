@@ -1,0 +1,13 @@
+# vcpkg also has simdutf as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.6.0"
+description = "C++ library implementing the to_ascii and to_unicode functions from the Unicode Technical Standard."
+license = "Apache-2.0 AND MIT"
+build = "cmake"
+checksum = "sha256:08064db688e9b6f186107e8ab76e816903730c4b6a7542eee10489e5b6dddceb"
+published = "2027-01-01T12:00:00Z"
+targets = ["ada-idna::ada-idna"]
+url = "https://github.com/ada-url/idna/archive/v0.6.0.tar.gz"
+header = "idna.h"
+options = { ADA_IDNA_BENCHMARKS = "OFF", BUILD_TESTING = "OFF" }

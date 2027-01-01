@@ -1,0 +1,13 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.1.7"
+description = "concurrencpp is a tasking library for C++ allowing developers to write highly concurrent applications easily and safely by using tasks, executors and coroutines."
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:049f3e83ad1828e0b8b518652de1a3160d5849fdff03d521d0a5af0167338e89"
+published = "2027-01-01T12:00:00Z"
+targets = ["concurrencpp::concurrencpp"]
+url = "https://github.com/David-Haim/concurrencpp/archive/v.0.1.7.tar.gz"
+header = "concurrencpp/concurrencpp.h"

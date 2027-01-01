@@ -1,0 +1,16 @@
+[[version]]
+version = "1.2.0"
+description = "This C++ header-only library enables the use of C++ standard iostreams to access ZLib-compressed streams."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:943113ad166906a237a4c426c48ecf2f8d0ea8f6a8f051f6e5a8710fe441de11"
+published = "2027-01-01T12:00:00Z"
+targets = ["zstr::zstr"]
+url = "https://github.com/mateidavid/zstr/archive/v1.2.0.tar.gz"
+header = "zstr.hpp"
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:948e143165c0f58ad7cb0f16a0bd439da70cf918565e8ea79c29b9a17ae8df18"

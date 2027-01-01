@@ -1,0 +1,13 @@
+[[version]]
+version = "1.17.3"
+description = "Approximate Nearest Neighbors optimized for memory usage and loading/saving to disk"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:c121d38cacd98f5103b24ca4e94ca097f18179eed3037e9eb93ad70ec1e6356e"
+published = "2027-01-01T12:00:00Z"
+targets = ["annoy::annoy"]
+url = "https://github.com/spotify/annoy/archive/v1.17.3.tar.gz"
+header = "annoylib.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:e8b33b03cf442f4b3c5bd00c7a1771b5a5f307e27b9da3caa6f178d6e1aaa29d"

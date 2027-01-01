@@ -1,0 +1,10 @@
+[[version]]
+version = "1.4.0"
+description = "Compact SVO optimized vector for C++17 or higher"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:b340399e1b6205d3cfc413b245fde2b5bbc6938b88a12ebf6daf4dc9f98ddccf"
+published = "2027-01-01T12:00:00Z"
+targets = ["svector::svector"]
+url = "https://github.com/martinus/svector/archive/v1.4.0.tar.gz"
+header = "ankerl/svector.h"

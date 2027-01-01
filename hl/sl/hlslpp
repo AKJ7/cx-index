@@ -1,0 +1,15 @@
+# vcpkg supports it on: !x86
+[[version]]
+version = "3.9.0"
+upstream-version = "3.9"
+description = "Math library using HLSL syntax with multiplatform SIMD support."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0f7b2e73f7d437af7a4dc297ce0f55809ce5cf6e638df5e935503dce9ba93fcf"
+published = "2027-01-01T12:00:00Z"
+targets = ["hlslpp::hlslpp"]
+url = "https://github.com/redorav/hlslpp/archive/3.9.tar.gz"
+header = "hlsl++.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:f40db5df35ee9de85d31c4be4e214f659f222c972c3bdb3f4f4f30b60b277941"

@@ -1,0 +1,15 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.24.6"
+description = "Lie group library for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3f3098bdac2c74d42a921dbfb0e5e4b23601739e35a1c1236c2807c399da960c"
+published = "2027-01-01T12:00:00Z"
+targets = ["Sophus::Sophus"]
+url = "https://github.com/strasdat/Sophus/archive/1.24.6.tar.gz"
+header = "sophus/se3.hpp"
+options = { BUILD_SOPHUS_TESTS = "OFF" }
+
+[version.dependencies]
+eigen3 = "^5.0.1"

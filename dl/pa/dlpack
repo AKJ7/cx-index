@@ -1,0 +1,12 @@
+[[version]]
+version = "1.4.0"
+upstream-version = "1.4"
+description = "DLPack is an open in-memory tensor structure for sharing tensors among frameworks"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:5886003d8558ebe94d94b2f72a191f9843164412ee1d06f2e410d042ea2bb88e"
+published = "2027-01-01T12:00:00Z"
+targets = ["dlpack::dlpack"]
+url = "https://github.com/dmlc/dlpack/archive/v1.4.tar.gz"
+header = "dlpack/dlpack.h"
+options = { BUILD_MOCK = "FALSE" }

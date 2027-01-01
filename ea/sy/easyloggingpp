@@ -1,0 +1,15 @@
+# A program needs INITIALIZE_EASYLOGGINGPP in one of its files.
+# vcpkg also has no-defaultfile, std-locking, thread-safe as features; they are not offered here.
+[[version]]
+version = "9.97.1"
+description = "Easylogging++ is a single header efficient logging library for C++ applications."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ebe473e17b13f1d1f16d0009689576625796947a711e14aec29530f39560c7c2"
+published = "2027-01-01T12:00:00Z"
+targets = ["easyloggingpp::easyloggingpp"]
+url = "https://github.com/abumq/easyloggingpp/archive/v9.97.1.tar.gz"
+header = "easylogging++.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c3bf594ec9254a933ef4776f3418c019eb367c9d48a458dbbb2f4c60ea6dc8a3"

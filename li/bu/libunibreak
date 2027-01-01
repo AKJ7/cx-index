@@ -1,0 +1,13 @@
+[[version]]
+version = "8.0.1"
+description = "an implementation of the line breaking and word breaking algorithms as described in [Unicode Standard Annex 14] 1 and [Unicode Standard Annex 29] 2. Check the project's [home page] 3 for up-to-date information."
+license = "zlib-acknowledgement AND Unicode-3.0"
+build = "cmake"
+checksum = "sha256:96e9074daf1f45ae9ddf461b5a9801991a6fe8b2025ea786486e0e023c34a2c5"
+published = "2027-01-01T12:00:00Z"
+targets = ["libunibreak::libunibreak"]
+url = "https://github.com/adah1972/libunibreak/archive/libunibreak_8_0_1.tar.gz"
+header = "linebreak.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c59647d28e2959952d20ebff5ad6659ebe8910470ac20c847230d9dc4da84017"

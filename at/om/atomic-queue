@@ -1,0 +1,11 @@
+[[version]]
+version = "1.9.5"
+description = "Minimalistic header-only thread-safe ultra-low-latency multiple-producer-multiple-consumer lockless queues based on circular buffer with std::atomic."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:8844504a72c8c11ff645a12f0696a8d3bc47202f5f06b555195355f4ca0e429a"
+published = "2027-01-01T12:00:00Z"
+targets = ["atomic_queue::atomic_queue"]
+url = "https://github.com/max0x7ba/atomic_queue/archive/v1.9.5.tar.gz"
+header = "atomic_queue/atomic_queue.h"
+options = { ATOMIC_QUEUE_ENABLE_INSTALL = "ON" }

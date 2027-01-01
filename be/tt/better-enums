@@ -1,0 +1,14 @@
+[[version]]
+version = "0.11.3"
+description = "C++ compile-time enum to string, iteration, in a single header file."
+license = "BSD-2-Clause"
+homepage = "http://aantron.github.io/better-enums/"
+build = "cmake"
+checksum = "sha256:1b1597f0aa5452b971a94ab13d8de3b59cce17d9c43c8081aa62f42b3376df96"
+published = "2027-01-01T12:00:00Z"
+targets = ["better-enums::better-enums"]
+url = "https://github.com/aantron/better-enums/archive/0.11.3.tar.gz"
+header = "enum.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c353db1e7822b79344e8ee16704268330a886a613e5ea29c61da9131eee8e863"

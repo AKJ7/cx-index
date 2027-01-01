@@ -1,0 +1,18 @@
+# LuaBridge.h needs the Lua headers before it, so the check includes lua.hpp.
+[[version]]
+version = "2.10.0"
+upstream-version = "2.10"
+description = "A lightweight, dependency-free library for binding Lua to C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:a9bfd72ce041b84b97c9e538e0432ee6511f3673ca71f262301015649a1db2fa"
+published = "2027-01-01T12:00:00Z"
+targets = ["luabridge::luabridge"]
+url = "https://github.com/vinniefalco/LuaBridge/archive/2.10.tar.gz"
+header = "lua.hpp"
+
+[version.dependencies]
+lua = "^5.5.1"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:97100a67e097748fa69fc0aff7246c61a6be9237772e9e7fe377bb9320b13947"

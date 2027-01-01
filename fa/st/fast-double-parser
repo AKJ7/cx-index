@@ -1,0 +1,11 @@
+[[version]]
+version = "0.8.1"
+description = "Fast function to parse strings into double (binary64) floating-point values, enforces the RFC 7159 (JSON standard) grammar: 4x faster than strtod"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:685c1b7b9383f5fcd96264467bb2efa0c9995d7e8afb66ed9c84663466c3cefd"
+published = "2027-01-01T12:00:00Z"
+targets = ["fast_double_parser"]
+url = "https://github.com/lemire/fast_double_parser/archive/v0.8.1.tar.gz"
+header = "fast_double_parser.h"
+options = { BUILD_TESTING = "OFF" }

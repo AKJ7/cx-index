@@ -1,0 +1,13 @@
+# vcpkg also has nettle as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.7.6"
+description = "The library is a simplified implementation of the Interactive Connectivity Establishment (ICE) protocol in C for POSIX platforms (including Linux and Apple macOS) and Microsoft Windows."
+license = "MPL-2.0"
+build = "cmake"
+checksum = "sha256:eeff67ebd5c163e219d93dc1957ec0c60bf9d9e3df5fcf4e7560fdd71d4db062"
+published = "2027-01-01T12:00:00Z"
+targets = ["LibJuice::LibJuice"]
+url = "https://github.com/paullouisageneau/libjuice/archive/v1.7.6.tar.gz"
+header = "juice/juice.h"
+options = { NO_TESTS = "ON" }

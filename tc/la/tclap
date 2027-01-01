@@ -1,0 +1,14 @@
+[[version]]
+version = "1.2.5"
+description = "Templatized command-line argument parser for C++"
+license = "MIT"
+homepage = "https://sourceforge.net/projects/tclap/"
+build = "cmake"
+checksum = "sha256:bb649f76dae35e8d0dcba4b52acfd4e062d787e6a81b43f7a4b01275153165a6"
+published = "2027-01-01T12:00:00Z"
+targets = ["tclap::tclap"]
+url = "https://downloads.sourceforge.net/project/tclap/tclap-1.2.5.tar.gz"
+header = "tclap/CmdLine.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:bb845cee04eb115412489663bb2be2d89e654b2b467bc3566a752fd4be24c48b"

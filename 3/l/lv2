@@ -1,0 +1,14 @@
+[[version]]
+version = "1.18.10"
+description = "LV2 is a plugin standard for audio systems. It defines a minimal yet extensible C API for plugin code and a format for plugin \"bundles\"."
+license = "ISC"
+homepage = "https://lv2plug.in"
+build = "cmake"
+checksum = "sha256:250a9a213551795f7f11ea44ae1013a1a9ee2dbb910dc2616a954797bd0e272f"
+published = "2027-01-01T12:00:00Z"
+targets = ["lv2::lv2"]
+url = "https://github.com/lv2/lv2/archive/v1.18.10.tar.gz"
+header = "lv2/core/lv2.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:73f14aa7cff8863934157ec253c00c733d885a19f1c559eed9be57dd4a8819cf"

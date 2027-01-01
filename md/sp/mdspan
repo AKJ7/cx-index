@@ -1,0 +1,10 @@
+[[version]]
+version = "0.6.0"
+description = "A non-owning multi-dimensional array reference type."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:79f94d7f692cbabfbaff6cd0d3434704435c853ee5087b182965fa929a48a592"
+published = "2027-01-01T12:00:00Z"
+targets = ["std::mdspan"]
+url = "https://github.com/kokkos/mdspan/archive/mdspan-0.6.0.tar.gz"
+header = "experimental/mdspan"

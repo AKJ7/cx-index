@@ -1,0 +1,13 @@
+[[version]]
+version = "4.6.0"
+description = "A Hexagonal Hierarchical Geospatial Indexing System"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:071be536307b9d6c84e3c024ed9aa4b35f8af5a1eff7f1238c04831fa4a77e68"
+published = "2027-01-01T12:00:00Z"
+targets = ["h3::h3"]
+url = "https://github.com/uber/h3/archive/v4.6.0.tar.gz"
+header = "h3api.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:749c4da002d3500838a3ad5751c5590c58d7f03d42a2261d33667e8d89aa2152"

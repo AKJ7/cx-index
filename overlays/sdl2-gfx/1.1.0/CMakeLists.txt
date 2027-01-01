@@ -1,0 +1,10 @@
+# Upstream's CMake looks for SDL2 with find_package, which finds the system's instead of the index's.
+cmake_minimum_required(VERSION 3.16)
+project(sdl2-gfx LANGUAGES C)
+add_library(sdl2-gfx STATIC SDL2_framerate.c SDL2_gfxPrimitives.c SDL2_imageFilter.c SDL2_rotozoom.c)
+add_library(sdl2-gfx::sdl2-gfx ALIAS sdl2-gfx)
+target_include_directories(sdl2-gfx PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_link_libraries(sdl2-gfx PUBLIC SDL2::SDL2)
+if(UNIX)
+    target_link_libraries(sdl2-gfx PUBLIC m)
+endif()

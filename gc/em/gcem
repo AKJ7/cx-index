@@ -1,0 +1,12 @@
+[[version]]
+version = "1.18.0"
+description = "A C++ compile-time math library using generalized constant expressions"
+license = "Apache-2.0"
+homepage = "https://www.kthohr.com/gcem.html"
+build = "cmake"
+checksum = "sha256:8e71a9f5b62956da6c409dda44b483f98c4a98ae72184f3aa4659ae5b3462e61"
+published = "2027-01-01T12:00:00Z"
+targets = ["gcem"]
+url = "https://github.com/kthohr/gcem/archive/v1.18.0.tar.gz"
+header = "gcem.hpp"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

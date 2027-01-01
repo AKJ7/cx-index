@@ -1,0 +1,14 @@
+# vcpkg also has demo, example as features; they are not offered here.
+[[version]]
+version = "4.13.3"
+description = "This is a minimal state immediate mode graphical user interface toolkit written in ANSI C and licensed under public domain"
+license = "Unlicense OR MIT"
+build = "cmake"
+checksum = "sha256:834bf30974a294e996f7b1222aa59f1eb4ee259bd8d7d7967e8a2fb213d82dde"
+published = "2027-01-01T12:00:00Z"
+targets = ["nuklear::nuklear"]
+url = "https://github.com/Immediate-Mode-UI/Nuklear/archive/v4.13.3.tar.gz"
+header = "nuklear.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:9072ab58ddc4ba10a738e0ac3f38d3a8da6530ae80059544ee25edb3a379ebc3"

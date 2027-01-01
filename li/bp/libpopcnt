@@ -1,0 +1,14 @@
+[[version]]
+version = "4.2.0"
+upstream-version = "4.2"
+description = "Fast C/C++ bit population count library"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:8da403a3214b75ba95afcc5848e82cb03bacb3a58da8bf417be785281c061198"
+published = "2027-01-01T12:00:00Z"
+targets = ["libpopcnt::libpopcnt"]
+url = "https://github.com/kimwalisch/libpopcnt/archive/v4.2.tar.gz"
+header = "libpopcnt.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:2d52cbffa166e3545562d44bcc7e36564c02eaa613225412e18f6d9d53a492dd"

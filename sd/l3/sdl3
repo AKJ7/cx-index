@@ -1,0 +1,16 @@
+# On Linux, SDL can open windows only if the development files of X11 or Wayland are installed where it is built.
+# SDL_UNIX_CONSOLE_BUILD lets it build without them, too.
+# vcpkg also has alsa, dbus, emscripten-pthreads, ibus, jack, kmsdrm, liburing, libusb, macos-keyboard-grab, pipewire, pulseaudio, sndio, udev, vulkan, wayland, wayland-libdecor, x11, x11-libthai, x11-xscrnsaver as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.4.22"
+description = "Simple DirectMedia Layer is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D."
+license = "Zlib AND MIT AND Apache-2.0 AND BSD-3-Clause"
+homepage = "https://www.libsdl.org"
+build = "cmake"
+checksum = "sha256:57f2e10625fcc9190e3393d1c28dc9162e86c72414c50fff679d3e3c3519c349"
+published = "2027-01-01T12:00:00Z"
+targets = ["SDL3::SDL3-static"]
+url = "https://github.com/libsdl-org/SDL/archive/release-3.4.22.tar.gz"
+header = "SDL3/SDL.h"
+options = { SDL_EXAMPLES = "OFF", SDL_INSTALL = "OFF", SDL_LIBC = "ON", SDL_ROCKCHIP = "OFF", SDL_RPI = "OFF", SDL_SHARED = "OFF", SDL_STATIC = "ON", SDL_TESTS = "OFF", SDL_TEST_LIBRARY = "OFF", SDL_UNIX_CONSOLE_BUILD = "ON" }

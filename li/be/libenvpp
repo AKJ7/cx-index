@@ -1,0 +1,16 @@
+[[version]]
+version = "1.5.3"
+description = "A modern C++ library for type-safe environment variable parsing"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:c928547f93626b692aeba609d2bcd051da695a3dc05e0fe45e52f34ed6ce02b5"
+published = "2027-01-01T12:00:00Z"
+targets = ["libenvpp::libenvpp"]
+url = "https://github.com/ph3at/libenvpp/archive/v1.5.3.tar.gz"
+header = "libenvpp/env.hpp"
+
+[version.dependencies]
+fmt = "^12.2.1"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c2950fa3a44549f04f2393d215047147df9416b78e16a597ef11f8e421ec2df8"

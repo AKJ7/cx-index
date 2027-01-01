@@ -1,0 +1,12 @@
+# vcpkg also has hashtypeid as features; they are not offered here.
+[[version]]
+version = "4.3.2"
+description = "A dependency injection container for C++11, C++14 and later"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ed2dec53087fe4c5fbfc7f7ffcb0e963b3e0a7f27699338c4bc5a116193113b8"
+published = "2027-01-01T12:00:00Z"
+targets = ["kangaru::kangaru"]
+url = "https://github.com/gracicot/kangaru/archive/v4.3.2.tar.gz"
+header = "kangaru/kangaru.hpp"
+options = { KANGARU_EXPORT = "OFF", KANGARU_REVERSE_DESTRUCTION = "ON", KANGARU_TEST = "OFF" }

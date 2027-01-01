@@ -1,0 +1,13 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.31.2"
+description = "CommonMark parsing and rendering library"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:f9bc5ca38bcb0b727f0056100fac4d743e768872e3bacec7746de28f5700d697"
+published = "2027-01-01T12:00:00Z"
+targets = ["cmark"]
+url = "https://github.com/commonmark/cmark/archive/0.31.2.tar.gz"
+header = "cmark.h"
+options = { BUILD_TESTING = "OFF" }

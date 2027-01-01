@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.0.10"
+description = "Fast and lightweight thread pool for C++11 and newer."
+license = "BSD-2-Clause OR MIT OR BSL-1.0"
+build = "cmake"
+checksum = "sha256:492345a08cda543da6381bdbd4ece07d1dffdc4154841851cb8dfe3fb4350f1d"
+published = "2027-01-01T12:00:00Z"
+targets = ["task-thread-pool::task-thread-pool"]
+url = "https://github.com/alugowski/task-thread-pool/archive/v1.0.10.tar.gz"
+header = "task_thread_pool.hpp"
+options = { TASK_THREAD_POOL_BENCH = "OFF", TASK_THREAD_POOL_TEST = "OFF" }

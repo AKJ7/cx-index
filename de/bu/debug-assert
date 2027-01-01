@@ -1,0 +1,11 @@
+[[version]]
+version = "1.3.4"
+description = "Provides flexible DEBUG_ASSERT() macro."
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:6d8749eaa6b571b6b53e2355ed0e916a83842cd623ce7e5f65b521ec71b70454"
+published = "2027-01-01T12:00:00Z"
+targets = ["debug_assert"]
+url = "https://github.com/foonathan/debug_assert/archive/v1.3.4.tar.gz"
+header = "debug_assert.hpp"
+options = { DEBUG_ASSERT_INSTALL = "ON" }

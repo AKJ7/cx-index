@@ -1,0 +1,11 @@
+[[version]]
+version = "1.7.3"
+description = "Signalsmith Audio's C++ DSP support library"
+license = "MIT"
+homepage = "https://signalsmith-audio.co.uk/code/dsp/"
+build = "cmake"
+checksum = "sha256:3dcb3d2de2b3fb5bc9ed55ecef4011902c1b9133e48a91ddb8613aa0eb23b14f"
+published = "2027-01-01T12:00:00Z"
+targets = ["signalsmith-dsp"]
+url = "https://github.com/Signalsmith-Audio/dsp/archive/v1.7.3.tar.gz"
+header = "signalsmith-dsp/delay.h"

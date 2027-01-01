@@ -1,0 +1,16 @@
+[[version]]
+version = "3.4.0"
+description = "A compilable static library, event based, tiny and easy to use libuv wrapper in modern C++."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c16600573871a5feeb524234b378ab832c8971b2a68d030c6bd0e3077d416ade"
+published = "2027-01-01T12:00:00Z"
+targets = ["uvw::uvw"]
+url = "https://github.com/skypjack/uvw/archive/v3.4.0_libuv_v1.48.tar.gz"
+header = "uvw.hpp"
+
+[version.dependencies]
+libuv = "^1.53.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:f9b872cfca8244da3eba4c07acd0c04e15bd4234650322b420afb9eb9623de01"

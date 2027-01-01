@@ -1,0 +1,17 @@
+# vcpkg also has log as features; they are not offered here.
+[[version]]
+version = "0.12.1"
+description = "'C' port of High Dynamic Range (HDR) Histogram"
+license = "CC0-1.0"
+build = "cmake"
+checksum = "sha256:b2cff564b49f900e7f951c95428100a4aed36561703237ffc5e41b4843d804ce"
+published = "2027-01-01T12:00:00Z"
+targets = ["hdr-histogram::hdr-histogram"]
+url = "https://github.com/HdrHistogram/HdrHistogram_c/archive/0.12.1.tar.gz"
+header = "hdr/hdr_histogram.h"
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:8c7861368142ee4b44d4fb405d520cec62ec64aec48a94b6dab80db2165a40ba"

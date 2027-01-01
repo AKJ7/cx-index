@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.6.0"
+description = "Navigation-mesh Toolset for Games"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:d48ca0121962fa0639502c0f56c4e3ae72f98e55d88727225444f500775c0074"
+published = "2027-01-01T12:00:00Z"
+targets = ["RecastNavigation::Recast", "RecastNavigation::Detour", "RecastNavigation::DetourCrowd", "RecastNavigation::DetourTileCache", "RecastNavigation::DebugUtils"]
+url = "https://github.com/recastnavigation/recastnavigation/archive/v1.6.0.tar.gz"
+header = "Recast.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", RECASTNAVIGATION_DEMO = "OFF", RECASTNAVIGATION_EXAMPLES = "OFF", RECASTNAVIGATION_TESTS = "OFF" }

@@ -1,0 +1,14 @@
+[[version]]
+version = "1.23.0"
+upstream-version = "1.23"
+description = "A fast, memory efficient hash map for C++"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:3dca5bb8744e86d395f3d58846f4ac1fd9c0a3c261611750324f54a9d5268028"
+published = "2027-01-01T12:00:00Z"
+targets = ["sparsepp::sparsepp"]
+url = "https://github.com/greg7mdp/sparsepp/archive/1.23.tar.gz"
+header = "sparsepp/spp.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4067ca18fb1ab3018fe275e9e081034de8ba828e2c652f2b94f2ee38054d15a9"

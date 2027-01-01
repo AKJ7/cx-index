@@ -1,0 +1,14 @@
+# vcpkg supports it on: !windows, mingw
+[[version]]
+version = "2023.2.15"
+description = "EVE - the Expressive Vector Engine : C++20 SIMD Programming Library"
+license = "BSL-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:7a5fb59c0e6ef3bef3e8b36d62e138d31e7f2a9f1bdfe95a8e96512b207f84c5"
+published = "2027-01-01T12:00:00Z"
+targets = ["eve::eve"]
+url = "https://github.com/jfalcou/eve/archive/v2023.02.15.tar.gz"
+header = "eve/eve.hpp"
+options = { EVE_BUILD_DOCUMENTATION = "OFF", EVE_BUILD_TEST = "OFF" }

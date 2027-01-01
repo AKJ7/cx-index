@@ -1,0 +1,13 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.12.0"
+upstream-version = "1.12"
+description = "A permissively licensed C and C++ Task Scheduler for creating parallel programs."
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:8373b6199d56816bd3ba58432eae74e2ebd5afcfdffb723073cc34730b189fd5"
+published = "2027-01-01T12:00:00Z"
+targets = ["enkiTS"]
+url = "https://github.com/dougbinks/enkiTS/archive/v1.12.tar.gz"
+header = "TaskScheduler.h"
+options = { ENKITS_BUILD_C_INTERFACE = "ON", ENKITS_BUILD_EXAMPLES = "OFF", ENKITS_INSTALL = "ON" }

@@ -1,0 +1,13 @@
+[[version]]
+version = "1.0.0"
+description = "A really fast C++ library for Delaunay triangulation of 2D points"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:27fdcbd92b3d0147a3952ee61fb34e86cfc3e87b7fb05afccca045582d0a83f4"
+published = "2027-01-01T12:00:00Z"
+targets = ["delaunator-cpp::delaunator-cpp"]
+url = "https://github.com/abellgithub/delaunator-cpp/archive/v1.0.0.tar.gz"
+header = "delaunator.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:b3226aa0ee79c286b5ee76eb4b9c6e7050161f925cd202f4d05521466d52ff9a"

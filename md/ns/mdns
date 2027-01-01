@@ -1,0 +1,13 @@
+[[version]]
+version = "1.4.3"
+description = "Public domain mDNS/DNS-SD library in C"
+license = "Unlicense"
+build = "cmake"
+checksum = "sha256:be1fd8e35599cb7de179decbd0633c121d11a2dcb9cc193ff5c590bd0d480483"
+published = "2027-01-01T12:00:00Z"
+targets = ["mdns::mdns"]
+url = "https://github.com/mjansson/mdns/archive/1.4.3.tar.gz"
+header = "mdns.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:6478df0d92ee6b7072553a8789c89cbbffb4d8b522a2e9e9c3a3f9706f7fb87c"

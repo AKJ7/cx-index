@@ -1,0 +1,11 @@
+# Upstream's CMake looks for zlib with find_package, which finds the system's instead of the index's.
+cmake_minimum_required(VERSION 3.16)
+project(libspng LANGUAGES C)
+add_library(libspng STATIC spng/spng.c)
+add_library(libspng::libspng ALIAS libspng)
+target_include_directories(libspng PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/spng")
+target_compile_definitions(libspng PUBLIC SPNG_STATIC)
+target_link_libraries(libspng PUBLIC ZLIB::ZLIB)
+if(UNIX)
+    target_link_libraries(libspng PUBLIC m)
+endif()

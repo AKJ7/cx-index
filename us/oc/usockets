@@ -1,0 +1,19 @@
+# On Windows it needs libuv, which isn't set up here.
+# vcpkg also has ssl as features; they are not offered here.
+[[version]]
+version = "0.8.8"
+description = "Miniscule cross-platform eventing, networking & crypto for async applications"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:d14d2efe1df767dbebfb8d6f5b52aa952faf66b30c822fbe464debaa0c5c0b17"
+published = "2027-01-01T12:00:00Z"
+platforms = ["cfg(unix)"]
+targets = ["usockets::usockets"]
+url = "https://github.com/uNetworking/uSockets/archive/v0.8.8.tar.gz"
+header = "libusockets.h"
+
+[version.dependencies]
+libuv = { version = "^1.53.0", target = "cfg(any(windows, target_os = \"android\"))" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:42a60e46db448b6bc1c1b5a165b01ccc342a7b04636e2308926b402a6a8f3ce4"

@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.10.2"
+description = "Open source C++ physics engine library in 3D"
+license = "Zlib"
+homepage = "https://www.reactphysics3d.com"
+build = "cmake"
+checksum = "sha256:95b4f3ed87cbb6515d751b4df90b5860cf62b7e03306f05340639f81e60bfb32"
+published = "2027-01-01T12:00:00Z"
+targets = ["ReactPhysics3D::reactphysics3d"]
+url = "https://github.com/DanielChappuis/reactphysics3d/archive/v0.10.2.tar.gz"
+header = "reactphysics3d/reactphysics3d.h"

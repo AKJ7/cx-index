@@ -1,0 +1,10 @@
+[[version]]
+version = "1.2.0"
+description = "C++ hash map and hash set which preserve the order of insertion"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3053e2d62db8a158c5941b75dacf397e1c695cd99dda4db78a32af76f4523423"
+published = "2027-01-01T12:00:00Z"
+targets = ["tsl::ordered_map"]
+url = "https://github.com/Tessil/ordered-map/archive/v1.2.0.tar.gz"
+header = "tsl/ordered_map.h"

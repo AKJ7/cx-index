@@ -1,0 +1,13 @@
+[[version]]
+version = "1.0.0"
+description = "A lightweight, non-owning reference to a callable."
+license = "CC0-1.0"
+build = "cmake"
+checksum = "sha256:6e374c40c40d3978cfcdd4ef9ed1417627898f37ffb306970f86e339644ed3ca"
+published = "2027-01-01T12:00:00Z"
+targets = ["tl-function-ref::tl-function-ref"]
+url = "https://github.com/TartanLlama/function_ref/archive/v1.0.0.tar.gz"
+header = "tl/function_ref.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:6c2b951728c426a6027d8f503c280fc5896305ff8457b057400824db97814cae"

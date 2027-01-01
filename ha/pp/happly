@@ -1,0 +1,13 @@
+[[version]]
+version = "1.1.0"
+description = "A header-only C++ reader/writer for the PLY file format."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:424987cdc6d24be4674c09efeed455a91a377d88400a65e5d4e68c368f4c49b9"
+published = "2027-01-01T12:00:00Z"
+targets = ["happly::happly"]
+url = "https://github.com/nmwsharp/happly/archive/v1.1.0.tar.gz"
+header = "happly.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c223bda2bf441d8409e2d150d3a03a272fe9cba43d55e9dd47d47cc100b822f5"

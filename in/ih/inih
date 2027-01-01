@@ -1,0 +1,15 @@
+# vcpkg also has cpp as features; they are not offered here.
+[[version]]
+version = "63.0.0"
+upstream-version = "63"
+description = "Simple .INI file parser"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:5d7967de62c5bfdc4f9f5ab06ce44c9e498bae021c7dac5792c0696e76aa9963"
+published = "2027-01-01T12:00:00Z"
+targets = ["inih::inih"]
+url = "https://github.com/benhoyt/inih/archive/r63.tar.gz"
+header = "INIReader.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:dca40d5a1937187f252e4323b73c9ea1994763335a92dabba49cfd963f7149bf"

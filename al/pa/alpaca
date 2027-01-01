@@ -1,0 +1,11 @@
+[[version]]
+version = "0.2.1"
+description = "Alpaca is a serialization library written in C++17 - Pack C++ structs into a compact byte-array without any macros or boilerplate code"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:05d49a2dc9c6a9e07c0cbc4e26caec273a8666270c82d7c3f0ede4f3a9258f4e"
+published = "2027-01-01T12:00:00Z"
+targets = ["alpaca::alpaca"]
+url = "https://github.com/p-ranav/alpaca/archive/v0.2.1.tar.gz"
+header = "alpaca/alpaca.h"
+options = { ALPACA_BUILD_BENCHMARKS = "OFF", ALPACA_BUILD_SAMPLES = "OFF", ALPACA_BUILD_TESTS = "OFF" }

@@ -1,0 +1,15 @@
+# vcpkg also has threads as features; they are not offered here.
+[[version]]
+version = "1.2.1"
+description = "An embedded NoSQL, transactional database engine"
+license = "BSD-2-Clause"
+homepage = "https://unqlite.symisc.net/"
+build = "cmake"
+checksum = "sha256:3cd5f638cdea014af4879d9ba4f088c92f5cf885051c5ced3dde1ef8a62fac9c"
+published = "2027-01-01T12:00:00Z"
+targets = ["unqlite::unqlite"]
+url = "https://github.com/symisc/unqlite/archive/1.2.1.tar.gz"
+header = "unqlite.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:5e47c28c8c10793a589cf5941ed1168b0f4ffb9957eaa1c5f4ffa69f036f3e32"

@@ -1,0 +1,14 @@
+[[version]]
+version = "1.15.0"
+upstream-version = "1.15"
+description = "Single-file glTF 2.0 loader and writer written in C99"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:84e352092e5cd6aab7f66de62ddb66beb5e6f18d412ca9d12950d7a55bfef25a"
+published = "2027-01-01T12:00:00Z"
+targets = ["cgltf::cgltf"]
+url = "https://github.com/jkuhlmann/cgltf/archive/v1.15.tar.gz"
+header = "cgltf.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:af30d208d78c782f3cbfe2927c3e11be2a62c3d03d4ded26abe3148a9cb8b468"

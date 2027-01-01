@@ -1,0 +1,14 @@
+# vcpkg also has tbb as features; they are not offered here.
+[[version]]
+version = "1.8.9"
+description = "BLAKE3 cryptographic hash function."
+license = "CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception"
+build = "cmake"
+checksum = "sha256:e5c4e4cc0cf38530aa34ed9db3579e0bcfb8a130029f724196a7e8ec9be69748"
+published = "2027-01-01T12:00:00Z"
+targets = ["BLAKE3::blake3"]
+url = "https://github.com/BLAKE3-team/BLAKE3/archive/1.8.9.tar.gz"
+header = "blake3.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:d2144161e29ed17154b9987ec2d4e5f9b14641e1382a04b84ca7abcbc470971f"

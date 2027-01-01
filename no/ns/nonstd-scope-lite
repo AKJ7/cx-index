@@ -1,0 +1,11 @@
+[[version]]
+version = "0.3.0"
+description = "C++ standard libraries extensions (version 3) scope_exit, scope_fail, scope_success, unique_resource for C++98 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:c66b54c29c2982341945c7258b7e2c0b49558848f50ac42698cb34aa52f78446"
+published = "2027-01-01T12:00:00Z"
+targets = ["nonstd::scope-lite"]
+url = "https://github.com/nonstd-lite/scope-lite/archive/v0.3.0.tar.gz"
+header = "nonstd/scope.hpp"
+options = { SCOPE_LITE_OPT_BUILD_EXAMPLES = "OFF", SCOPE_LITE_OPT_BUILD_TESTS = "OFF" }

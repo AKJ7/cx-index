@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.2.5"
+description = "Improved drop-in replacement to std::function"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:a1f15327c542fb0d3e5affed352784d1126dc0b109e611fca93df804b8f19241"
+published = "2027-01-01T12:00:00Z"
+targets = ["function2::function2"]
+url = "https://github.com/Naios/function2/archive/4.2.5.tar.gz"
+header = "function2/function2.hpp"

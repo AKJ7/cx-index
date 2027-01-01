@@ -1,0 +1,17 @@
+[[version]]
+version = "4.2.2"
+description = "C++14 asynchronous allocation aware futures (supporting then, exception handling, coroutines and connections)"
+license = "MIT"
+homepage = "https://naios.github.io/continuable/"
+build = "cmake"
+checksum = "sha256:49bf82a349b26c01194631e4fe5d1dbad080b3b4a347eebc5cf95326ea130fba"
+published = "2027-01-01T12:00:00Z"
+targets = ["continuable::continuable"]
+url = "https://github.com/Naios/continuable/archive/4.2.2.tar.gz"
+header = "continuable/continuable.hpp"
+
+[version.dependencies]
+function2 = "^4.2.5"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:3ab9a03182605697bc72c9c154600f1e0d4a156119daa04a272886d49e21bf2b"

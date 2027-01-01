@@ -1,0 +1,13 @@
+# vcpkg also has avx2 as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.6.1"
+description = "Totally open, royalty-free, highly versatile audio codec"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:bf0b97ec7a65890b8db90ef94c4d6c18de12584c3085031953a10986f5917745"
+published = "2027-01-01T12:00:00Z"
+targets = ["Opus::opus"]
+url = "https://github.com/xiph/opus/archive/v1.6.1.tar.gz"
+header = "opus.h"
+options = { OPUS_BUILD_PROGRAMS = "OFF", OPUS_BUILD_TESTING = "OFF", OPUS_INSTALL_CMAKE_CONFIG_MODULE = "ON", OPUS_INSTALL_PKG_CONFIG_MODULE = "ON", PACKAGE_VERSION = "1.6.1" }

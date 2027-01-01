@@ -1,0 +1,19 @@
+# vcpkg also has harfbuzz as features; they are not offered here.
+[[version]]
+version = "2.24.0"
+description = "A library for rendering TrueType fonts with SDL"
+license = "Zlib"
+homepage = "https://www.libsdl.org/projects/SDL_ttf/"
+build = "cmake"
+checksum = "sha256:2c45241a56203a59d66ec6b4eae9457e5675fc609376566a257391fd29d341a2"
+published = "2027-01-01T12:00:00Z"
+targets = ["sdl2-ttf::sdl2-ttf"]
+url = "https://github.com/libsdl-org/SDL_ttf/archive/release-2.24.0.tar.gz"
+header = "SDL_ttf.h"
+
+[version.dependencies]
+freetype = "^2.15.0"
+sdl2 = "^2.32.10"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:f15981808f2afd0ecc8d8ab3c6f370edb60efae4bea5181d285cb552958a8ed0"

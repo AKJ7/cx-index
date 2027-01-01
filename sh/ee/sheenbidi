@@ -1,0 +1,12 @@
+# vcpkg also has text-api as features; they are not offered here.
+[[version]]
+version = "3.1.0"
+description = "SheenBidi is a lightweight, fast and stable implementation of the Unicode Bidirectional Algorithm."
+license = "Apache-2.0 AND Unicode-3.0"
+build = "cmake"
+checksum = "sha256:623545ee563622f60e87a8bdb9c4ae708d979416dcaad10d497ac06c5cd5dac1"
+published = "2027-01-01T12:00:00Z"
+targets = ["SheenBidi::SheenBidi"]
+url = "https://github.com/Tehreer/SheenBidi/archive/v3.1.0.tar.gz"
+header = "SheenBidi/SheenBidi.h"
+options = { SB_CONFIG_UNITY = "ON" }

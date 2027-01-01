@@ -1,0 +1,17 @@
+[[version]]
+version = "0.14.0"
+upstream-version = "0.14"
+description = "High performance UI layout library in C"
+license = "Zlib"
+homepage = "https://www.nicbarker.com/clay"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:ee8f6477020dd72afe8cf6f8d3ab6855980028289a2b677a1423d17aab983585"
+published = "2027-01-01T12:00:00Z"
+targets = ["clay::clay"]
+url = "https://github.com/nicbarker/clay/archive/v0.14.tar.gz"
+header = "clay.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:e57e75038cb73a3f15f71242e571a67777de36d39d5e013f9787be857ab2d26e"

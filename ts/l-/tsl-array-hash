@@ -1,0 +1,10 @@
+[[version]]
+version = "0.7.2"
+description = "C++ implementation of a memory efficient hash map and hash set"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0f360be97fe21a3d6dc4e843559a3f7011e90cb31b483875802205209766591e"
+published = "2027-01-01T12:00:00Z"
+targets = ["tsl::array_hash"]
+url = "https://github.com/Tessil/array-hash/archive/v0.7.2.tar.gz"
+header = "tsl/array_map.h"

@@ -1,0 +1,10 @@
+[[version]]
+version = "0.7.1"
+description = "C++ implementation of a fast and memory efficient HAT-trie"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:58ffec5a3fcbd0f1574195054a0822016b49f0cfe9ce1cb80cce3a8afd83a5ab"
+published = "2027-01-01T12:00:00Z"
+targets = ["tsl_hat_trie"]
+url = "https://github.com/Tessil/hat-trie/archive/v0.7.1.tar.gz"
+header = "tsl/htrie_map.h"

@@ -1,0 +1,11 @@
+[[version]]
+version = "1.3.1"
+description = "Greg's Template Library of useful classes."
+license = "Apache-2.0 AND BSL-1.0 AND BSD-3-Clause AND MIT"
+build = "cmake"
+checksum = "sha256:7252bddc62a9075c9f5935c8348715244a8c7573ba95eccf1ce396f67deb11b2"
+published = "2027-01-01T12:00:00Z"
+targets = ["gtl::gtl"]
+url = "https://github.com/greg7mdp/gtl/archive/v1.3.1.tar.gz"
+header = "gtl/phmap.hpp"
+options = { GTL_BUILD_BENCHMARKS = "OFF", GTL_BUILD_EXAMPLES = "OFF", GTL_BUILD_TESTS = "OFF" }

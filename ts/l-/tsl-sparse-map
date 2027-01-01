@@ -1,0 +1,10 @@
+[[version]]
+version = "0.7.0"
+description = "C++ implementation of a memory efficient hash map and hash set"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:b603a24f596f95a06ec1d437f4cb928c2647cf9bc73b751ac6fb82deb7863d98"
+published = "2027-01-01T12:00:00Z"
+targets = ["tsl::sparse_map"]
+url = "https://github.com/Tessil/sparse-map/archive/v0.7.0.tar.gz"
+header = "tsl/sparse_map.h"

@@ -1,0 +1,15 @@
+[[version]]
+version = "1.1.2"
+description = "A modern, fast and expressive C++ library for automatic differentiation."
+license = "MIT"
+homepage = "https://autodiff.github.io"
+build = "cmake"
+checksum = "sha256:86f68aabdae1eed214bfbf0ddaa182c78ea1bb99e4df404efb7b94d30e06b744"
+published = "2027-01-01T12:00:00Z"
+targets = ["autodiff::autodiff"]
+url = "https://github.com/autodiff/autodiff/archive/v1.1.2.tar.gz"
+header = "autodiff/forward/dual.hpp"
+options = { AUTODIFF_BUILD_DOCS = "OFF", AUTODIFF_BUILD_EXAMPLES = "OFF", AUTODIFF_BUILD_PYTHON = "OFF", AUTODIFF_BUILD_TESTS = "OFF" }
+
+[version.dependencies]
+eigen3 = "^5.0.1"

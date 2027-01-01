@@ -1,0 +1,14 @@
+# vcpkg also has udev as features; they are not offered here.
+[[version]]
+version = "1.0.30"
+description = "a cross-platform library to access USB devices"
+license = "LGPL-2.1-or-later"
+build = "cmake"
+checksum = "sha256:2ae28adb0bb9558c86135c4e1c11b320b0805461e207a64a6e520a114094bf07"
+published = "2027-01-01T12:00:00Z"
+targets = ["libusb::libusb"]
+url = "https://github.com/libusb/libusb/archive/v1.0.30.tar.gz"
+header = "libusb.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:f09b1493d3586d41850518c941e0bd93617292e8b30fcc5173b877dc15000379"

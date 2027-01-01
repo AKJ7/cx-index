@@ -1,0 +1,19 @@
+# vcpkg also has bzip2, default-aes, liblzma, mbedtls, openssl, zstd as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.11.4"
+description = "A C library for reading, creating, and modifying zip archives."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:4844595615e2436e3cf1ed46a1b260fbdaf8b8fa8f2b594e8b5d8162c696b8b2"
+published = "2027-01-01T12:00:00Z"
+targets = ["libzip::zip"]
+url = "https://github.com/nih-at/libzip/archive/v1.11.4.tar.gz"
+header = "zip.h"
+options = { BUILD_DOC = "OFF", BUILD_EXAMPLES = "OFF", BUILD_OSSFUZZ = "OFF", BUILD_REGRESS = "OFF", BUILD_TOOLS = "OFF", ENABLE_BZIP2 = "OFF", ENABLE_GNUTLS = "OFF", ENABLE_LZMA = "OFF", ENABLE_MBEDTLS = "OFF", ENABLE_OPENSSL = "OFF", ENABLE_ZSTD = "OFF", LIBZIP_DO_INSTALL = "OFF" }
+
+[version.dependencies]
+zlib = "^1.4.0"
+
+[version.overlay]
+"cmake/FindZLIB.cmake" = "sha256:7da8141490fa3952a79045b18b9e39a6513e53effdfd865ef8cf3568bd9f5576"

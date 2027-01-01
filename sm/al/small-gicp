@@ -1,0 +1,17 @@
+# vcpkg also has openmp, pcl, tbb as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg supports it on: !(x86 | arm32)
+[[version]]
+version = "1.0.1"
+description = "Efficient and parallelized algorithms for point cloud registration"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:5aa0bc4f1a1d8c749f520315bbfbf57b6d4184d3c5452aa2567920876f65cb50"
+published = "2027-01-01T12:00:00Z"
+targets = ["small_gicp"]
+url = "https://github.com/koide3/small_gicp/archive/v1.0.1.tar.gz"
+header = "small_gicp/registration/registration_helper.hpp"
+options = { CMAKE_REQUIRE_FIND_PACKAGE_Eigen3 = "ON" }
+
+[version.dependencies]
+eigen3 = "^5.0.1"

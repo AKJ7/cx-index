@@ -1,0 +1,16 @@
+[[version]]
+version = "3.5.0"
+description = "Easy to integrate Vulkan memory allocation library from GPUOpen"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c5f3db848fca9cb9726b41f256cc3007773321fa92a86d1e0902e66474e8a9e3"
+published = "2027-01-01T12:00:00Z"
+targets = ["vulkan-memory-allocator::vulkan-memory-allocator"]
+url = "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator/archive/v3.5.0.tar.gz"
+header = "vk_mem_alloc.h"
+
+[version.dependencies]
+vulkan-headers = "^1.4.363"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:cbfd4295f73be24dead68a7b38d8dd5b51a8e38b5aa8c13a4beb19e1fb86e3c8"

@@ -1,0 +1,12 @@
+[[version]]
+version = "4.0.0"
+upstream-version = "4.0"
+description = "CppUTest unit testing and mocking framework for C/C++."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:0b66d20661f232d2a6af124c4455c8ccc9a4ce72d29f6ad4877eb385faaf5108"
+published = "2027-01-01T12:00:00Z"
+targets = ["CppUTest", "CppUTestExt"]
+url = "https://github.com/cpputest/cpputest/archive/v4.0.tar.gz"
+header = "CppUTest/TestHarness.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", TESTS = "OFF", TESTS_BUILD_DISCOVER = "OFF", TESTS_DETALED = "OFF" }

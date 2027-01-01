@@ -1,0 +1,10 @@
+[[version]]
+version = "4.2.0"
+description = "Rapid fuzzy string matching library for C++ using the Levenshtein Distance."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:306d15057a82a2e0953626b552870fde1b972eaf18dad398af01698a970499a6"
+published = "2027-01-01T12:00:00Z"
+targets = ["rapidfuzz::rapidfuzz"]
+url = "https://github.com/maxbachmann/rapidfuzz-cpp/archive/v4.2.0.tar.gz"
+header = "rapidfuzz/fuzz.hpp"

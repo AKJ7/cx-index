@@ -1,0 +1,13 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "9.6.0"
+description = "Unicode validation and transcoding at billions of characters per second"
+license = "(Apache-2.0 OR MIT) AND BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:ed3d1a58a617bd377ee146bc55aed914cd87c6cecfffa2304ba34717199ca276"
+published = "2027-01-01T12:00:00Z"
+targets = ["simdutf::simdutf"]
+url = "https://github.com/simdutf/simdutf/archive/v9.6.0.tar.gz"
+header = "simdutf.h"
+options = { SIMDUTF_BENCHMARKS = "OFF", SIMDUTF_TESTS = "OFF" }

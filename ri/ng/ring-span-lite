@@ -1,0 +1,11 @@
+[[version]]
+version = "0.7.0"
+description = "A C++yy-like ring_span type for C++98, C++11 and later in a single-file header-only library"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:7650bb1bcf76cb0f7ac75240c5346203cbe7eb7027c0843c60253f6db08a93c1"
+published = "2027-01-01T12:00:00Z"
+targets = ["nonstd::ring-span-lite"]
+url = "https://github.com/martinmoene/ring-span-lite/archive/v0.7.0.tar.gz"
+header = "nonstd/ring_span.hpp"
+options = { RING_SPAN_LITE_OPT_BUILD_EXAMPLES = "OFF", RING_SPAN_LITE_OPT_BUILD_TESTS = "OFF" }

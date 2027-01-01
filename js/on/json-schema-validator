@@ -1,0 +1,14 @@
+[[version]]
+version = "2.4.0"
+description = "C++ library for validating JSON documents based on a JSON Schema. This validator is based on the nlohmann-json library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:24cbb114609cc9b43d4018b8d03e082ff5d2f26f5dce8bd36538097267b63af9"
+published = "2027-01-01T12:00:00Z"
+targets = ["nlohmann_json_schema_validator::validator"]
+url = "https://github.com/pboettch/json-schema-validator/archive/2.4.0.tar.gz"
+header = "nlohmann/json-schema.hpp"
+options = { JSON_VALIDATOR_BUILD_EXAMPLES = "OFF", JSON_VALIDATOR_BUILD_TESTS = "OFF", JSON_VALIDATOR_INSTALL = "ON" }
+
+[version.dependencies]
+nlohmann-json = "^3.12.0"

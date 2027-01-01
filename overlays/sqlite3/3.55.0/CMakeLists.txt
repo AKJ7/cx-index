@@ -1,0 +1,12 @@
+# Upstream's amalgamation is one C file; its own build needs Autotools.
+cmake_minimum_required(VERSION 3.16)
+project(sqlite3 LANGUAGES C)
+find_package(Threads REQUIRED)
+add_library(sqlite3 STATIC sqlite3.c)
+add_library(sqlite3::sqlite3 ALIAS sqlite3)
+target_include_directories(sqlite3 PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(sqlite3 PRIVATE SQLITE_ENABLE_COLUMN_METADATA SQLITE_ENABLE_FTS5 SQLITE_ENABLE_RTREE SQLITE_ENABLE_MATH_FUNCTIONS)
+target_link_libraries(sqlite3 PUBLIC Threads::Threads ${CMAKE_DL_LIBS})
+if(UNIX)
+    target_link_libraries(sqlite3 PUBLIC m)
+endif()

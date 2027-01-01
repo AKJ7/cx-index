@@ -1,0 +1,11 @@
+[[version]]
+version = "1.3.7"
+description = "Compile Time Parser Generator is a C++ single header library which takes a language description as a C++ code and turns it into a LR1 table parser with a deterministic finite automaton lexical analyzer, all in compile time."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:6cc7c34de4983e21070599fd5693b65ef08cd5c8f42612e43b47eda723623429"
+published = "2027-01-01T12:00:00Z"
+targets = ["ctpg::ctpg"]
+url = "https://github.com/peter-winter/ctpg/archive/v1.3.7.tar.gz"
+header = "ctpg/ctpg.hpp"
+options = { CTPG_ENABLE_INSTALL = "ON", CTPG_ENABLE_TESTS = "OFF", CTPG_WARNING_FLAGS = "OFF" }

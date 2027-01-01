@@ -1,0 +1,13 @@
+[[version]]
+version = "1.8.0"
+description = "High-quality QR Code generator library in C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:2ec0a4d33d6f521c942eeaf473d42d5fe139abcfa57d2beffe10c5cf7d34ae60"
+published = "2027-01-01T12:00:00Z"
+targets = ["nayuki-qr-code-generator::nayuki-qr-code-generator"]
+url = "https://github.com/nayuki/QR-Code-generator/archive/v1.8.0.tar.gz"
+header = "qrcodegen.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:3821e2dd2be367c8556fd68a3088625058559eced1ffb04a52cc26fc54202e07"

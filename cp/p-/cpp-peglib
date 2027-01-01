@@ -1,0 +1,13 @@
+[[version]]
+version = "1.32.0"
+description = "A single file C++ header-only PEG (Parsing Expression Grammars) library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:071f48f8b5ad2c97257ed747f5aecd6a9f672a91d2d66c0e6923e3008bbfa653"
+published = "2027-01-01T12:00:00Z"
+targets = ["cpp-peglib::cpp-peglib"]
+url = "https://github.com/yhirose/cpp-peglib/archive/v1.32.0.tar.gz"
+header = "peglib.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:08b8d2a260e6753ee3c6f2cc601f2a19d771efc8bee964b831503cb87d9100fa"

@@ -1,0 +1,12 @@
+# vcpkg also has boost as features; they are not offered here.
+[[version]]
+version = "9.0.0"
+description = "MessagePack is an efficient binary serialization format, which lets you exchange data among multiple languages like JSON, except that it's faster and smaller."
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:a72ff7471eb8adf8470a21aec33d70f184a20e215f167e2d4c38d56d9a377205"
+published = "2027-01-01T12:00:00Z"
+targets = ["msgpack-cxx"]
+url = "https://github.com/msgpack/msgpack-c/archive/cpp-9.0.0.tar.gz"
+header = "msgpack.hpp"
+options = { MSGPACK_BUILD_DOCS = "OFF", MSGPACK_BUILD_EXAMPLES = "OFF", MSGPACK_BUILD_TESTS = "OFF", MSGPACK_CXX17 = "ON", MSGPACK_USE_BOOST = "OFF" }

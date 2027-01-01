@@ -1,0 +1,15 @@
+[[version]]
+version = "4.7.7"
+description = "A lightweight C++20 serialization and RPC library"
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:cb813308e51ad1922c6578759202927c3efa4588227fd9f182934bf1f38ecd4c"
+published = "2027-01-01T12:00:00Z"
+targets = ["zpp-bits::zpp-bits"]
+url = "https://github.com/eyalz800/zpp_bits/archive/v4.7.7.tar.gz"
+header = "zpp_bits.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:605182548f673d43d525de42b121ea89d97fd8954f297c3a7f1de4ff95dbd161"

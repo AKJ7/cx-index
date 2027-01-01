@@ -1,0 +1,17 @@
+[[version]]
+version = "5.8.7"
+upstream-version = "5.8.7.1"
+description = "SObjectizer is a C++ in-process message dispatching framework with implementation of Actor Model, Publish-Subscribe Model and CSP-like channels."
+license = "BSD-3-Clause"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:77031a6b1df508b1491c79f1166243bf040d319607fd9e80ecf2829f00617bd0"
+published = "2027-01-01T12:00:00Z"
+targets = ["sobjectizer::StaticLib"]
+url = "https://github.com/stiffstream/sobjectizer/archive/v5.8.7.1.tar.gz"
+header = "so_5/all.hpp"
+options = { SOBJECTIZER_BUILD_SHARED = "OFF", SOBJECTIZER_BUILD_STATIC = "ON" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:59e7d25d477951cad1dfc576671cc07bf69c2291e7c9bf98b54757bb053e13f6"

@@ -1,0 +1,15 @@
+# vcpkg also has freetype as features; they are not offered here.
+[[version]]
+version = "0.0.8"
+description = "Tiny SVG rendering library in C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:49d5cfe772d3aa10cd4879f2f6e189f5083c08e4c8ea01bf3d5b87c97dfca7d2"
+published = "2027-01-01T12:00:00Z"
+targets = ["plutosvg::plutosvg"]
+url = "https://github.com/sammycage/plutosvg/archive/v0.0.8.tar.gz"
+header = "plutosvg.h"
+options = { CMAKE_REQUIRE_FIND_PACKAGE_plutovg = "1", PLUTOSVG_BUILD_EXAMPLES = "OFF" }
+
+[version.dependencies]
+plutovg = "^1.3.3"

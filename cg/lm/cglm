@@ -1,0 +1,10 @@
+[[version]]
+version = "0.9.7"
+description = "Highly Optimized Graphics Math (glm) for C"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:cc0862eee2885d2a2b4870eb29b97c6e9b9ebc7c66e8854e1fa8f3d18d9d8475"
+published = "2027-01-01T12:00:00Z"
+targets = ["cglm"]
+url = "https://github.com/recp/cglm/archive/v0.9.7.tar.gz"
+header = "cglm/cglm.h"

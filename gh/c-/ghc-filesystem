@@ -1,0 +1,11 @@
+[[version]]
+version = "1.5.16"
+description = "An implementation of C++17 std::filesystem for C++11/C++14/C++17/C++20 on Windows, macOS, Linux and FreeBSD"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:f4a098ed48e3b25b87b2be84cde58c884177af6b4ce27666ed2dbfe907b24418"
+published = "2027-01-01T12:00:00Z"
+targets = ["ghcFilesystem::ghc_filesystem"]
+url = "https://github.com/gulrak/filesystem/archive/v1.5.16.tar.gz"
+header = "ghc/filesystem.hpp"
+options = { GHC_FILESYSTEM_BUILD_EXAMPLES = "OFF", GHC_FILESYSTEM_BUILD_TESTING = "OFF", GHC_FILESYSTEM_WITH_INSTALL = "ON" }

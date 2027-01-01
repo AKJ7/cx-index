@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "5.9.0"
+description = "WavPack encode/decode library, command-line programs, and several plugins"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:2a53e50aefd8c9f04a0828a0e1ef77b6f4c17b0ef6964ad234ab295f313b7d6d"
+published = "2027-01-01T12:00:00Z"
+targets = ["WavPack::WavPack"]
+url = "https://github.com/dbry/WavPack/archive/5.9.0.tar.gz"
+header = "wavpack.h"
+options = { BUILD_TESTING = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5", WAVPACK_BUILD_COOLEDIT_PLUGIN = "OFF", WAVPACK_BUILD_PROGRAMS = "OFF", WAVPACK_BUILD_WINAMP_PLUGIN = "OFF", WAVPACK_INSTALL_DOCS = "OFF" }

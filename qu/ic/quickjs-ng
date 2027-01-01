@@ -1,0 +1,11 @@
+# vcpkg also has libc as features; they are not offered here.
+[[version]]
+version = "0.16.2"
+description = "QuickJS, the Next Generation: a mighty JavaScript engine. A small and embeddable JavaScript engine supporting the latest ECMAScript specification."
+license = "MIT AND Unicode-3.0"
+build = "cmake"
+checksum = "sha256:97c80625b26775a4c7ca618c004d4ea24cf99cbf867e4eba78bd927a8b23d106"
+published = "2027-01-01T12:00:00Z"
+targets = ["qjs"]
+url = "https://github.com/quickjs-ng/quickjs/archive/v0.16.2.tar.gz"
+header = "quickjs.h"

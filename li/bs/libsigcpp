@@ -1,0 +1,14 @@
+[[version]]
+version = "3.8.1"
+description = "Typesafe callback framework for C++"
+license = "LGPL-3.0-or-later"
+homepage = "https://libsigcplusplus.github.io/libsigcplusplus/"
+build = "cmake"
+checksum = "sha256:d168c799c32c35b8a036484875df7ac692ec1ad2d7de7f9630c8b1b38617e41f"
+published = "2027-01-01T12:00:00Z"
+targets = ["libsigcpp::libsigcpp"]
+url = "https://github.com/libsigcplusplus/libsigcplusplus/archive/3.8.1.tar.gz"
+header = "sigc++/sigc++.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:30a617b77099e305796656d04d8c931143307275b4e544e7eee2e883ae272075"

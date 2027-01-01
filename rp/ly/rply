@@ -1,0 +1,14 @@
+[[version]]
+version = "1.1.4"
+description = "ANSI C Library for PLY file format input and output"
+license = "MIT"
+homepage = "http://w3.impa.br/~diego/software/rply"
+build = "cmake"
+checksum = "sha256:daf0b060fe701adf72aab0d525323d2e2e1bde9aa6aa9713ff1a5ef1e768d703"
+published = "2027-01-01T12:00:00Z"
+targets = ["rply::rply"]
+url = "http://w3.impa.br/~diego/software/rply/rply-1.1.4.tar.gz"
+header = "rply.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:d91cf8af3483f84470cf52ce9982f9c9dac8cfbb76e868e3e165af812009ecb4"

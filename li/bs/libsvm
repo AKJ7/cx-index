@@ -1,0 +1,16 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "3.37.0"
+upstream-version = "3.37"
+description = "A library for Support Vector Machines."
+license = "BSD-3-Clause"
+homepage = "https://www.csie.ntu.edu.tw/~cjlin/libsvm/"
+build = "cmake"
+checksum = "sha256:0324bcaccd4daba0c007ab715589aed2d5e81a9a0c55bf04c8e3922d19dc8145"
+published = "2027-01-01T12:00:00Z"
+targets = ["libsvm::libsvm"]
+url = "https://github.com/cjlin1/libsvm/archive/v337.tar.gz"
+header = "svm.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:d829befd343cad9454c7515b6ad1b47102883e391c7974f1faf1594dc2b23570"

@@ -1,0 +1,17 @@
+[[version]]
+version = "2.4.6"
+description = "libharu - free PDF library"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:ec8f327520d1d354ce58b5d2af75b64f380cddc522437c169463b39760921348"
+published = "2027-01-01T12:00:00Z"
+targets = ["libharu::libharu"]
+url = "https://github.com/libharu/libharu/archive/v2.4.6.tar.gz"
+header = "hpdf.h"
+
+[version.dependencies]
+libpng = "^1.6.59"
+zlib = "^1.4.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4c7c041cc6f99580194bc4ef01ce90b20a096a596a514fd5b3158b382e619202"

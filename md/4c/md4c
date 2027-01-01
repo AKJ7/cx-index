@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.6.0"
+description = "MD4C is a C library providing a Markdown parser."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:4d151298125a81da3b2efa2e0eed8bdb7a9318569804e4fa4d7a2375ab83ef70"
+published = "2027-01-01T12:00:00Z"
+targets = ["md4c"]
+url = "https://github.com/mity/md4c/archive/v0.6.0.tar.gz"
+header = "md4c.h"
+options = { BUILD_MD2HTML_EXECUTABLE = "OFF" }

@@ -1,0 +1,11 @@
+[[version]]
+version = "1.7.0"
+description = "Unicode Algorithms Implementation"
+license = "(Unlicense OR MIT) AND Unicode-3.0"
+build = "cmake"
+checksum = "sha256:04cb1b49d3259539500d0fd76ed0d285725eb2587a24f7833baab9187cc11efe"
+published = "2027-01-01T12:00:00Z"
+targets = ["uni-algo::uni-algo"]
+url = "https://github.com/jhtrace/uni-algo/archive/v1.7.0.tar.gz"
+header = "uni_algo/all.h"
+options = { UNI_ALGO_INSTALL = "ON" }

@@ -1,0 +1,16 @@
+# The portable implementation is built, without the SSE one.
+# vcpkg also has hwopt, tool as features; they are not offered here.
+[[version]]
+version = "20190702.0.0"
+upstream-version = "20190702"
+description = "Password-hashing library."
+license = "Apache-2.0 OR CC0-1.0"
+build = "cmake"
+checksum = "sha256:daf972a89577f8772602bf2eb38b6a3dd3d922bf5724d45e7f9589b5e830442c"
+published = "2027-01-01T12:00:00Z"
+targets = ["argon2::argon2"]
+url = "https://github.com/P-H-C/phc-winner-argon2/archive/20190702.tar.gz"
+header = "argon2.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1f0fee775a50531cac5f935655b3ac6870ebbe502e996ed76283e92c6c2aaa4b"

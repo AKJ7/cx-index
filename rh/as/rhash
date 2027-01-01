@@ -1,0 +1,13 @@
+[[version]]
+version = "1.4.7"
+description = "C library for computing a wide variety of hash sums"
+license = "0BSD"
+build = "cmake"
+checksum = "sha256:fd0c9a540a542dfbdd3474edc2e15f4f77bc91db778e2581f6a2a80f1f5c82c6"
+published = "2027-01-01T12:00:00Z"
+targets = ["rhash::rhash"]
+url = "https://github.com/rhash/RHash/archive/v1.4.7.tar.gz"
+header = "rhash.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:403cc96310d3315b9116d8c4e383aadd2827e621aed1c425f39f02131e7bb90d"

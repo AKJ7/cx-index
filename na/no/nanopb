@@ -1,0 +1,16 @@
+# vcpkg also has generator as features; they are not offered here.
+[[version]]
+version = "0.4.9"
+upstream-version = "0.4.9.3"
+description = "A small code-size Protocol Buffers implementation in ANSI C."
+license = "Zlib"
+homepage = "https://jpa.kapsi.fi/nanopb/"
+build = "cmake"
+checksum = "sha256:968f7cb9690b7a22fd89ce7694628a6863d48b31c75aa93163f4818670bec19a"
+published = "2027-01-01T12:00:00Z"
+targets = ["nanopb::nanopb"]
+url = "https://github.com/nanopb/nanopb/archive/nanopb-0.4.9.3.tar.gz"
+header = "pb_encode.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:5d33624cf547d8dac22080e8fd5a13ee24db40a79adfd10bafe00845320a5145"

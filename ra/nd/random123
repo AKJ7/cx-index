@@ -1,0 +1,14 @@
+[[version]]
+version = "1.14.0"
+description = "Random123 is a library of 'counter-based' random number generators (CBRNGs), in which the Nth random number can be obtained by applying a stateless mixing function to N instead of the conventional approach of using N iterations of a stateful transformation."
+license = "BSD-3-Clause"
+homepage = "http://www.deshawresearch.com/resources_random123.html"
+build = "cmake"
+checksum = "sha256:effafd8656b18030b2a5b995cd3650c51a7c45052e6e1c21e48b9fa7a59d926e"
+published = "2027-01-01T12:00:00Z"
+targets = ["random123::random123"]
+url = "https://github.com/DEShawResearch/random123/archive/v1.14.0.tar.gz"
+header = "Random123/philox.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4e49b362a5fe878f9c45f876f0dbab25cc06fdb849b3135c419c833dd020a6d7"

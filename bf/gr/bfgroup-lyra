@@ -1,0 +1,11 @@
+[[version]]
+version = "1.8.0"
+description = "A simple to use, composable, command line parser for C++ 11 and beyond"
+license = "BSL-1.0"
+homepage = "https://bfgroup.github.io/Lyra/"
+build = "cmake"
+checksum = "sha256:cd657146167cd2f80c27e4414ecd1a6639537f5a6d527e608bcd0c633d8beca9"
+published = "2027-01-01T12:00:00Z"
+targets = ["bfg::lyra"]
+url = "https://github.com/bfgroup/Lyra/archive/1.8.0.tar.gz"
+header = "lyra/lyra.hpp"

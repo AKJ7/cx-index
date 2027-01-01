@@ -1,0 +1,13 @@
+# vcpkg also has arm, arm64, bpf, diet, evm, m680x, m68k, mips, mos65xx, ppc, riscv, sparc, sysz, tms320c64x, tricore, wasm, x86, xcore as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "5.0.9"
+description = "Multi-architecture disassembly framework"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:0619da31af08152600af95c481527ef6d756c0a8404fca7544a4fdf6dfc2c0f9"
+published = "2027-01-01T12:00:00Z"
+targets = ["capstone"]
+url = "https://github.com/capstone-engine/capstone/archive/5.0.9.tar.gz"
+header = "capstone/capstone.h"
+options = { CAPSTONE_ARCHITECTURE_DEFAULT = "OFF", CAPSTONE_BUILD_CSTOOL = "OFF", CAPSTONE_BUILD_TESTS = "OFF" }

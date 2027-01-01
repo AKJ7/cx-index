@@ -1,0 +1,13 @@
+[[version]]
+version = "0.0.1"
+description = "Glob for C++17"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:f0b74df0417d04a0116bceeca2f2401a77a1d44e7ea75b369b98b87b791853ae"
+published = "2027-01-01T12:00:00Z"
+targets = ["p-ranav-glob::p-ranav-glob"]
+url = "https://github.com/p-ranav/glob/archive/v0.0.1.tar.gz"
+header = "glob/glob.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:30d621110e6f8aa36d7e9583c31c4df4cbf9e19d482926c1e4dce4979c539d45"

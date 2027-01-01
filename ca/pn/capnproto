@@ -1,0 +1,19 @@
+# vcpkg also has openssl as features; they are not offered here.
+# vcpkg supports it on: !windows | (!uwp & !arm32)
+[[version]]
+version = "1.5.0"
+description = "Data interchange format and capability-based RPC system"
+license = "MIT"
+homepage = "https://capnproto.org/"
+language = "c++"
+standard = 23
+build = "cmake"
+checksum = "sha256:d5ebdf858e9885c33d4b3f765006d68bd66e9b002bf4d607ff4317ef9c1aac6a"
+published = "2027-01-01T12:00:00Z"
+targets = ["CapnProto::capnp"]
+url = "https://github.com/capnproto/capnproto/archive/v1.5.0.tar.gz"
+header = "capnp/message.h"
+options = { BUILD_TESTING = "OFF", WITH_FIBERS = "OFF", WITH_OPENSSL = "OFF", WITH_ZLIB = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:4d88c5a1fa47bc24e7b97f7800db3fd5634ab015097342c39c57ad7aeeb846e6"

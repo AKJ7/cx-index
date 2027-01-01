@@ -1,0 +1,13 @@
+[[version]]
+version = "3.2.5"
+description = "earcut.hpp is a C++ port of earcut.js, a fast, header-only polygon triangulation library."
+license = "ISC"
+build = "cmake"
+checksum = "sha256:a463486e007fe52ec75d7a4b319c26f6e1646865e15353f56804f32acde32522"
+published = "2027-01-01T12:00:00Z"
+targets = ["earcut-hpp::earcut-hpp"]
+url = "https://github.com/mapbox/earcut.hpp/archive/v3.2.5.tar.gz"
+header = "mapbox/earcut.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:e68be979bd73a99d5f1707d95370d048c1ae18928485cabe57b4b6ecba79f6a1"

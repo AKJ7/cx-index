@@ -1,0 +1,16 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "0.29.0"
+upstream-version = "0.29.0.gfm.13"
+description = "GitHub Flavored Markdown parser based on cmark."
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:5abc61798ebd9de5660bc076443c07abad2b8d15dbc11094a3a79644b8ad243a"
+published = "2027-01-01T12:00:00Z"
+targets = ["libcmark-gfm_static", "libcmark-gfm-extensions_static"]
+url = "https://github.com/github/cmark-gfm/archive/0.29.0.gfm.13.tar.gz"
+header = "cmark-gfm.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", CMARK_SHARED = "OFF", CMARK_STATIC = "ON", CMARK_TESTS = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:cdd9c2d6a5df2c2ed3e7af5b24a2afd33edfc4932c35db1881d4d703e9ca97ef"

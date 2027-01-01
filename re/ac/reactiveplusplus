@@ -1,0 +1,12 @@
+[[version]]
+version = "2.2.4"
+description = "ReactivePlusPlus is reactive programming library for C++ language"
+license = "BSL-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:e9b451f34af60927b5dc3737d22999c1b9c0c628a598881aa3bc513c07fbb25d"
+published = "2027-01-01T12:00:00Z"
+targets = ["RPP::rpp"]
+url = "https://github.com/AlexInLog/ReactivePlusPlus/archive/v2.2.4.tar.gz"
+header = "rpp/rpp.hpp"

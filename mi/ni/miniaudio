@@ -1,0 +1,11 @@
+[[version]]
+version = "0.11.26"
+description = "Audio playback and capture library written in C, in a single source file"
+license = "Unlicense OR MIT-0"
+build = "cmake"
+checksum = "sha256:838ba55a21c9142adf7b76bdc4351e5cd8b7ae128f46b25ec25f94ae9969c600"
+published = "2027-01-01T12:00:00Z"
+targets = ["miniaudio"]
+url = "https://github.com/mackron/miniaudio/archive/0.11.26.tar.gz"
+header = "miniaudio.h"
+options = { MINIAUDIO_INSTALL = "OFF", MINIAUDIO_NO_LIBOPUS = "ON", MINIAUDIO_NO_LIBVORBIS = "ON" }

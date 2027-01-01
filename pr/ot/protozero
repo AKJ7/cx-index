@@ -1,0 +1,13 @@
+[[version]]
+version = "1.8.2"
+description = "Minimalist protocol buffer decoder and encoder in C++"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:68d1df951b4d8397355c8fc9ffed40d9c06282a877fe847403feac6edcee3ef1"
+published = "2027-01-01T12:00:00Z"
+targets = ["protozero::protozero"]
+url = "https://github.com/mapbox/protozero/archive/v1.8.2.tar.gz"
+header = "protozero/pbf_reader.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:61245b439ec5e496b29085944fe2bda92becedb3434d8f0fe84d62022e06ca7d"

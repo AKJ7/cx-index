@@ -1,0 +1,16 @@
+[[version]]
+version = "0.3.4"
+description = "A small header-only library for converting data between json representation and c++ structs."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:1b9595dbd86fa90edf621b72f5f4dac43170339250e9e650ede5269ff6fa3f2e"
+published = "2027-01-01T12:00:00Z"
+targets = ["json-dto::json-dto"]
+url = "https://github.com/stiffstream/json_dto/archive/v.0.3.4.tar.gz"
+header = "json_dto/pub.hpp"
+
+[version.dependencies]
+rapidjson = "*"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:299ac72dfc65d9e109baf1e08a82d7d5147777b660fe978bc799895d4d7456ba"

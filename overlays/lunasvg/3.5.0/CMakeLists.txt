@@ -1,0 +1,10 @@
+# Upstream's CMake looks for plutovg with find_package, which finds the system's instead of the index's.
+cmake_minimum_required(VERSION 3.16)
+project(lunasvg LANGUAGES CXX)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/source/*.cpp")
+add_library(lunasvg STATIC ${sources})
+add_library(lunasvg::lunasvg ALIAS lunasvg)
+target_include_directories(lunasvg PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_compile_features(lunasvg PUBLIC cxx_std_17)
+target_compile_definitions(lunasvg PUBLIC LUNASVG_BUILD_STATIC PRIVATE LUNASVG_BUILD)
+target_link_libraries(lunasvg PUBLIC plutovg::plutovg)

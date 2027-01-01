@@ -1,0 +1,11 @@
+[[version]]
+version = "1.1.6"
+description = "Header-only C++ library for JSON Schema validation"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:9e1c810dff99fb856a1355ba01e827e14598a2faf058335de6b528060ba93e2c"
+published = "2027-01-01T12:00:00Z"
+targets = ["ValiJSON::valijson"]
+url = "https://github.com/tristanpenman/valijson/archive/v1.1.6.tar.gz"
+header = "valijson/schema.hpp"
+options = { valijson_BUILD_TESTS = "OFF" }

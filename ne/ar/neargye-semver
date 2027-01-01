@@ -1,0 +1,11 @@
+[[version]]
+version = "1.0.1"
+description = "C++17 header-only dependency-free versioning library complying with Semantic Versioning 2.0.0"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3fc9c17e993e1dc1c5de95a253c632807d4c2b1cf4862b61aa9a55680ed15ac1"
+published = "2027-01-01T12:00:00Z"
+targets = ["semver"]
+url = "https://github.com/Neargye/semver/archive/v1.0.1.tar.gz"
+header = "semver.hpp"
+options = { SEMVER_OPT_BUILD_EXAMPLES = "OFF", SEMVER_OPT_BUILD_TESTS = "OFF", SEMVER_OPT_INSTALL = "ON" }

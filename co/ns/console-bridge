@@ -1,0 +1,13 @@
+[[version]]
+version = "1.0.2"
+description = "A ROS-independent package for logging that seamlessly pipes into rosconsole/rosout for ROS-dependent packages."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:303a619c01a9e14a3c82eb9762b8a428ef5311a6d46353872ab9a904358be4a4"
+published = "2027-01-01T12:00:00Z"
+targets = ["console-bridge::console-bridge"]
+url = "https://github.com/ros/console_bridge/archive/1.0.2.tar.gz"
+header = "console_bridge/console.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:f3b39366b044ba20e2a19f33c95559d8b296658af75828409e3828e116102f64"

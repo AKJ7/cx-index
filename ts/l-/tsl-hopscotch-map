@@ -1,0 +1,10 @@
+[[version]]
+version = "2.4.0"
+description = "C++ implementation of a fast hash map and hash set using hopscotch hashing"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c147d1f6af9559c0e91af3ecf62274404ce5fb35ce94d2234c080ccc7a5913de"
+published = "2027-01-01T12:00:00Z"
+targets = ["tsl::hopscotch_map"]
+url = "https://github.com/Tessil/hopscotch-map/archive/v2.4.0.tar.gz"
+header = "tsl/hopscotch_map.h"

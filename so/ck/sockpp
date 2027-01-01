@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.0.0"
+description = "Simple, modern, C++ socket library. This is a fairly low-level C++ wrapper around the Berkeley sockets library using socket, acceptor, and connector classes that are familiar concepts from other languages."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:818477fae6eb29b9daacef71a3d0c494de9e48f6fd267a7fc5a4c332db211bc5"
+published = "2027-01-01T12:00:00Z"
+targets = ["sockpp-static"]
+url = "https://github.com/fpagliughi/sockpp/archive/v1.0.0.tar.gz"
+header = "sockpp/tcp_connector.h"
+options = { SOCKPP_BUILD_DOCUMENTATION = "OFF", SOCKPP_BUILD_EXAMPLES = "OFF", SOCKPP_BUILD_SHARED = "OFF", SOCKPP_BUILD_STATIC = "ON", SOCKPP_BUILD_TESTS = "OFF" }

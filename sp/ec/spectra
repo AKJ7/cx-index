@@ -1,0 +1,14 @@
+[[version]]
+version = "1.0.1"
+description = "A header-only C++ library for large scale eigenvalue problems"
+license = "MPL-2.0"
+homepage = "https://spectralib.org"
+build = "cmake"
+checksum = "sha256:919e3fbc8c539a321fd5a0766966922b7637cc52eb50a969241a997c733789f3"
+published = "2027-01-01T12:00:00Z"
+targets = ["Spectra"]
+url = "https://github.com/yixuan/spectra/archive/v1.0.1.tar.gz"
+header = "Spectra/SymEigsSolver.h"
+
+[version.dependencies]
+eigen3 = "^5.0.1"

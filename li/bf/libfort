@@ -1,0 +1,11 @@
+[[version]]
+version = "0.5.1"
+description = "A simple crossplatform library to create formatted text tables"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:dba720e3561c9a720d12f92751a5f51c3ae1d1af2d7297f3f2bf1abfb4e86f7b"
+published = "2027-01-01T12:00:00Z"
+targets = ["libfort::fort"]
+url = "https://github.com/seleznevae/libfort/archive/v0.5.1.tar.gz"
+header = "fort.h"
+options = { FORT_ENABLE_ASTYLE = "OFF", FORT_ENABLE_TESTING = "OFF" }

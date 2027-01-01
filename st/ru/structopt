@@ -1,0 +1,17 @@
+[[version]]
+version = "0.1.3"
+description = "Parse command line arguments by defining a struct."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:6f911f31fad821af987e7134e91fa0ea8aa3282e2c4a9eb86fcde6faeb388531"
+published = "2027-01-01T12:00:00Z"
+targets = ["structopt::structopt"]
+url = "https://github.com/p-ranav/structopt/archive/v0.1.3.tar.gz"
+header = "structopt/app.hpp"
+
+[version.dependencies]
+magic-enum = "^0.10.0"
+visit-struct = "^1.2.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:6bce9b7a4738b74fb8aa9c6dfee806b821baacc75288fd311bd9ebf3f21550f4"

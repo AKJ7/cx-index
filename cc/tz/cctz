@@ -1,0 +1,12 @@
+[[version]]
+version = "2.5.0"
+upstream-version = "2.5"
+description = "two libraries that cooperate with <chrono> to give C++ programmers all the necessary tools for computing with dates, times, and time zones in a simple and correct manner."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:47d2d68e7cb5af3296dc7e69b0f4a765589f1b2f4af4b9c42e772414c428b421"
+published = "2027-01-01T12:00:00Z"
+targets = ["cctz::cctz"]
+url = "https://github.com/google/cctz/archive/v2.5.tar.gz"
+header = "cctz/time_zone.h"
+options = { BUILD_EXAMPLES = "OFF", BUILD_TESTING = "OFF", BUILD_TOOLS = "OFF" }

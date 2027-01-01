@@ -1,0 +1,14 @@
+[[version]]
+version = "1.4.0"
+description = "C++ polyphonic pitch/time library"
+license = "MIT"
+homepage = "https://signalsmith-audio.co.uk/code/stretch/"
+build = "cmake"
+checksum = "sha256:077235709ecf2a358545e3ca7bdf32859f70f5c9afb4493e078bd753c9aff284"
+published = "2027-01-01T12:00:00Z"
+targets = ["signalsmith-stretch"]
+url = "https://github.com/Signalsmith-Audio/signalsmith-stretch/archive/1.4.0.tar.gz"
+header = "signalsmith-stretch/signalsmith-stretch.h"
+
+[version.dependencies]
+signalsmith-linear = "^0.6.6"

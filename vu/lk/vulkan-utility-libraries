@@ -1,0 +1,15 @@
+[[version]]
+version = "1.4.363"
+upstream-version = "1.4.363.0"
+description = "Utility libraries for Vulkan developers"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:a5308b62e3bac84cf45c4d7dd5b830aabace4847fdb71f4fd7db3be034c2bebf"
+published = "2027-01-01T12:00:00Z"
+targets = ["Vulkan::LayerSettings", "Vulkan::UtilityHeaders"]
+url = "https://github.com/KhronosGroup/Vulkan-Utility-Libraries/archive/vulkan-sdk-1.4.363.0.tar.gz"
+header = "vulkan/vk_enum_string_helper.h"
+options = { BUILD_TESTS = "OFF" }
+
+[version.dependencies]
+vulkan-headers = "^1.4.363"

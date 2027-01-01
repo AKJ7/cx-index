@@ -1,0 +1,17 @@
+# vcpkg also has sqlcipher, sqlite as features; they are not offered here.
+[[version]]
+version = "3.3.3"
+description = "SQLiteC++ (SQLiteCpp) is a smart and easy to use C++ SQLite3 wrapper."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:33bd4372d83bc43117928ee842be64d05e7807f511b5195f85d30015cad9cac6"
+published = "2027-01-01T12:00:00Z"
+targets = ["sqlitecpp::sqlitecpp"]
+url = "https://github.com/SRombauts/SQLiteCpp/archive/3.3.3.tar.gz"
+header = "SQLiteCpp/SQLiteCpp.h"
+
+[version.dependencies]
+sqlite3 = "^3.55.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:53ef0219caac0a2c9532d9db92860e061c477330b3a1a50c14cae6c26c1d7b02"

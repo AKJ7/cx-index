@@ -1,0 +1,13 @@
+# vcpkg also has tool as features; they are not offered here.
+[[version]]
+version = "1.0.3"
+description = "Strictly RFC 3986 compliant URI parsing and handling library written in C89."
+license = "BSD-3-Clause"
+homepage = "https://uriparser.github.io/"
+build = "cmake"
+checksum = "sha256:cceea60fa86109cdde5c06ef878f38c18394cd189abf4a4dbaf1d59cfaf8a03d"
+published = "2027-01-01T12:00:00Z"
+targets = ["uriparser::uriparser"]
+url = "https://github.com/uriparser/uriparser/archive/uriparser-1.0.3.tar.gz"
+header = "uriparser/Uri.h"
+options = { URIPARSER_BUILD_DOCS = "OFF", URIPARSER_BUILD_TESTS = "OFF" }

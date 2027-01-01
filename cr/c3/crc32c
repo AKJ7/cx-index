@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.1.2"
+description = "CRC32C implementation with support for CPU-specific acceleration instructions."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:ac07840513072b7fcebda6e821068aa04889018f24e10e46181068fb214d7e56"
+published = "2027-01-01T12:00:00Z"
+targets = ["crc32c"]
+url = "https://github.com/google/crc32c/archive/1.1.2.tar.gz"
+header = "crc32c/crc32c.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", CRC32C_BUILD_BENCHMARKS = "OFF", CRC32C_BUILD_TESTS = "OFF", CRC32C_USE_GLOG = "OFF" }

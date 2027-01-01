@@ -1,0 +1,18 @@
+# ImGuizmo.h needs imgui.h before it, so the check includes imgui.h.
+[[version]]
+version = "1.10.0"
+upstream-version = "1.10"
+description = "Immediate mode 3D gizmo for scene editing and other controls based on Dear ImGui"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:a467155ee60a262430478a06c6534ab56fe62b053b896308581f5aa7057f5094"
+published = "2027-01-01T12:00:00Z"
+targets = ["imguizmo::imguizmo"]
+url = "https://github.com/CedricGuillemet/ImGuizmo/archive/1.10.tar.gz"
+header = "imgui.h"
+
+[version.dependencies]
+imgui = "^1.93.1"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:fcc7430626bdd5947e1a5af63a06f29f25e197b57e907c85b13a0108779e39b3"

@@ -1,0 +1,11 @@
+[[version]]
+version = "0.15.2"
+description = "libcbor is a C library for parsing and generating CBOR, the general-purpose schema-less binary data format"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:e11834e757f856d28a4a576611cf6fc3c8cdbcc8be0398900bebe700dbf17008"
+published = "2027-01-01T12:00:00Z"
+targets = ["libcbor::libcbor"]
+url = "https://github.com/PJK/libcbor/archive/v0.15.2.tar.gz"
+header = "cbor.h"
+options = { SANITIZE = "OFF", WITH_EXAMPLES = "OFF", WITH_TESTS = "OFF" }

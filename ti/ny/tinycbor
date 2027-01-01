@@ -1,0 +1,13 @@
+[[version]]
+version = "0.6.1"
+description = "Concise Binary Object Representation (CBOR) Library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:0f9944496d1143935e9c996bc6233ca0dd5451299def33ef400a409942f8f34b"
+published = "2027-01-01T12:00:00Z"
+targets = ["tinycbor::tinycbor"]
+url = "https://github.com/intel/tinycbor/archive/v0.6.1.tar.gz"
+header = "cbor.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1a3d84e78248140217c699411f9ed630368992541d14991895bb31297db62b00"

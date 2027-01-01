@@ -1,0 +1,20 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.1.1"
+description = "Fast and lightweight x86/x86-64 disassembler library."
+license = "MIT"
+homepage = "https://zydis.re"
+build = "cmake"
+checksum = "sha256:45c6d4d499a1cc80780f7834747c637509777c01dca1e98c5e7c0bfaccdb1514"
+published = "2027-01-01T12:00:00Z"
+targets = ["Zydis"]
+url = "https://github.com/zyantific/zydis/archive/v4.1.1.tar.gz"
+header = "Zydis/Zydis.h"
+options = { ZYDIS_BUILD_DOXYGEN = "OFF", ZYDIS_BUILD_EXAMPLES = "OFF", ZYDIS_BUILD_MAN = "OFF", ZYDIS_BUILD_TESTS = "OFF", ZYDIS_BUILD_TOOLS = "OFF" }
+
+[version.dependencies]
+zycore = "^1.5.2"
+
+[version.overlay]
+"dependencies/zycore/CMakeLists.txt" = "sha256:3745fe80437709b0824e6a663f8d9941c47f121ac73f8dd97c7c8d26b45157a4"

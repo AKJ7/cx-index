@@ -1,0 +1,14 @@
+[[version]]
+version = "1.1.1"
+description = "Tiny recursive descent parser and evaluation engine in C"
+license = "Zlib"
+homepage = "https://codeplea.com/tinyexpr"
+build = "cmake"
+checksum = "sha256:0eca2972395bfd49910f72993a990640540838776cc9bbcdbfc130d81a87c7d5"
+published = "2027-01-01T12:00:00Z"
+targets = ["tinyexpr::tinyexpr"]
+url = "https://github.com/codeplea/tinyexpr/archive/v1.1.1.tar.gz"
+header = "tinyexpr.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:cb2f0290441fecfcbfb4a4989424092fa5a88acaf18b9be658940e0022986889"

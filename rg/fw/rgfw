@@ -1,0 +1,13 @@
+[[version]]
+version = "1.8.1"
+description = "A cross platform lightweight single-header simple-to-use window abstraction library for creating graphical programs or libraries."
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:39f9dc8f89e86926fe2be4ffd6cdc877c1e7d179e24e3c803389ece50d6aef60"
+published = "2027-01-01T12:00:00Z"
+targets = ["rgfw::rgfw"]
+url = "https://github.com/ColleagueRiley/RGFW/archive/1.8.1.tar.gz"
+header = "RGFW.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:385802f500cd33b99ac411afa4e1ad6e1b21cb39b12abc3f1957a9e3ef3ed3be"

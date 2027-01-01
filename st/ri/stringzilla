@@ -1,0 +1,10 @@
+[[version]]
+version = "5.3.2"
+description = "StringZilla is the GodZilla of string libraries, using SIMD and SWAR to accelerate string operations on modern CPUs."
+license = "Apache-2.0 AND Unicode-3.0"
+build = "cmake"
+checksum = "sha256:c64f6359015205f6a492fecfbc6f092e5ae45b54ce44998c4a96f9e1e91a88ae"
+published = "2027-01-01T12:00:00Z"
+targets = ["stringzilla::header"]
+url = "https://github.com/ashvardanian/StringZilla/archive/v5.3.2.tar.gz"
+header = "stringzilla/stringzilla.h"

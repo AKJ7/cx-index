@@ -1,0 +1,15 @@
+# vcpkg also has networking, ssl as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "9.1.0"
+description = "One of the fastest JSON libraries in the world. Glaze reads and writes from C++ memory, simplifying interfaces and offering incredible performance."
+license = "MIT"
+language = "c++"
+standard = 23
+build = "cmake"
+checksum = "sha256:55f8a675397c505f9bee6c160e1c26b0085868f185d04d7a7727531fdbff4bd4"
+published = "2027-01-01T12:00:00Z"
+targets = ["glaze::glaze"]
+url = "https://github.com/stephenberry/glaze/archive/v9.1.0.tar.gz"
+header = "glaze/glaze.hpp"
+options = { glaze_BUILD_EXAMPLES = "OFF", glaze_DEVELOPER_MODE = "OFF", glaze_EETF_FORMAT = "OFF" }

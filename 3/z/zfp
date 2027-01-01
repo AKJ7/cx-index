@@ -1,0 +1,12 @@
+# vcpkg also has all, cfp, utility as features; they are not offered here.
+[[version]]
+version = "1.0.1"
+description = "Zfp is an open source C/C++ library for compressed numerical arrays that support high throughput read and write random access. zfp also supports streaming compression of integer and floating-point data, e.g., for applications that read and write large data sets to and from disk. zfp is primarily written in C and C++ but also includes Python and Fortran bindings."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:4984db6a55bc919831966dd17ba5e47ca7ac58668f4fd278ebd98cd2200da66f"
+published = "2027-01-01T12:00:00Z"
+targets = ["zfp::zfp"]
+url = "https://github.com/LLNL/zfp/archive/1.0.1.tar.gz"
+header = "zfp.h"
+options = { BUILD_ALL = "OFF", BUILD_TESTING = "OFF", BUILD_UTILITIES = "OFF", ZFP_WITH_OPENMP = "OFF" }

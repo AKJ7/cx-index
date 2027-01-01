@@ -1,0 +1,15 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.8.2"
+description = "The x template library"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:8fb38d6a5856aab5740d2ccb3d791d289f648d4cc506b94a1338fe5fce100c11"
+published = "2027-01-01T12:00:00Z"
+targets = ["xtl"]
+url = "https://github.com/xtensor-stack/xtl/archive/0.8.2.tar.gz"
+header = "xtl/xtl_config.hpp"
+options = { BUILD_TESTS = "OFF", DOWNLOAD_GTEST = "OFF" }
+
+[version.dependencies]
+nlohmann-json = "^3.12.0"

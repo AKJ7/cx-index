@@ -1,0 +1,17 @@
+# vcpkg also has tool as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.7.4"
+description = "STL compatible C++ memory allocator library"
+license = "Zlib"
+homepage = "https://foonathan.net/doc/memory/"
+build = "cmake"
+checksum = "sha256:e6b532c78022709dcf8ae3db9cad0d687df12ec67141f688a01a1abd82ed2810"
+published = "2027-01-01T12:00:00Z"
+targets = ["foonathan_memory"]
+url = "https://github.com/foonathan/memory/archive/v0.7-4.tar.gz"
+header = "foonathan/memory/container.hpp"
+options = { FOONATHAN_MEMORY_BUILD_EXAMPLES = "OFF", FOONATHAN_MEMORY_BUILD_TESTS = "OFF" }
+
+[version.overlay]
+"src/CMakeLists.txt" = "sha256:5bec48e59d6b83770be2bdcad619c2d2e5b2c3add107fbbbf0da4f2771adc48c"

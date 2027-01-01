@@ -1,0 +1,11 @@
+[[version]]
+version = "2.12.1"
+description = "Header-only heriarchical FSM framework in C++11, with fully statically-defined structure (no dynamic allocations), built with variadic templates."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:655176e7ad376ef9ee88f758ec1384463264f48e3798e981de965a76895799ab"
+published = "2027-01-01T12:00:00Z"
+targets = ["hfsm2::hfsm2"]
+url = "https://github.com/andrew-gresyk/HFSM2/archive/2.12.1.tar.gz"
+header = "hfsm2/machine.hpp"
+options = { HFSM2_BUILD_EXAMPLES = "OFF", HFSM2_BUILD_TESTS = "OFF" }

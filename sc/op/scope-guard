@@ -1,0 +1,13 @@
+[[version]]
+version = "1.1.0"
+description = "A public, general, simple, and fast C++11 scope guard that defends against implicitly ignored returns and optionally enforces noexcept at compile time (in C++17), all in a SFINAE-friendly maner."
+license = "Unlicense"
+build = "cmake"
+checksum = "sha256:ddaf22ccd07e59af4698e2b9f912171adb664dc88f34b317f39dde3b88de4507"
+published = "2027-01-01T12:00:00Z"
+targets = ["scope-guard::scope-guard"]
+url = "https://github.com/ricab/scope_guard/archive/v1.1.0.tar.gz"
+header = "scope_guard.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1e8b6d64b1607e2b1a99c6930ea49e10ba38584c8a14c3375621faf562fca6da"

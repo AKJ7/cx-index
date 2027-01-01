@@ -1,0 +1,15 @@
+# vcpkg also has lz4, zstd as features; they are not offered here.
+[[version]]
+version = "2.2.0"
+description = "MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications."
+license = "MIT"
+homepage = "https://mcap.dev/"
+build = "cmake"
+checksum = "sha256:68d9b81b1c0454b139d1e7adaa572d415525edc6ee9c57c7bae2dd4eaa4a42b0"
+published = "2027-01-01T12:00:00Z"
+targets = ["mcap::mcap"]
+url = "https://github.com/foxglove/mcap/archive/releases/cpp/v2.2.0.tar.gz"
+header = "mcap/mcap.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:8314a3e9c0dbc73fdc4174408a14998720b90a47b6d517e077ee22d2465ad36c"

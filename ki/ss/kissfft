@@ -1,0 +1,13 @@
+# vcpkg also has openmp, tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "131.2.0"
+description = "A Fast Fourier Transform (FFT) library that tries to Keep it Simple, Stupid"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:205a8f6a448ef12b091f8ac6a514b5091bb5f6b0b543431ed75f673116cf5cbf"
+published = "2027-01-01T12:00:00Z"
+targets = ["kissfft::kissfft"]
+url = "https://github.com/mborgerding/kissfft/archive/131.2.0.tar.gz"
+header = "kiss_fft.h"
+options = { KISSFFT_PKGCONFIG = "OFF", KISSFFT_STATIC = "ON", KISSFFT_TEST = "OFF", KISSFFT_TOOLS = "OFF" }

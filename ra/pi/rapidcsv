@@ -1,0 +1,11 @@
+[[version]]
+version = "9.9.0"
+upstream-version = "9.09"
+description = "Rapidcsv is a C++ header-only library for CSV parsing."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:8f122a0dfba97c58a283c9e07ea9fd1ab0c95c0712a05a96871cf08134ee3d08"
+published = "2027-01-01T12:00:00Z"
+targets = ["rapidcsv"]
+url = "https://github.com/d99kris/rapidcsv/archive/v9.09.tar.gz"
+header = "rapidcsv.h"

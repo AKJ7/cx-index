@@ -1,0 +1,10 @@
+[[version]]
+version = "1.2.0"
+description = "Pystring is a collection of C++ functions which match the interface and behavior of python's string class methods using std::string"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:020a603a757ba1e429f4b1ea6feb3afbe0fb34bcafa355032e1f1b8a0019d198"
+published = "2027-01-01T12:00:00Z"
+targets = ["pystring"]
+url = "https://github.com/imageworks/pystring/archive/v1.2.0.tar.gz"
+header = "pystring.h"

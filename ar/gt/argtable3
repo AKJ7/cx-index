@@ -1,0 +1,12 @@
+[[version]]
+version = "3.3.1"
+description = "A single-file, ANSI C, command-line parsing library that parses GNU-style command-line options"
+license = "BSD-3-Clause AND TCL"
+homepage = "https://www.argtable.org/"
+build = "cmake"
+checksum = "sha256:9a6b2803a6185f039a2e88c36635f98b59074fb0c0695c2c299a713687c10bdd"
+published = "2027-01-01T12:00:00Z"
+targets = ["argtable3"]
+url = "https://github.com/argtable/argtable3/releases/download/v3.3.1/argtable-v3.3.1.zip"
+header = "argtable3.h"
+options = { ARGTABLE3_ENABLE_CONAN = "OFF", ARGTABLE3_ENABLE_EXAMPLES = "OFF", ARGTABLE3_ENABLE_TESTS = "OFF" }

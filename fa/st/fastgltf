@@ -1,0 +1,19 @@
+[[version]]
+version = "1.0.3"
+description = "A modern C++20 glTF 2.0 library focused on speed, correctness, and usability"
+license = "MIT"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:db5216d977854a5ca80acc43d6a2211bb69fb8d536d130cb61ceef5dd5f6de82"
+published = "2027-01-01T12:00:00Z"
+targets = ["fastgltf::fastgltf"]
+url = "https://github.com/spnda/fastgltf/archive/v1.0.3.tar.gz"
+header = "fastgltf/core.hpp"
+
+[version.dependencies]
+simdjson = "^5.6.0"
+simdutf = "^9.6.0"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:858e817ba7de39c1344c6ca781d8379b7ebc2378100f8513ff7afb51eee2f05e"

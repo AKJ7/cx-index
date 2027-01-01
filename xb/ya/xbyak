@@ -1,0 +1,12 @@
+# vcpkg supports it on: !(arm | uwp)
+[[version]]
+version = "7.28.0"
+upstream-version = "7.28"
+description = "Xbyak is a JIT assembler for x86(IA-32)/x64(AMD64, x86-64)."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:c8da3d85fa322303cb312d6315592547952d7bb81f58bf98bc0a26ecd88be495"
+published = "2027-01-01T12:00:00Z"
+targets = ["xbyak::xbyak"]
+url = "https://github.com/herumi/xbyak/archive/v7.28.tar.gz"
+header = "xbyak/xbyak.h"

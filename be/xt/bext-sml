@@ -1,0 +1,11 @@
+[[version]]
+version = "1.2.0"
+description = "Your scalable C++14 one header only State Machine Library with no dependencies"
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:d584375bc8b4b391f0d94d57bc126a7cbb0f8c2bf810f5602400206b62eaf280"
+published = "2027-01-01T12:00:00Z"
+targets = ["sml::sml"]
+url = "https://github.com/boost-ext/sml/archive/v1.2.0.tar.gz"
+header = "boost/sml.hpp"
+options = { SML_BUILD_BENCHMARKS = "OFF", SML_BUILD_EXAMPLES = "OFF", SML_BUILD_TESTS = "OFF" }

@@ -1,0 +1,14 @@
+# vcpkg supports it on: !(arm & !arm64 & android)
+[[version]]
+version = "7.0.3"
+description = "A fast and lightweight 2D game physics library."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:1e6f093812d6130e45bdf4cb80280cb3c93d1e1833d8cf989d554d7963b7899a"
+published = "2027-01-01T12:00:00Z"
+targets = ["chipmunk::chipmunk"]
+url = "https://github.com/slembcke/Chipmunk2D/archive/Chipmunk-7.0.3.tar.gz"
+header = "chipmunk/chipmunk.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:0757537ab309cd32fc767086e43098799a9d5129d5cbd416c48d130b6afd8778"

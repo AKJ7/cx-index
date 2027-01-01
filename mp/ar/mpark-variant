@@ -1,0 +1,10 @@
+[[version]]
+version = "1.4.0"
+description = "an implementation of C++17 std::variant for C++11/14/17."
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:8f6b28ab3640b5d76d5b6664dda7257a4405ce59179220431b8fd196c79b2ecb"
+published = "2027-01-01T12:00:00Z"
+targets = ["mpark_variant"]
+url = "https://github.com/mpark/variant/archive/v1.4.0.tar.gz"
+header = "mpark/variant.hpp"

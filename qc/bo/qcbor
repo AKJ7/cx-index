@@ -1,0 +1,11 @@
+[[version]]
+version = "1.6.1"
+description = "Comprehensive, powerful, commercial-quality CBOR encoder/ decoder that is still suited for small devices."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:286badcef7227533fcd5840386177ff20b1a53ca29f1544092b1fc36d020ade8"
+published = "2027-01-01T12:00:00Z"
+targets = ["qcbor::qcbor"]
+url = "https://github.com/laurencelundblade/QCBOR/archive/v1.6.1.tar.gz"
+header = "qcbor/qcbor_encode.h"
+options = { BUILD_QCBOR_TEST = "OFF" }

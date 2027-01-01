@@ -1,0 +1,13 @@
+# vcpkg also has ipc as features; they are not offered here.
+[[version]]
+version = "0.10.0"
+description = "Helpers for Arrow C Data & Arrow C Stream interfaces"
+license = "Apache-2.0"
+homepage = "https://arrow.apache.org/nanoarrow"
+build = "cmake"
+checksum = "sha256:3320e2d5f03408d84626e386fd3265a6f318e897c25a2ebae2c7aebf2f80a2c8"
+published = "2027-01-01T12:00:00Z"
+targets = ["nanoarrow::nanoarrow"]
+url = "https://archive.apache.org/dist/arrow/apache-arrow-nanoarrow-0.10.0/apache-arrow-nanoarrow-0.10.0.tar.gz"
+header = "nanoarrow/nanoarrow.h"
+options = { NANOARROW_DEBUG_EXTRA_WARNINGS = "OFF" }

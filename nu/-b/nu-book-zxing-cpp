@@ -1,0 +1,11 @@
+[[version]]
+version = "3.2.3"
+description = "Barcode detection and decoding library."
+license = "Apache-2.0 AND BSD-3-Clause AND LicenseRef-Hoehrmann-UTF-8"
+build = "cmake"
+checksum = "sha256:68d3ed5f2975e32ddcf8ccf4be5c4d5d099f7c01d37bc69fe67fe6610eb996e7"
+published = "2027-01-01T12:00:00Z"
+targets = ["ZXing::ZXing"]
+url = "https://github.com/zxing-cpp/zxing-cpp/archive/v3.2.3.tar.gz"
+header = "ReadBarcode.h"
+options = { BUILD_BLACKBOX_TESTS = "OFF", BUILD_EXAMPLES = "OFF", BUILD_UNIT_TESTS = "OFF", ZXING_BLACKBOX_TESTS = "OFF", ZXING_C_API = "OFF", ZXING_EXAMPLES = "OFF", ZXING_UNIT_TESTS = "OFF", ZXING_WRITERS = "OLD" }

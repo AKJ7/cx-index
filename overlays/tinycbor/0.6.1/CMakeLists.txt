@@ -1,0 +1,11 @@
+# Upstream has only Makefiles.
+cmake_minimum_required(VERSION 3.16)
+project(tinycbor LANGUAGES C)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/cbor*.c")
+list(FILTER sources EXCLUDE REGEX "(cbortojson|open_memstream)\\.c$")
+add_library(tinycbor STATIC ${sources})
+add_library(tinycbor::tinycbor ALIAS tinycbor)
+target_include_directories(tinycbor PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src")
+if(UNIX)
+    target_link_libraries(tinycbor PUBLIC m)
+endif()

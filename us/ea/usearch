@@ -1,0 +1,13 @@
+# vcpkg also has jemalloc, numkong as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.25.3"
+description = "Fastest Search & Clustering engine × for Vectors & Strings"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:85f6f44db1cd5daff61c121bd33ef18dca2b5ee109e333996a2a7cf85fb3eaa6"
+published = "2027-01-01T12:00:00Z"
+targets = ["usearch::usearch"]
+url = "https://github.com/unum-cloud/usearch/archive/v2.25.3.tar.gz"
+header = "usearch/index_dense.hpp"
+options = { USEARCH_BUILD_BENCH_CPP = "OFF", USEARCH_BUILD_TEST_CPP = "OFF", USEARCH_INSTALL = "ON" }

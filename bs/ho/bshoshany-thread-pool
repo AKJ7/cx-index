@@ -1,0 +1,13 @@
+[[version]]
+version = "5.1.0"
+description = "BS::thread_pool: a fast, lightweight, modern, and easy-to-use C++17 / C++20 / C++23 thread pool library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:54378fb9cbeaee72996d3f8761469c43bb7dd2d4b07faec6d29a68277bd91a51"
+published = "2027-01-01T12:00:00Z"
+targets = ["bshoshany-thread-pool::bshoshany-thread-pool"]
+url = "https://github.com/bshoshany/thread-pool/archive/v5.1.0.tar.gz"
+header = "BS_thread_pool.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a016603c6cbf1b8aedc3cd0cb878a6b353b1d885a5a918e4667b32d7febb7cc5"

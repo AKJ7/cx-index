@@ -1,0 +1,11 @@
+[[version]]
+version = "0.6.0"
+description = "Implementation of a base64 stream encoding/decoding library in C99 with SIMD (AVX2, AVX512, NEON, AArch64/NEON, SSSE3, SSE4.1, SSE4.2, AVX) and OpenMP acceleration"
+license = "BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:2e84a02a0119c0c5baf0cd73e4b35ee5cd8878dca57309442ef21b0a8349660a"
+published = "2027-01-01T12:00:00Z"
+targets = ["base64"]
+url = "https://github.com/aklomp/base64/archive/v0.6.0.tar.gz"
+header = "libbase64.h"
+options = { BASE64_BUILD_CLI = "OFF", BASE64_REGENERATE_TABLES = "OFF", BASE64_WERROR = "OFF", BASE64_WITH_OpenMP = "OFF" }

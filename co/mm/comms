@@ -1,0 +1,12 @@
+[[version]]
+version = "5.5.3"
+description = "COMMS is the C++(11) headers only, platform independent library, which makes the implementation of a communication protocol to be an easy and relatively quick process."
+license = "MPL-2.0"
+homepage = "https://commschamp.github.io/"
+build = "cmake"
+checksum = "sha256:7be068c76d0b3651aa663c10f88873eb6f83cb2744579be1005d56679e72c1fb"
+published = "2027-01-01T12:00:00Z"
+targets = ["cc::comms"]
+url = "https://github.com/commschamp/comms/archive/v5.5.3.tar.gz"
+header = "comms/comms.h"
+options = { BUILD_TESTING = "OFF", CC_COMMS_BUILD_UNIT_TESTS = "OFF", CC_COMMS_WARN_AS_ERR = "OFF" }

@@ -1,0 +1,14 @@
+# vcpkg also has dbpage-vtab, dbstat, fts3, fts4, fts5, geopoly, json1, limit, math, memsys3, memsys5, omit-load-extension, percentile, rtree, session, snapshot, soundex, tool, unicode, zlib as features; they are not offered here.
+[[version]]
+version = "3.55.0"
+description = "SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine."
+license = "blessing"
+build = "cmake"
+checksum = "sha256:1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8"
+published = "2027-01-01T12:00:00Z"
+targets = ["sqlite3::sqlite3"]
+url = "https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz"
+header = "sqlite3.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:afbb99215768eba8f30f4b352a84f5b0974024c1c580851be4b890308037570b"

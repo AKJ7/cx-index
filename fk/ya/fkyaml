@@ -1,0 +1,11 @@
+[[version]]
+version = "0.5.0"
+description = "A C++ header-only YAML library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:eaab648ff79d4688a8fb41f36a83211e56df3287e1d7ccfb2d09c5daed318143"
+published = "2027-01-01T12:00:00Z"
+targets = ["fkYAML::fkYAML"]
+url = "https://github.com/fktn-k/fkYAML/archive/v0.5.0.tar.gz"
+header = "fkYAML/node.hpp"
+options = { FK_YAML_INSTALL = "ON" }

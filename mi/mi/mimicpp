@@ -1,0 +1,13 @@
+[[version]]
+version = "9.3.0"
+description = "mimic++, a modern and (mostly) macro free mocking framework."
+license = "BSL-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:1a6c7dacacea18d416754498c4c3bd96a339bb490ebc14f224a66d9869d69050"
+published = "2027-01-01T12:00:00Z"
+targets = ["mimicpp::mimicpp"]
+url = "https://github.com/DNKpp/mimicpp/archive/v9.3.0.tar.gz"
+header = "mimic++/mimic++.hpp"
+options = { MIMICPP_BUILD_EXAMPLES = "OFF", MIMICPP_BUILD_TESTS = "OFF", MIMICPP_CONFIGURE_DOXYGEN = "OFF", MIMICPP_ENABLE_AMALGAMATE_HEADERS = "OFF" }

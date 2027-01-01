@@ -1,0 +1,13 @@
+[[version]]
+version = "2.2.0"
+description = "Sorting algorithms & related tools for C++17"
+license = "MIT"
+language = "c++"
+standard = 14
+build = "cmake"
+checksum = "sha256:c097a17c895fa684b92f6af45e8464e7179f0d73145826942add09daa5ca0c22"
+published = "2027-01-01T12:00:00Z"
+targets = ["cpp-sort::cpp-sort"]
+url = "https://github.com/Morwenn/cpp-sort/archive/v2.2.0.tar.gz"
+header = "cpp-sort/sorters.h"
+options = { CPPSORT_BUILD_TESTING = "OFF" }

@@ -1,0 +1,15 @@
+# pcre2.h needs PCRE2_CODE_UNIT_WIDTH before it, so the check includes pcre2posix.h.
+# vcpkg also has jit, platform-default-features as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "10.50.0"
+upstream-version = "10.50"
+description = "Regular Expression pattern matching using the same syntax and semantics as Perl 5."
+license = "BSD-3-Clause WITH PCRE2-exception"
+build = "cmake"
+checksum = "sha256:6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
+published = "2027-01-01T12:00:00Z"
+targets = ["pcre2-posix-static", "pcre2-8-static"]
+url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.gz"
+header = "pcre2posix.h"
+options = { PCRE2_BUILD_PCRE2GREP = "OFF", PCRE2_BUILD_TESTS = "OFF", PCRE2_SUPPORT_JIT = "ON" }

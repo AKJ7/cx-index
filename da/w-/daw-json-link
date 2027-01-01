@@ -1,0 +1,16 @@
+[[version]]
+version = "3.45.0"
+description = "Perhaps the fastest JSON deserializer/serializer posssible or at least close to it."
+license = "BSL-1.0"
+build = "cmake"
+checksum = "sha256:825715f2dafbdb9f22bfac07d8bdd64158cca17256adaf76d82f616c0d28e2d1"
+published = "2027-01-01T12:00:00Z"
+targets = ["daw::daw-json-link"]
+url = "https://github.com/beached/daw_json_link/archive/v3.45.0.tar.gz"
+header = "daw/json/daw_json_link.h"
+
+[version.dependencies]
+daw-header-libraries = ">=2.139.3"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:104dcf853e32b4743dce6519526b2f1c3e2f4296093c02310925d844eaf9f289"

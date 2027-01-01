@@ -1,0 +1,15 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.4.363"
+description = "Vulkan bootstraping library"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:11927b43a5c5d64646982b273d6436d2243acaa2da8834f7ba382060431155fe"
+published = "2027-01-01T12:00:00Z"
+targets = ["vk-bootstrap::vk-bootstrap"]
+url = "https://github.com/charles-lunarg/vk-bootstrap/archive/v1.4.363.tar.gz"
+header = "VkBootstrap.h"
+options = { VK_BOOTSTRAP_INSTALL = "OFF", VK_BOOTSTRAP_TEST = "OFF" }
+
+[version.dependencies]
+vulkan-headers = "^1.4.363"

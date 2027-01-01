@@ -1,0 +1,16 @@
+[[version]]
+version = "3.2.0"
+description = "Library to load and save OpenEXR(.exr) images"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:df2bd61124a35d8138f8b0bc22418a1d4fe33622c818e0e022f5522afc0821b0"
+published = "2027-01-01T12:00:00Z"
+targets = ["tinyexr::tinyexr"]
+url = "https://github.com/syoyo/tinyexr/archive/v3.2.0.tar.gz"
+header = "tinyexr.h"
+
+[version.dependencies]
+miniz = "^3.1.2"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:75cc1fbdd6cdc8af869e16de45589e0cb0de9850462cc11f7e1c29faa522aeaa"

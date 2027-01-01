@@ -1,0 +1,13 @@
+# Only the core library: loading fonts would need its extension, which finds its dependencies by itself.
+# vcpkg also has extensions, geometry-preprocessing, openmp, tools as features; they are not offered here.
+[[version]]
+version = "1.13.1"
+description = "Multi-channel signed distance field generator"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ad381b09ef61af235690ea96eefafd01fd35f5163bcb6ad73db7904997675b71"
+published = "2027-01-01T12:00:00Z"
+targets = ["msdfgen::msdfgen-core"]
+url = "https://github.com/Chlumsky/msdfgen/archive/v1.13.1.tar.gz"
+header = "msdfgen.h"
+options = { MSDFGEN_BUILD_STANDALONE = "OFF", MSDFGEN_CORE_ONLY = "ON", MSDFGEN_DYNAMIC_RUNTIME = "ON", MSDFGEN_INSTALL = "OFF", MSDFGEN_USE_SKIA = "OFF", MSDFGEN_USE_VCPKG = "OFF", MSDFGEN_VCPKG_FEATURES_SET = "ON" }

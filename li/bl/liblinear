@@ -1,0 +1,14 @@
+[[version]]
+version = "250.0.0"
+upstream-version = "250"
+description = "A Library for Large Linear Classification"
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:c875bab4d5ae53a5b48a91081c66f39a0bd2524f49e934dcdaed90284dd605e4"
+published = "2027-01-01T12:00:00Z"
+targets = ["liblinear::liblinear"]
+url = "https://github.com/cjlin1/liblinear/archive/v250.tar.gz"
+header = "linear.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:a538fa485d0d7b61bf8c38e72d954bb039ea75901814ed3488f0fe7c1f4504de"

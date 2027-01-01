@@ -1,0 +1,13 @@
+[[version]]
+version = "1.5.0"
+description = "Random with a modern C++ API"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:c05a042f8daf54913e3a836e10a213bbbeaf09a89630649bd0011fe65eff50d9"
+published = "2027-01-01T12:00:00Z"
+targets = ["effolkronium-random::effolkronium-random"]
+url = "https://github.com/effolkronium/random/archive/v1.5.0.tar.gz"
+header = "effolkronium/random.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:44b60a2ea161fbfe0ea1e5a2a0a3f4c2648dc4c3620f807630b6f77abedd1d38"

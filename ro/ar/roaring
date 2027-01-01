@@ -1,0 +1,12 @@
+# vcpkg supports it on: !(android & arm32)
+[[version]]
+version = "5.2.3"
+description = "A better compressed bitset in C (and C++)"
+license = "(Apache-2.0 OR MIT) AND BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:dc50d870559af47cbbd60cf83d98ca141dddad4c19e5af262cd0bacc1d67df2b"
+published = "2027-01-01T12:00:00Z"
+targets = ["roaring::roaring"]
+url = "https://github.com/RoaringBitmap/CRoaring/archive/v5.2.3.tar.gz"
+header = "roaring/roaring.h"
+options = { ENABLE_ROARING_TESTS = "OFF", ROARING_USE_CPM = "OFF" }

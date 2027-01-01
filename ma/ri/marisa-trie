@@ -1,0 +1,13 @@
+# vcpkg also has tools as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg supports it on: !windows | mingw | (windows & static)
+[[version]]
+version = "0.3.1"
+description = "Matching Algorithm with Recursively Implemented StorAge (MARISA) is a space-efficient trie data structure. This is a C++ library for an implementation of MARISA."
+license = "BSD-2-Clause OR LGPL-2.1-or-later"
+build = "cmake"
+checksum = "sha256:986ed5e2967435e3a3932a8c95980993ae5a196111e377721f0849cad4e807f3"
+published = "2027-01-01T12:00:00Z"
+targets = ["Marisa::marisa"]
+url = "https://github.com/s-yata/marisa-trie/archive/v0.3.1.tar.gz"
+header = "marisa.h"

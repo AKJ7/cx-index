@@ -1,0 +1,14 @@
+[[version]]
+version = "0.0.3"
+description = "Simple to use, easy to integrate and extremely efficient run-time C++ mathematical expression parser and evaluation engine."
+license = "MIT"
+homepage = "https://www.partow.net/programming/exprtk/index.html"
+build = "cmake"
+checksum = "sha256:f9dec6975e86c702033d6a65ba9a0368eba31a61b89d74f2b5d24457c02c8439"
+published = "2027-01-01T12:00:00Z"
+targets = ["exprtk::exprtk"]
+url = "https://github.com/ArashPartow/exprtk/archive/0.0.3.tar.gz"
+header = "exprtk.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:22040d9910fc9a8183933e356fdb8d93dadc4d236789a24556e12c4286572b7a"

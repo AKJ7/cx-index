@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "4.28.0"
+upstream-version = "4.28"
+description = "Cross-platform C++ library providing a simple API to read and write INI-style configuration files"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ec14f7b2c706d798a051b0b75561b1cec8e616cee1021f900767244f59f96a79"
+published = "2027-01-01T12:00:00Z"
+targets = ["SimpleIni"]
+url = "https://github.com/brofield/simpleini/archive/v4.28.tar.gz"
+header = "SimpleIni.h"

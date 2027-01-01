@@ -1,0 +1,11 @@
+[[version]]
+version = "1.2.3"
+description = "A header-only, thread safe implementation of signal-slots for C++."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:36c30a88f05c8f8e6b4800d8f9c7c006cf61164695bf5fd91a8b80ed4e1d96af"
+published = "2027-01-01T12:00:00Z"
+targets = ["Pal::Sigslot"]
+url = "https://github.com/palacaze/sigslot/archive/v1.2.3.tar.gz"
+header = "sigslot/signal.hpp"
+options = { SIGSLOT_COMPILE_EXAMPLES = "OFF", SIGSLOT_COMPILE_TESTS = "OFF" }

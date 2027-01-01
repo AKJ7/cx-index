@@ -1,0 +1,13 @@
+# vcpkg supports it on: !arm | arm64
+[[version]]
+version = "1.2.0"
+upstream-version = "1.2"
+description = "A fast floating-point-to-string conversion library for C and C++"
+license = "MIT OR BSL-1.0"
+build = "cmake"
+checksum = "sha256:13e11c9309fab358d5b6f656050e4f3efa1d20ecf15958ae9055382d07b0268f"
+published = "2027-01-01T12:00:00Z"
+targets = ["zmij::zmij"]
+url = "https://github.com/vitaut/zmij/archive/v1.2.tar.gz"
+header = "zmij.h"
+options = { ZMIJ_EXAMPLE = "OFF", ZMIJ_TEST = "OFF" }

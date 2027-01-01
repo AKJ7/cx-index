@@ -1,0 +1,17 @@
+# vcpkg also has cloud as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "0.19.4"
+description = "Ruckig generates trajectories on-the-fly, allowing robots and machines to react instantaneously to sensor input."
+license = "MIT"
+homepage = "https://ruckig.com"
+build = "cmake"
+checksum = "sha256:4f57caa350770ce162aed92285fc07ac23e83b89bf802f5f500fb4bc8b2a1905"
+published = "2027-01-01T12:00:00Z"
+targets = ["ruckig::ruckig"]
+url = "https://github.com/pantor/ruckig/archive/v0.19.4.tar.gz"
+header = "ruckig/ruckig.hpp"
+options = { BUILD_EXAMPLES = "OFF", BUILD_TESTS = "OFF" }
+
+[version.dependencies]
+eigen3 = "^5.0.1"

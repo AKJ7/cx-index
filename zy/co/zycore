@@ -1,0 +1,11 @@
+[[version]]
+version = "1.5.2"
+description = "Provides platform independent types, macros and a fallback for environments without LibC."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:943f91eb9ab2a8cc01ab9f8b785e769a273502071e0ee8011cdfcaad93947cec"
+published = "2027-01-01T12:00:00Z"
+targets = ["Zycore::Zycore"]
+url = "https://github.com/zyantific/zycore-c/archive/v1.5.2.tar.gz"
+header = "Zycore/Zycore.h"
+options = { CMAKE_DISABLE_FIND_PACKAGE_Doxygen = "ON" }

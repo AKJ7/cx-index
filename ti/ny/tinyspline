@@ -1,0 +1,11 @@
+[[version]]
+version = "0.6.0"
+description = "Library for NURBS, B-Splines, and Bézier curves, allowing you to handle splines with ease"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:3ea31b610dd279266f26fd7ad5b5fca7a20c0bbe05c7c32430ed6aa54d57097a"
+published = "2027-01-01T12:00:00Z"
+targets = ["tinyspline"]
+url = "https://github.com/msteinbeck/tinyspline/archive/v0.6.0.tar.gz"
+header = "tinyspline.h"
+options = { TINYSPLINE_BUILD_DOCS = "OFF", TINYSPLINE_BUILD_EXAMPLES = "OFF", TINYSPLINE_BUILD_TESTS = "OFF", TINYSPLINE_INSTALL_LIBRARY_DIR = "lib", TINYSPLINE_WARNINGS_AS_ERRORS = "OFF" }

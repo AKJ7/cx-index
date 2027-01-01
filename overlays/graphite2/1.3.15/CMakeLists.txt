@@ -1,0 +1,10 @@
+# Upstream's target doesn't say where its headers are.
+cmake_minimum_required(VERSION 3.16)
+project(graphite2 LANGUAGES CXX)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp")
+list(FILTER sources EXCLUDE REGEX "(direct_machine|json)\\.cpp$")
+add_library(graphite2 STATIC ${sources})
+add_library(graphite2::graphite2 ALIAS graphite2)
+target_include_directories(graphite2 PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include" PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src")
+target_compile_features(graphite2 PRIVATE cxx_std_11)
+target_compile_definitions(graphite2 PUBLIC GRAPHITE2_STATIC PRIVATE GRAPHITE2_NTRACING)

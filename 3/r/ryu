@@ -1,0 +1,14 @@
+[[version]]
+version = "2.0.0"
+upstream-version = "2.0"
+description = "Ryu generates the shortest decimal representation of a floating point number that maintains round-trip safety."
+license = "Apache-2.0 OR BSL-1.0"
+build = "cmake"
+checksum = "sha256:a362882dca2b692810aa1508b4fa16572590babd3db394442fb77c89bc1ce9b7"
+published = "2027-01-01T12:00:00Z"
+targets = ["ryu::ryu"]
+url = "https://github.com/ulfjack/ryu/archive/v2.0.tar.gz"
+header = "ryu/ryu.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c70e6d76c34a3e761d91f998d138a526d14451ae223b73dfe820d8ad4070a491"

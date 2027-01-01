@@ -1,0 +1,17 @@
+[[version]]
+version = "0.5.0"
+upstream-version = "0.5"
+description = "Immediate Mode 3D Plotting"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:61cb7730a4272fa7fde0c2b52c7c238064488d039ff0de43fa2e62aa2ddb9a2f"
+published = "2027-01-01T12:00:00Z"
+targets = ["implot3d::implot3d"]
+url = "https://github.com/brenocq/implot3d/archive/v0.5.tar.gz"
+header = "implot3d.h"
+
+[version.dependencies]
+imgui = "^1.93.1"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:fbd9003b4a2a44934905b59530a2bf331c14c9fd21a28862a63cb03c6ce3f0b6"

@@ -1,0 +1,11 @@
+[[version]]
+version = "2.3.3"
+description = "zlib replacement with optimizations for 'next generation' systems"
+license = "Zlib"
+build = "cmake"
+checksum = "sha256:f9c65aa9c852eb8255b636fd9f07ce1c406f061ec19a2e7d508b318ca0c907d1"
+published = "2027-01-01T12:00:00Z"
+targets = ["zlib-ng-static"]
+url = "https://github.com/zlib-ng/zlib-ng/archive/2.3.3.tar.gz"
+header = "zlib-ng.h"
+options = { WITH_GTEST = "OFF", WITH_NEW_STRATEGIES = "ON", ZLIB_COMPAT = "OFF", ZLIB_ENABLE_TESTS = "OFF" }

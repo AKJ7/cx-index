@@ -1,0 +1,12 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.14.0"
+description = "C library for the MaxMind DB file format"
+license = "Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause"
+build = "cmake"
+checksum = "sha256:90de11531cd1bfe22af6669b789c2e09bc31c6b77ef1beb5422003836b8484db"
+published = "2027-01-01T12:00:00Z"
+targets = ["maxminddb::maxminddb"]
+url = "https://github.com/maxmind/libmaxminddb/archive/1.14.0.tar.gz"
+header = "maxminddb.h"
+options = { BUILD_TESTING = "OFF", CMAKE_SHARED_LIBRARY_PREFIX = "lib", CMAKE_STATIC_LIBRARY_PREFIX = "lib" }

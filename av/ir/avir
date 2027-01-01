@@ -1,0 +1,14 @@
+[[version]]
+version = "3.1.0"
+upstream-version = "3.1"
+description = "High-quality pro HDR image resizing / scaling C++ library, including a very fast, precise, SIMD Lanczos resizer"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:8235740e578f86d08d03d3f7ae2a6893554c1ae17a061117475219fe3538a7d2"
+published = "2027-01-01T12:00:00Z"
+targets = ["avir::avir"]
+url = "https://github.com/avaneev/avir/archive/3.1.tar.gz"
+header = "avir.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:1792f76ee3900f5611b52e9eeba78d5c034689910c4edfe8b0199c3fdbe834bc"

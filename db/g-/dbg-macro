@@ -1,0 +1,11 @@
+[[version]]
+version = "0.5.1"
+description = "A dbg(...) macro for C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:fffea75f067c69995853dc790626887788e2c4c9eb0a5a0014a4501d2b6b9909"
+published = "2027-01-01T12:00:00Z"
+targets = ["dbg_macro"]
+url = "https://github.com/sharkdp/dbg-macro/archive/v0.5.1.tar.gz"
+header = "dbg.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

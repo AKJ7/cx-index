@@ -1,0 +1,11 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.3.6"
+description = "eProsima FastCDR is a C++ library that provides two serialization mechanisms. One is the standard CDR serialization mechanism, while the other is a faster implementation that modifies the standard."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:906b6ca9c6b56ea87ae14a389e30769ee8093be491be748a475550d029749a1c"
+published = "2027-01-01T12:00:00Z"
+targets = ["fastcdr"]
+url = "https://github.com/eProsima/Fast-CDR/archive/v2.3.6.tar.gz"
+header = "fastcdr/FastCdr.h"

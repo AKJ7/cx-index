@@ -1,0 +1,13 @@
+[[version]]
+version = "1.1.3"
+description = "The URDF (U-Robot Description Format) headers provides core data structure headers for URDF."
+license = "BSD-3-Clause"
+build = "cmake"
+checksum = "sha256:4d4923ebe0306e430d89dccca2328a410e5f49dbb439271abd374c8da3878d0e"
+published = "2027-01-01T12:00:00Z"
+targets = ["urdfdom-headers::urdfdom-headers"]
+url = "https://github.com/ros/urdfdom_headers/archive/1.1.3.tar.gz"
+header = "urdf_model/model.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:9bd1c57ec16756b92af5d26ed87f481c925473dbf3f695a7e762682b39c902b7"

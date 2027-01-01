@@ -1,0 +1,14 @@
+# vcpkg also has tools as features; they are not offered here.
+[[version]]
+version = "1.5.5"
+description = "A better and stronger spiritual successor to BZip2."
+license = "LGPL-3.0-or-later AND Apache-2.0"
+build = "cmake"
+checksum = "sha256:d61c05785bccb50d4af75107556d9fc7373995f873270b729184509e9f1be6dd"
+published = "2027-01-01T12:00:00Z"
+targets = ["bzip3::bzip3"]
+url = "https://github.com/iczelia/bzip3/archive/1.5.5.tar.gz"
+header = "libbz3.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:c03f82724b91bffd90133152a2f7d0fcb63f3ba3ee54035f2b7adc140cbcabd5"

@@ -1,0 +1,13 @@
+[[version]]
+version = "2.3.1"
+description = "C++ single header/single module, macro-free μ(micro)/Unit Testing Framework."
+license = "BSL-1.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:e51bf1873705819730c3f9d2d397268d1c26128565478e2e65b7d0abb45ea9b1"
+published = "2027-01-01T12:00:00Z"
+targets = ["Boost::ut"]
+url = "https://github.com/boost-ext/ut/archive/v2.3.1.tar.gz"
+header = "boost/ut.hpp"
+options = { BOOST_UT_BUILD_BENCHMARKS = "OFF", BOOST_UT_BUILD_EXAMPLES = "OFF", BOOST_UT_BUILD_TESTS = "OFF", BOOST_UT_DISABLE_MODULE = "ON", INCLUDE_INSTALL_DIR = "include" }

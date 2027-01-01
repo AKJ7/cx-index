@@ -1,0 +1,14 @@
+# vcpkg also has allegro5-binding, android-binding, docking-experimental, dx10-binding, dx11-binding, dx12-binding, dx9-binding, freetype, freetype-svg, glfw-binding, glut-binding, libigl-imgui, metal-binding, opengl2-binding, opengl3-binding, osx-binding, sdl3-binding, sdl3-renderer-binding, sdlgpu3-binding, test-engine, vulkan-binding, wchar32, webgpu-binding, win32-binding as features; they are not offered here.
+[[version]]
+version = "1.93.1"
+description = "Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependencies."
+license = "MIT"
+build = "cmake"
+checksum = "sha256:ab054563b427b32d3096a1bd975813d355aaabecfeb537f13cfda9d1dedfe2af"
+published = "2027-01-01T12:00:00Z"
+targets = ["imgui::imgui"]
+url = "https://github.com/ocornut/imgui/archive/v1.93.1.tar.gz"
+header = "imgui.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:be33c3c3ad57df0b3de1c9afc96ce30e34ed39649bb141bf5f7988c1a8e3af64"

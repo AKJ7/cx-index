@@ -1,0 +1,13 @@
+# vcpkg also has perf as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "3.0.1"
+description = "Lexbor is development of an open source HTML Renderer library."
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:08ce3d18efdd09b8b3488779b97509f83cc181e09a5a4cd8162ac08d77266600"
+published = "2027-01-01T12:00:00Z"
+targets = ["lexbor_static"]
+url = "https://github.com/lexbor/lexbor/archive/v3.0.1.tar.gz"
+header = "lexbor/html/html.h"
+options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5" }

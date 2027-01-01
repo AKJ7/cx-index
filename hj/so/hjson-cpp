@@ -1,0 +1,14 @@
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "2.6.0"
+upstream-version = "2.6"
+description = "Hjson for C++"
+license = "MIT"
+homepage = "https://hjson.github.io"
+build = "cmake"
+checksum = "sha256:7c471c6713817b89d6c21c6cb4e3eb9748c896e95cc6eb676a6ce06838bcb6f8"
+published = "2027-01-01T12:00:00Z"
+targets = ["hjson"]
+url = "https://github.com/hjson/hjson-cpp/archive/2.6.tar.gz"
+header = "hjson.h"
+options = { HJSON_ENABLE_INSTALL = "ON", HJSON_ENABLE_PERFTEST = "OFF", HJSON_ENABLE_TEST = "OFF", HJSON_VERSIONED_INSTALL = "OFF" }

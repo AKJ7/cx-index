@@ -1,0 +1,14 @@
+[[version]]
+version = "2.5.0"
+upstream-version = "2.5"
+description = "Subprocessing with modern C++"
+license = "MIT"
+build = "cmake"
+checksum = "sha256:26fe0f3c62c412ee616f56003ea01e2a31497c36c947c0e9d3b7142440ba9ecc"
+published = "2027-01-01T12:00:00Z"
+targets = ["arun11299-cpp-subprocess::arun11299-cpp-subprocess"]
+url = "https://github.com/arun11299/cpp-subprocess/archive/v2.5.tar.gz"
+header = "cpp-subprocess/subprocess.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:7584e11129eb12fe8714b99c243c7688f0608944edb07001ec1ae62b50099d11"

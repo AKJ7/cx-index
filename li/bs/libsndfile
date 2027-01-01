@@ -1,0 +1,14 @@
+# Without FLAC, Vorbis, Opus and MP3: upstream finds those libraries only on the system.
+# vcpkg also has experimental, external-libs, mpeg, regtest as features; they are not offered here.
+# vcpkg's changes to the sources are left out: it builds without them.
+[[version]]
+version = "1.2.2"
+description = "A library for reading and writing audio files"
+license = "LGPL-2.1-or-later"
+build = "cmake"
+checksum = "sha256:ffe12ef8add3eaca876f04087734e6e8e029350082f3251f565fa9da55b52121"
+published = "2027-01-01T12:00:00Z"
+targets = ["SndFile::sndfile"]
+url = "https://github.com/libsndfile/libsndfile/archive/1.2.2.tar.gz"
+header = "sndfile.h"
+options = { BUILD_EXAMPLES = "OFF", BUILD_PROGRAMS = "OFF", BUILD_REGTEST = "OFF", BUILD_TESTING = "OFF", CMAKE_FIND_PACKAGE_PREFER_CONFIG = "ON", CMAKE_POLICY_VERSION_MINIMUM = "3.5", ENABLE_BOW_DOCS = "OFF", ENABLE_EXTERNAL_LIBS = "OFF", ENABLE_MPEG = "OFF" }

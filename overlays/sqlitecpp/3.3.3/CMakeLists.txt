@@ -1,0 +1,10 @@
+# Upstream's CMake uses the system's SQLite or its own copy, not the index's.
+cmake_minimum_required(VERSION 3.16)
+project(sqlitecpp LANGUAGES CXX)
+file(GLOB sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp")
+add_library(sqlitecpp STATIC ${sources})
+add_library(sqlitecpp::sqlitecpp ALIAS sqlitecpp)
+target_include_directories(sqlitecpp PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_compile_features(sqlitecpp PUBLIC cxx_std_17)
+target_compile_definitions(sqlitecpp PRIVATE SQLITE_ENABLE_COLUMN_METADATA)
+target_link_libraries(sqlitecpp PUBLIC sqlite3::sqlite3)

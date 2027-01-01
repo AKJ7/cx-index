@@ -1,0 +1,16 @@
+# vcpkg supports it on: !(arm | arm64)
+[[version]]
+version = "2.2.3"
+upstream-version = "2.02.03"
+description = "C++ class library for using the Single Instruction Multiple Data (SIMD) instructions in modern Microprocessors"
+license = "Apache-2.0"
+build = "cmake"
+checksum = "sha256:f22acda6b3c0aff2d9d1c8ec44d29085e74d4cfec47f981942e2413dcfdba6e0"
+published = "2027-01-01T12:00:00Z"
+platforms = ["cfg(any(target_arch = \"x86\", target_arch = \"x86_64\"))"]
+targets = ["vectorclass::vectorclass"]
+url = "https://github.com/vectorclass/version2/archive/v2.02.03.tar.gz"
+header = "vectorclass.h"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:dfacaaebd493f8bae3aab077af613fce0d930e79566959bd10eb2f3c36f4a3b6"

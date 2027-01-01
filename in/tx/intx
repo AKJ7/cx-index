@@ -1,0 +1,13 @@
+[[version]]
+version = "0.16.1"
+description = "Extended precision integer C++ library"
+license = "Apache-2.0"
+language = "c++"
+standard = 20
+build = "cmake"
+checksum = "sha256:951b8195c1b54e5d2cb23005c18011ef6de7ff40d397b69d5e0210999bfb2b6e"
+published = "2027-01-01T12:00:00Z"
+targets = ["intx::intx"]
+url = "https://github.com/chfast/intx/archive/v0.16.1.tar.gz"
+header = "intx/intx.hpp"
+options = { INTX_BENCHMARKING = "OFF", INTX_FUZZING = "OFF", INTX_INSTALL = "ON", INTX_TESTING = "OFF" }

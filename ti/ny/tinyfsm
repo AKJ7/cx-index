@@ -1,0 +1,14 @@
+[[version]]
+version = "0.3.3"
+description = "A simple C++ finite state machine library"
+license = "MIT"
+homepage = "https://digint.ch/tinyfsm/"
+build = "cmake"
+checksum = "sha256:99aaad53ddb9b9b3fbb535a6983e9c86a0b8c8ef112181cddcb6f3857b440d09"
+published = "2027-01-01T12:00:00Z"
+targets = ["tinyfsm::tinyfsm"]
+url = "https://github.com/digint/tinyfsm/archive/v0.3.3.tar.gz"
+header = "tinyfsm.hpp"
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:68db92c62e054cf9f801ad05ab9b43b1b53b2aa11b94fc9a39c40a43d445dad9"
