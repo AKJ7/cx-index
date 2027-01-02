@@ -1,0 +1,11108 @@
+[[check]]
+name = "abseil"
+version = "20260817.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:40Z"
+
+[[check]]
+name = "abseil"
+version = "20260817.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:44Z"
+
+[[check]]
+name = "abseil"
+version = "20260817.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:27Z"
+
+[[check]]
+name = "ada-idna"
+version = "0.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:54:59Z"
+
+[[check]]
+name = "ada-idna"
+version = "0.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:35Z"
+
+[[check]]
+name = "ada-idna"
+version = "0.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:16Z"
+
+[[check]]
+name = "ada-url"
+version = "4.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:20Z"
+
+[[check]]
+name = "ada-url"
+version = "4.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:07Z"
+
+[[check]]
+name = "ada-url"
+version = "4.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:42Z"
+
+[[check]]
+name = "advobfuscator"
+version = "2.1.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:54:58Z"
+
+[[check]]
+name = "advobfuscator"
+version = "2.1.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:55:18Z"
+
+[[check]]
+name = "advobfuscator"
+version = "2.1.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:15Z"
+
+[[check]]
+name = "aklomp-base64"
+version = "0.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:43Z"
+
+[[check]]
+name = "aklomp-base64"
+version = "0.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:50Z"
+
+[[check]]
+name = "aklomp-base64"
+version = "0.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:35Z"
+
+[[check]]
+name = "alpaca"
+version = "0.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:02Z"
+
+[[check]]
+name = "alpaca"
+version = "0.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:39Z"
+
+[[check]]
+name = "alpaca"
+version = "0.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:20Z"
+
+[[check]]
+name = "amqpcpp"
+version = "4.3.27"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:41Z"
+
+[[check]]
+name = "amqpcpp"
+version = "4.3.27"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:27Z"
+
+[[check]]
+name = "amqpcpp"
+version = "4.3.27"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:27Z"
+
+[[check]]
+name = "angelscript"
+version = "2.39.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:24Z"
+
+[[check]]
+name = "angelscript"
+version = "2.39.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:55:38Z"
+
+[[check]]
+name = "angelscript"
+version = "2.39.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:42Z"
+
+[[check]]
+name = "annoy"
+version = "1.17.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:45Z"
+
+[[check]]
+name = "annoy"
+version = "1.17.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:54Z"
+
+[[check]]
+name = "annoy"
+version = "1.17.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:39Z"
+
+[[check]]
+name = "argagg"
+version = "0.4.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:05Z"
+
+[[check]]
+name = "argagg"
+version = "0.4.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:42Z"
+
+[[check]]
+name = "argagg"
+version = "0.4.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:24Z"
+
+[[check]]
+name = "argh"
+version = "1.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:42Z"
+
+[[check]]
+name = "argh"
+version = "1.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:30Z"
+
+[[check]]
+name = "argh"
+version = "1.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:32Z"
+
+[[check]]
+name = "argon2"
+version = "20190702.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:27Z"
+
+[[check]]
+name = "argon2"
+version = "20190702.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:55:43Z"
+
+[[check]]
+name = "argon2"
+version = "20190702.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:50Z"
+
+[[check]]
+name = "argparse"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:47Z"
+
+[[check]]
+name = "argparse"
+version = "3.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:01Z"
+
+[[check]]
+name = "argparse"
+version = "3.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:43Z"
+
+[[check]]
+name = "args"
+version = "6.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:08Z"
+
+[[check]]
+name = "args"
+version = "6.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:49Z"
+
+[[check]]
+name = "args"
+version = "6.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:29Z"
+
+[[check]]
+name = "argtable3"
+version = "3.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:45Z"
+
+[[check]]
+name = "argtable3"
+version = "3.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:34Z"
+
+[[check]]
+name = "argtable3"
+version = "3.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:38Z"
+
+[[check]]
+name = "arun11299-cpp-subprocess"
+version = "2.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:30Z"
+
+[[check]]
+name = "arun11299-cpp-subprocess"
+version = "2.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:55:48Z"
+
+[[check]]
+name = "arun11299-cpp-subprocess"
+version = "2.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:57Z"
+
+[[check]]
+name = "asio"
+version = "1.38.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:50Z"
+
+[[check]]
+name = "asio"
+version = "1.38.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:09Z"
+
+[[check]]
+name = "asio"
+version = "1.38.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:51Z"
+
+[[check]]
+name = "async-simple"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:12Z"
+
+[[check]]
+name = "async-simple"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:57Z"
+
+[[check]]
+name = "async-simple"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:37Z"
+
+[[check]]
+name = "asyncplusplus"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:49Z"
+
+[[check]]
+name = "asyncplusplus"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:40Z"
+
+[[check]]
+name = "asyncplusplus"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:50Z"
+
+[[check]]
+name = "atomic-queue"
+version = "1.9.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:33Z"
+
+[[check]]
+name = "atomic-queue"
+version = "1.9.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:55:53Z"
+
+[[check]]
+name = "atomic-queue"
+version = "1.9.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:01Z"
+
+[[check]]
+name = "audiofile"
+version = "1.1.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:54Z"
+
+[[check]]
+name = "audiofile"
+version = "1.1.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:18Z"
+
+[[check]]
+name = "audiofile"
+version = "1.1.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:57Z"
+
+[[check]]
+name = "autodiff"
+version = "1.1.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:15Z"
+
+[[check]]
+name = "autodiff"
+version = "1.1.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:03Z"
+
+[[check]]
+name = "autodiff"
+version = "1.1.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:55:45Z"
+
+[[check]]
+name = "avir"
+version = "3.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:51Z"
+
+[[check]]
+name = "avir"
+version = "3.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:43Z"
+
+[[check]]
+name = "avir"
+version = "3.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:54Z"
+
+[[check]]
+name = "backward-cpp"
+version = "2025.4.14"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:35Z"
+
+[[check]]
+name = "backward-cpp"
+version = "2025.4.14"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:00Z"
+
+[[check]]
+name = "backward-cpp"
+version = "2025.4.14"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:07Z"
+
+[[check]]
+name = "barkeep"
+version = "0.1.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:10Z"
+
+[[check]]
+name = "barkeep"
+version = "0.1.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:14:25Z"
+
+[[check]]
+name = "barkeep"
+version = "0.1.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:44Z"
+
+[[check]]
+name = "benchmark"
+version = "1.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:35Z"
+
+[[check]]
+name = "benchmark"
+version = "1.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:29Z"
+
+[[check]]
+name = "benchmark"
+version = "1.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:21Z"
+
+[[check]]
+name = "better-enums"
+version = "0.11.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:52Z"
+
+[[check]]
+name = "better-enums"
+version = "0.11.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:45Z"
+
+[[check]]
+name = "better-enums"
+version = "0.11.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:57Z"
+
+[[check]]
+name = "bext-sml"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:40Z"
+
+[[check]]
+name = "bext-sml"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:13Z"
+
+[[check]]
+name = "bext-sml"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:17Z"
+
+[[check]]
+name = "bext-ut"
+version = "2.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:59Z"
+
+[[check]]
+name = "bext-ut"
+version = "2.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:31Z"
+
+[[check]]
+name = "bext-ut"
+version = "2.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:05Z"
+
+[[check]]
+name = "bfgroup-lyra"
+version = "1.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:37Z"
+
+[[check]]
+name = "bfgroup-lyra"
+version = "1.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:33Z"
+
+[[check]]
+name = "bfgroup-lyra"
+version = "1.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:26Z"
+
+[[check]]
+name = "bitsery"
+version = "5.2.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:53Z"
+
+[[check]]
+name = "bitsery"
+version = "5.2.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:47Z"
+
+[[check]]
+name = "bitsery"
+version = "5.2.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:01Z"
+
+[[check]]
+name = "blake3"
+version = "1.8.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:42Z"
+
+[[check]]
+name = "blake3"
+version = "1.8.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:18Z"
+
+[[check]]
+name = "blake3"
+version = "1.8.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:23Z"
+
+[[check]]
+name = "boost"
+version = "1.93.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:15Z"
+
+[[check]]
+name = "boost"
+version = "1.93.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:00:08Z"
+
+[[check]]
+name = "boost"
+version = "1.93.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:20Z"
+
+[[check]]
+name = "box2d"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:45Z"
+
+[[check]]
+name = "box2d"
+version = "3.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:41Z"
+
+[[check]]
+name = "box2d"
+version = "3.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:38Z"
+
+[[check]]
+name = "box3d"
+version = "0.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:08Z"
+
+[[check]]
+name = "box3d"
+version = "0.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:59Z"
+
+[[check]]
+name = "box3d"
+version = "0.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:22Z"
+
+[[check]]
+name = "brotli"
+version = "1.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:00Z"
+
+[[check]]
+name = "brotli"
+version = "1.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:30Z"
+
+[[check]]
+name = "brotli"
+version = "1.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:37Z"
+
+[[check]]
+name = "bshoshany-thread-pool"
+version = "5.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:17Z"
+
+[[check]]
+name = "bshoshany-thread-pool"
+version = "5.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:00:13Z"
+
+[[check]]
+name = "bshoshany-thread-pool"
+version = "5.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:25Z"
+
+[[check]]
+name = "byte-lite"
+version = "0.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:55:46Z"
+
+[[check]]
+name = "byte-lite"
+version = "0.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:43Z"
+
+[[check]]
+name = "byte-lite"
+version = "0.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:40Z"
+
+[[check]]
+name = "bzip2"
+version = "1.0.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:12Z"
+
+[[check]]
+name = "bzip2"
+version = "1.0.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:04Z"
+
+[[check]]
+name = "bzip2"
+version = "1.0.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:34Z"
+
+[[check]]
+name = "bzip3"
+version = "1.5.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:05Z"
+
+[[check]]
+name = "bzip3"
+version = "1.5.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:56:39Z"
+
+[[check]]
+name = "bzip3"
+version = "1.5.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:56:44Z"
+
+[[check]]
+name = "c-ares"
+version = "1.34.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:38Z"
+
+[[check]]
+name = "c-ares"
+version = "1.34.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:01:56Z"
+
+[[check]]
+name = "c-ares"
+version = "1.34.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:48Z"
+
+[[check]]
+name = "capnproto"
+version = "1.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:06Z"
+
+[[check]]
+name = "capnproto"
+version = "1.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:05Z"
+
+[[check]]
+name = "capnproto"
+version = "1.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:14Z"
+
+[[check]]
+name = "capstone"
+version = "5.0.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:15Z"
+
+[[check]]
+name = "capstone"
+version = "5.0.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:12Z"
+
+[[check]]
+name = "capstone"
+version = "5.0.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:41Z"
+
+[[check]]
+name = "catch2"
+version = "3.16.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:45Z"
+
+[[check]]
+name = "catch2"
+version = "3.16.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:35Z"
+
+[[check]]
+name = "catch2"
+version = "3.16.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:45Z"
+
+[[check]]
+name = "ccd"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:39Z"
+
+[[check]]
+name = "ccd"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:00Z"
+
+[[check]]
+name = "ccd"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:52Z"
+
+[[check]]
+name = "cctz"
+version = "2.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:12Z"
+
+[[check]]
+name = "cctz"
+version = "2.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:13Z"
+
+[[check]]
+name = "cctz"
+version = "2.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:26Z"
+
+[[check]]
+name = "cdt"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:18Z"
+
+[[check]]
+name = "cdt"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:19Z"
+
+[[check]]
+name = "cdt"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:48Z"
+
+[[check]]
+name = "celero"
+version = "2.11.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:57Z"
+
+[[check]]
+name = "celero"
+version = "2.11.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:57:51Z"
+
+[[check]]
+name = "celero"
+version = "2.11.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:09Z"
+
+[[check]]
+name = "cereal"
+version = "1.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:41Z"
+
+[[check]]
+name = "cereal"
+version = "1.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:04Z"
+
+[[check]]
+name = "cereal"
+version = "1.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:55Z"
+
+[[check]]
+name = "cglm"
+version = "0.9.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:26Z"
+
+[[check]]
+name = "cglm"
+version = "0.9.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:23Z"
+
+[[check]]
+name = "cglm"
+version = "0.9.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:38Z"
+
+[[check]]
+name = "cgltf"
+version = "1.15.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:19Z"
+
+[[check]]
+name = "cgltf"
+version = "1.15.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:21Z"
+
+[[check]]
+name = "cgltf"
+version = "1.15.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:52Z"
+
+[[check]]
+name = "charls"
+version = "2.4.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:17Z"
+
+[[check]]
+name = "charls"
+version = "2.4.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:04Z"
+
+[[check]]
+name = "charls"
+version = "2.4.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:22Z"
+
+[[check]]
+name = "chipmunk"
+version = "7.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:44Z"
+
+[[check]]
+name = "chipmunk"
+version = "7.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:20Z"
+
+[[check]]
+name = "chipmunk"
+version = "7.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:02Z"
+
+[[check]]
+name = "cjson"
+version = "1.7.19"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:27Z"
+
+[[check]]
+name = "cjson"
+version = "1.7.19"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:26Z"
+
+[[check]]
+name = "cjson"
+version = "1.7.19"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:43Z"
+
+[[check]]
+name = "clay"
+version = "0.14.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:20Z"
+
+[[check]]
+name = "clay"
+version = "0.14.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:25Z"
+
+[[check]]
+name = "clay"
+version = "0.14.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:56Z"
+
+[[check]]
+name = "cli11"
+version = "2.7.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:37Z"
+
+[[check]]
+name = "cli11"
+version = "2.7.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:19Z"
+
+[[check]]
+name = "cli11"
+version = "2.7.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:37Z"
+
+[[check]]
+name = "clipper2"
+version = "2.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:51Z"
+
+[[check]]
+name = "clipper2"
+version = "2.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:35Z"
+
+[[check]]
+name = "clipper2"
+version = "2.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:13Z"
+
+[[check]]
+name = "cmark"
+version = "0.31.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:31Z"
+
+[[check]]
+name = "cmark"
+version = "0.31.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:33Z"
+
+[[check]]
+name = "cmark"
+version = "0.31.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:53Z"
+
+[[check]]
+name = "cmark-gfm"
+version = "0.29.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:27Z"
+
+[[check]]
+name = "cmark-gfm"
+version = "0.29.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:35Z"
+
+[[check]]
+name = "cmark-gfm"
+version = "0.29.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:12Z"
+
+[[check]]
+name = "cminpack"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:43Z"
+
+[[check]]
+name = "cminpack"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:28Z"
+
+[[check]]
+name = "cminpack"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:50Z"
+
+[[check]]
+name = "cmocka"
+version = "2.0.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:59Z"
+
+[[check]]
+name = "cmocka"
+version = "2.0.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:16Z"
+
+[[check]]
+name = "cmocka"
+version = "2.0.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:53Z"
+
+[[check]]
+name = "commata"
+version = "1.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:32Z"
+
+[[check]]
+name = "commata"
+version = "1.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:36Z"
+
+[[check]]
+name = "commata"
+version = "1.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:57:57Z"
+
+[[check]]
+name = "comms"
+version = "5.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:29Z"
+
+[[check]]
+name = "comms"
+version = "5.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:39Z"
+
+[[check]]
+name = "comms"
+version = "5.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:19Z"
+
+[[check]]
+name = "concurrencpp"
+version = "0.1.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:00Z"
+
+[[check]]
+name = "concurrencpp"
+version = "0.1.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:48Z"
+
+[[check]]
+name = "concurrencpp"
+version = "0.1.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:16Z"
+
+[[check]]
+name = "concurrentqueue"
+version = "1.0.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:01Z"
+
+[[check]]
+name = "concurrentqueue"
+version = "1.0.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:22Z"
+
+[[check]]
+name = "concurrentqueue"
+version = "1.0.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:57Z"
+
+[[check]]
+name = "conjure-enum"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:34Z"
+
+[[check]]
+name = "conjure-enum"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:40Z"
+
+[[check]]
+name = "conjure-enum"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:01Z"
+
+[[check]]
+name = "console-bridge"
+version = "1.0.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:32Z"
+
+[[check]]
+name = "console-bridge"
+version = "1.0.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:45Z"
+
+[[check]]
+name = "console-bridge"
+version = "1.0.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:27Z"
+
+[[check]]
+name = "continuable"
+version = "4.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:03Z"
+
+[[check]]
+name = "continuable"
+version = "4.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:58:53Z"
+
+[[check]]
+name = "continuable"
+version = "4.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:23Z"
+
+[[check]]
+name = "cpp-async"
+version = "1.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:02Z"
+
+[[check]]
+name = "cpp-async"
+version = "1.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:26Z"
+
+[[check]]
+name = "cpp-async"
+version = "1.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:00Z"
+
+[[check]]
+name = "cpp-httplib"
+version = "0.73.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:56:50Z"
+
+[[check]]
+name = "cpp-httplib"
+version = "0.73.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:50Z"
+
+[[check]]
+name = "cpp-httplib"
+version = "0.73.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:14Z"
+
+[[check]]
+name = "cpp-jwt"
+version = "1.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:30Z"
+
+[[check]]
+name = "cpp-jwt"
+version = "1.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:46Z"
+
+[[check]]
+name = "cpp-lazy"
+version = "9.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:11Z"
+
+[[check]]
+name = "cpp-lazy"
+version = "9.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:03Z"
+
+[[check]]
+name = "cpp-lazy"
+version = "9.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:37Z"
+
+[[check]]
+name = "cpp-peglib"
+version = "1.32.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:28Z"
+
+[[check]]
+name = "cpp-peglib"
+version = "1.32.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:19:18Z"
+
+[[check]]
+name = "cpp-peglib"
+version = "1.32.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:46Z"
+
+[[check]]
+name = "cpp-pinyin"
+version = "2.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:03Z"
+
+[[check]]
+name = "cpp-pinyin"
+version = "2.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:10Z"
+
+[[check]]
+name = "cpp-pinyin"
+version = "2.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:32Z"
+
+[[check]]
+name = "cpp-sort"
+version = "2.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:32Z"
+
+[[check]]
+name = "cpp-sort"
+version = "2.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:50Z"
+
+[[check]]
+name = "cpp-sort"
+version = "2.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:19Z"
+
+[[check]]
+name = "cpp-timsort"
+version = "3.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:13Z"
+
+[[check]]
+name = "cpp-timsort"
+version = "3.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T11:59:06Z"
+
+[[check]]
+name = "cpp-timsort"
+version = "3.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:42Z"
+
+[[check]]
+name = "cppcodec"
+version = "0.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:16Z"
+
+[[check]]
+name = "cppcodec"
+version = "0.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:43Z"
+
+[[check]]
+name = "cppcodec"
+version = "0.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:28Z"
+
+[[check]]
+name = "cppduals"
+version = "0.9.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:04Z"
+
+[[check]]
+name = "cppduals"
+version = "0.9.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:14Z"
+
+[[check]]
+name = "cppduals"
+version = "0.9.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:36Z"
+
+[[check]]
+name = "cpputest"
+version = "4.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:49Z"
+
+[[check]]
+name = "cpputest"
+version = "4.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:22Z"
+
+[[check]]
+name = "cpputest"
+version = "4.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:39Z"
+
+[[check]]
+name = "cppzmq"
+version = "4.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:52Z"
+
+[[check]]
+name = "cppzmq"
+version = "4.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:00:20Z"
+
+[[check]]
+name = "cppzmq"
+version = "4.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:29Z"
+
+[[check]]
+name = "cpr"
+version = "1.15.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:52Z"
+
+[[check]]
+name = "cpr"
+version = "1.15.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:18Z"
+
+[[check]]
+name = "cpu-features"
+version = "0.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:06Z"
+
+[[check]]
+name = "cpu-features"
+version = "0.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:18Z"
+
+[[check]]
+name = "cpu-features"
+version = "0.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:33Z"
+
+[[check]]
+name = "cpuid"
+version = "0.8.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:52Z"
+
+[[check]]
+name = "cpuid"
+version = "0.8.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:28Z"
+
+[[check]]
+name = "cpuid"
+version = "0.8.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:44Z"
+
+[[check]]
+name = "crc32c"
+version = "1.1.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:55Z"
+
+[[check]]
+name = "crc32c"
+version = "1.1.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:00:32Z"
+
+[[check]]
+name = "crc32c"
+version = "1.1.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:50Z"
+
+[[check]]
+name = "crcpp"
+version = "1.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:53Z"
+
+[[check]]
+name = "crcpp"
+version = "1.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:21Z"
+
+[[check]]
+name = "crcpp"
+version = "1.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:33Z"
+
+[[check]]
+name = "crow"
+version = "1.3.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:15Z"
+
+[[check]]
+name = "crow"
+version = "1.3.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:30Z"
+
+[[check]]
+name = "crow"
+version = "1.3.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:51Z"
+
+[[check]]
+name = "ctpg"
+version = "1.3.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:55Z"
+
+[[check]]
+name = "ctpg"
+version = "1.3.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:32Z"
+
+[[check]]
+name = "ctpg"
+version = "1.3.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:47Z"
+
+[[check]]
+name = "ctre"
+version = "3.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:57Z"
+
+[[check]]
+name = "ctre"
+version = "3.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:00:36Z"
+
+[[check]]
+name = "ctre"
+version = "3.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:58:53Z"
+
+[[check]]
+name = "curl"
+version = "8.24.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:20Z"
+
+[[check]]
+name = "curl"
+version = "8.24.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:39Z"
+
+[[check]]
+name = "cxxopts"
+version = "3.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:17Z"
+
+[[check]]
+name = "cxxopts"
+version = "3.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:34Z"
+
+[[check]]
+name = "cxxopts"
+version = "3.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:41Z"
+
+[[check]]
+name = "cyclonedds"
+version = "0.10.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:18Z"
+
+[[check]]
+name = "cyclonedds"
+version = "0.10.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:02Z"
+
+[[check]]
+name = "cyclonedds"
+version = "0.10.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:00:52Z"
+
+[[check]]
+name = "czmq"
+version = "4.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:41Z"
+
+[[check]]
+name = "czmq"
+version = "4.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:01:57Z"
+
+[[check]]
+name = "czmq"
+version = "4.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:36Z"
+
+[[check]]
+name = "dataframe"
+version = "4.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:28Z"
+
+[[check]]
+name = "dataframe"
+version = "4.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:54Z"
+
+[[check]]
+name = "dataframe"
+version = "4.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:09Z"
+
+[[check]]
+name = "date"
+version = "3.0.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:19Z"
+
+[[check]]
+name = "date"
+version = "3.0.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:38Z"
+
+[[check]]
+name = "date"
+version = "3.0.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:48Z"
+
+[[check]]
+name = "daw-header-libraries"
+version = "2.140.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:20Z"
+
+[[check]]
+name = "daw-header-libraries"
+version = "2.140.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:07Z"
+
+[[check]]
+name = "daw-header-libraries"
+version = "2.140.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:00:57Z"
+
+[[check]]
+name = "daw-json-link"
+version = "3.45.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:48Z"
+
+[[check]]
+name = "daw-json-link"
+version = "3.45.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:06Z"
+
+[[check]]
+name = "daw-json-link"
+version = "3.45.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:45Z"
+
+[[check]]
+name = "daw-utf-range"
+version = "2.2.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:30Z"
+
+[[check]]
+name = "daw-utf-range"
+version = "2.2.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:01Z"
+
+[[check]]
+name = "daw-utf-range"
+version = "2.2.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:15Z"
+
+[[check]]
+name = "dbg-macro"
+version = "0.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:21Z"
+
+[[check]]
+name = "dbg-macro"
+version = "0.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:42Z"
+
+[[check]]
+name = "dbg-macro"
+version = "0.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:55Z"
+
+[[check]]
+name = "debug-assert"
+version = "1.3.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:22Z"
+
+[[check]]
+name = "debug-assert"
+version = "1.3.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:09Z"
+
+[[check]]
+name = "debug-assert"
+version = "1.3.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:00Z"
+
+[[check]]
+name = "delaunator-cpp"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:50Z"
+
+[[check]]
+name = "delaunator-cpp"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:11Z"
+
+[[check]]
+name = "delaunator-cpp"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:49Z"
+
+[[check]]
+name = "dingo"
+version = "0.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:32Z"
+
+[[check]]
+name = "dingo"
+version = "0.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:06Z"
+
+[[check]]
+name = "dingo"
+version = "0.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:20Z"
+
+[[check]]
+name = "dirent"
+version = "1.26.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:22Z"
+
+[[check]]
+name = "dirent"
+version = "1.26.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:44Z"
+
+[[check]]
+name = "dirent"
+version = "1.26.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:02Z"
+
+[[check]]
+name = "dlpack"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:23Z"
+
+[[check]]
+name = "dlpack"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:12Z"
+
+[[check]]
+name = "dlpack"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:04Z"
+
+[[check]]
+name = "docopt"
+version = "2025.10.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:02Z"
+
+[[check]]
+name = "docopt"
+version = "2025.10.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:02:22Z"
+
+[[check]]
+name = "docopt"
+version = "2025.10.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:57Z"
+
+[[check]]
+name = "doctest"
+version = "2.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:33Z"
+
+[[check]]
+name = "doctest"
+version = "2.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:08Z"
+
+[[check]]
+name = "doctest"
+version = "2.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:23Z"
+
+[[check]]
+name = "double-conversion"
+version = "3.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:25Z"
+
+[[check]]
+name = "double-conversion"
+version = "3.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:49Z"
+
+[[check]]
+name = "double-conversion"
+version = "3.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:11Z"
+
+[[check]]
+name = "dp-thread-pool"
+version = "0.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:25Z"
+
+[[check]]
+name = "dp-thread-pool"
+version = "0.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:16Z"
+
+[[check]]
+name = "dp-thread-pool"
+version = "0.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:10Z"
+
+[[check]]
+name = "draco"
+version = "1.5.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:20Z"
+
+[[check]]
+name = "draco"
+version = "1.5.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:40Z"
+
+[[check]]
+name = "draco"
+version = "1.5.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:12Z"
+
+[[check]]
+name = "dtl"
+version = "1.21.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:35Z"
+
+[[check]]
+name = "dtl"
+version = "1.21.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:12Z"
+
+[[check]]
+name = "dtl"
+version = "1.21.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:27Z"
+
+[[check]]
+name = "dylib"
+version = "3.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:28Z"
+
+[[check]]
+name = "dylib"
+version = "3.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:53Z"
+
+[[check]]
+name = "dylib"
+version = "3.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:20Z"
+
+[[check]]
+name = "earcut-hpp"
+version = "3.2.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:27Z"
+
+[[check]]
+name = "earcut-hpp"
+version = "3.2.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:20Z"
+
+[[check]]
+name = "earcut-hpp"
+version = "3.2.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:13Z"
+
+[[check]]
+name = "easy-profiler"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:28Z"
+
+[[check]]
+name = "easy-profiler"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:03:49Z"
+
+[[check]]
+name = "easy-profiler"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:24Z"
+
+[[check]]
+name = "easyloggingpp"
+version = "9.97.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:43Z"
+
+[[check]]
+name = "easyloggingpp"
+version = "9.97.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:24Z"
+
+[[check]]
+name = "easyloggingpp"
+version = "9.97.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:40Z"
+
+[[check]]
+name = "edflib"
+version = "1.27.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:31Z"
+
+[[check]]
+name = "edflib"
+version = "1.27.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:57Z"
+
+[[check]]
+name = "edflib"
+version = "1.27.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:27Z"
+
+[[check]]
+name = "effolkronium-random"
+version = "1.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:29Z"
+
+[[check]]
+name = "effolkronium-random"
+version = "1.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:23Z"
+
+[[check]]
+name = "effolkronium-random"
+version = "1.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:16Z"
+
+[[check]]
+name = "efsw"
+version = "1.7.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:40Z"
+
+[[check]]
+name = "efsw"
+version = "1.7.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:04Z"
+
+[[check]]
+name = "efsw"
+version = "1.7.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:42Z"
+
+[[check]]
+name = "eigen3"
+version = "5.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:46Z"
+
+[[check]]
+name = "eigen3"
+version = "5.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:31Z"
+
+[[check]]
+name = "eigen3"
+version = "5.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:47Z"
+
+[[check]]
+name = "elfio"
+version = "3.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:33Z"
+
+[[check]]
+name = "elfio"
+version = "3.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:05Z"
+
+[[check]]
+name = "elfio"
+version = "3.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:33Z"
+
+[[check]]
+name = "enchantum"
+version = "0.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:30Z"
+
+[[check]]
+name = "enchantum"
+version = "0.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:26Z"
+
+[[check]]
+name = "enchantum"
+version = "0.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:19Z"
+
+[[check]]
+name = "enkits"
+version = "1.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:44Z"
+
+[[check]]
+name = "enkits"
+version = "1.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:10Z"
+
+[[check]]
+name = "enkits"
+version = "1.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:47Z"
+
+[[check]]
+name = "entt"
+version = "4.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:49Z"
+
+[[check]]
+name = "entt"
+version = "4.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:37Z"
+
+[[check]]
+name = "entt"
+version = "4.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T11:59:53Z"
+
+[[check]]
+name = "etl"
+version = "20.49.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:35Z"
+
+[[check]]
+name = "etl"
+version = "20.49.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:10Z"
+
+[[check]]
+name = "etl"
+version = "20.49.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:40Z"
+
+[[check]]
+name = "eve"
+version = "2023.2.15"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:37Z"
+
+[[check]]
+name = "eve"
+version = "2023.2.15"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:35Z"
+
+[[check]]
+name = "eve"
+version = "2023.2.15"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:31Z"
+
+[[check]]
+name = "eventpp"
+version = "0.1.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:46Z"
+
+[[check]]
+name = "eventpp"
+version = "0.1.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:12Z"
+
+[[check]]
+name = "eventpp"
+version = "0.1.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:51Z"
+
+[[check]]
+name = "expat"
+version = "2.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:57Z"
+
+[[check]]
+name = "expat"
+version = "2.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:01Z"
+
+[[check]]
+name = "expat"
+version = "2.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:00:19Z"
+
+[[check]]
+name = "expected-lite"
+version = "0.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:37Z"
+
+[[check]]
+name = "expected-lite"
+version = "0.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:13Z"
+
+[[check]]
+name = "expected-lite"
+version = "0.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:44Z"
+
+[[check]]
+name = "exprtk"
+version = "0.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:40Z"
+
+[[check]]
+name = "exprtk"
+version = "0.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:40Z"
+
+[[check]]
+name = "exprtk"
+version = "0.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:37Z"
+
+[[check]]
+name = "fakeit"
+version = "2.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:49Z"
+
+[[check]]
+name = "fakeit"
+version = "2.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:16Z"
+
+[[check]]
+name = "fakeit"
+version = "2.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:55Z"
+
+[[check]]
+name = "fast-double-parser"
+version = "0.8.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:59Z"
+
+[[check]]
+name = "fast-double-parser"
+version = "0.8.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:03Z"
+
+[[check]]
+name = "fast-double-parser"
+version = "0.8.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:00:22Z"
+
+[[check]]
+name = "fast-float"
+version = "9.0.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:38Z"
+
+[[check]]
+name = "fast-float"
+version = "9.0.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:17Z"
+
+[[check]]
+name = "fast-float"
+version = "9.0.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:48Z"
+
+[[check]]
+name = "fast-obj"
+version = "1.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:42Z"
+
+[[check]]
+name = "fast-obj"
+version = "1.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:44Z"
+
+[[check]]
+name = "fast-obj"
+version = "1.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:41Z"
+
+[[check]]
+name = "fastcdr"
+version = "2.3.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:54Z"
+
+[[check]]
+name = "fastcdr"
+version = "2.3.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:25Z"
+
+[[check]]
+name = "fastcdr"
+version = "2.3.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:06Z"
+
+[[check]]
+name = "fastgltf"
+version = "1.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:01Z"
+
+[[check]]
+name = "fastgltf"
+version = "1.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:59Z"
+
+[[check]]
+name = "fastgltf"
+version = "1.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:18Z"
+
+[[check]]
+name = "field-reflection"
+version = "1.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:40Z"
+
+[[check]]
+name = "field-reflection"
+version = "1.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:20Z"
+
+[[check]]
+name = "field-reflection"
+version = "1.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:53Z"
+
+[[check]]
+name = "fixed-string"
+version = "0.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:44Z"
+
+[[check]]
+name = "fixed-string"
+version = "0.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:47Z"
+
+[[check]]
+name = "fixed-string"
+version = "0.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:44Z"
+
+[[check]]
+name = "fkyaml"
+version = "0.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:57Z"
+
+[[check]]
+name = "fkyaml"
+version = "0.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:30Z"
+
+[[check]]
+name = "fkyaml"
+version = "0.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:11Z"
+
+[[check]]
+name = "flatbuffers"
+version = "26.12.11"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:20Z"
+
+[[check]]
+name = "flatbuffers"
+version = "26.12.11"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:23Z"
+
+[[check]]
+name = "flatbuffers"
+version = "26.12.11"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:39Z"
+
+[[check]]
+name = "flatbush"
+version = "1.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:42Z"
+
+[[check]]
+name = "flatbush"
+version = "1.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:23Z"
+
+[[check]]
+name = "flatbush"
+version = "1.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:57Z"
+
+[[check]]
+name = "flatcc"
+version = "0.6.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:00:48Z"
+
+[[check]]
+name = "flatcc"
+version = "0.6.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:52Z"
+
+[[check]]
+name = "flatcc"
+version = "0.6.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:01:50Z"
+
+[[check]]
+name = "flecs"
+version = "4.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:21Z"
+
+[[check]]
+name = "flecs"
+version = "4.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:04:55Z"
+
+[[check]]
+name = "flecs"
+version = "4.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:53Z"
+
+[[check]]
+name = "fmt"
+version = "12.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:26Z"
+
+[[check]]
+name = "fmt"
+version = "12.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:29Z"
+
+[[check]]
+name = "fmt"
+version = "12.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:45Z"
+
+[[check]]
+name = "foonathan-lexy"
+version = "2025.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:57:43Z"
+
+[[check]]
+name = "foonathan-lexy"
+version = "2025.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:27Z"
+
+[[check]]
+name = "foonathan-lexy"
+version = "2025.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:03Z"
+
+[[check]]
+name = "foonathan-memory"
+version = "0.7.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:09Z"
+
+[[check]]
+name = "foonathan-memory"
+version = "0.7.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:05:53Z"
+
+[[check]]
+name = "foonathan-memory"
+version = "0.7.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:48Z"
+
+[[check]]
+name = "freetype"
+version = "2.15.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:36Z"
+
+[[check]]
+name = "freetype"
+version = "2.15.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:05:09Z"
+
+[[check]]
+name = "freetype"
+version = "2.15.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:07Z"
+
+[[check]]
+name = "frozen"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:27Z"
+
+[[check]]
+name = "frozen"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:32Z"
+
+[[check]]
+name = "frozen"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:49Z"
+
+[[check]]
+name = "frugally-deep"
+version = "0.21.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:06Z"
+
+[[check]]
+name = "frugally-deep"
+version = "0.21.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:00Z"
+
+[[check]]
+name = "frugally-deep"
+version = "0.21.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:00Z"
+
+[[check]]
+name = "fruit"
+version = "3.7.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:22Z"
+
+[[check]]
+name = "fruit"
+version = "3.7.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:14Z"
+
+[[check]]
+name = "fruit"
+version = "3.7.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:17Z"
+
+[[check]]
+name = "ftxui"
+version = "7.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:26Z"
+
+[[check]]
+name = "ftxui"
+version = "7.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:06Z"
+
+[[check]]
+name = "ftxui"
+version = "7.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:02Z"
+
+[[check]]
+name = "function2"
+version = "4.2.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:29Z"
+
+[[check]]
+name = "function2"
+version = "4.2.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:35Z"
+
+[[check]]
+name = "function2"
+version = "4.2.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:02:52Z"
+
+[[check]]
+name = "functionalplus"
+version = "0.2.28"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:11Z"
+
+[[check]]
+name = "functionalplus"
+version = "0.2.28"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:10Z"
+
+[[check]]
+name = "functionalplus"
+version = "0.2.28"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:13Z"
+
+[[check]]
+name = "g3log"
+version = "2.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:31Z"
+
+[[check]]
+name = "g3log"
+version = "2.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:24Z"
+
+[[check]]
+name = "g3log"
+version = "2.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:03:33Z"
+
+[[check]]
+name = "gcem"
+version = "1.18.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:28Z"
+
+[[check]]
+name = "gcem"
+version = "1.18.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:09Z"
+
+[[check]]
+name = "gcem"
+version = "1.18.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:05Z"
+
+[[check]]
+name = "geos"
+version = "3.15.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:07Z"
+
+[[check]]
+name = "geos"
+version = "3.15.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:47Z"
+
+[[check]]
+name = "geos"
+version = "3.15.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:16Z"
+
+[[check]]
+name = "gflags"
+version = "2.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:16Z"
+
+[[check]]
+name = "gflags"
+version = "2.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:20Z"
+
+[[check]]
+name = "gflags"
+version = "2.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:26Z"
+
+[[check]]
+name = "ggml"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:13Z"
+
+[[check]]
+name = "ggml"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:00Z"
+
+[[check]]
+name = "ggml"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:12Z"
+
+[[check]]
+name = "ghc-filesystem"
+version = "1.5.16"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:30Z"
+
+[[check]]
+name = "ghc-filesystem"
+version = "1.5.16"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:13Z"
+
+[[check]]
+name = "ghc-filesystem"
+version = "1.5.16"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:09Z"
+
+[[check]]
+name = "glaze"
+version = "9.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:12Z"
+
+[[check]]
+name = "glaze"
+version = "9.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:54Z"
+
+[[check]]
+name = "glaze"
+version = "9.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:26Z"
+
+[[check]]
+name = "glfw3"
+version = "3.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:18Z"
+
+[[check]]
+name = "glfw3"
+version = "3.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:34Z"
+
+[[check]]
+name = "glfw3"
+version = "3.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:47Z"
+
+[[check]]
+name = "glm"
+version = "1.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:21Z"
+
+[[check]]
+name = "glm"
+version = "1.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:08Z"
+
+[[check]]
+name = "glm"
+version = "1.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:20Z"
+
+[[check]]
+name = "glog"
+version = "0.7.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:46Z"
+
+[[check]]
+name = "glog"
+version = "0.7.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:35Z"
+
+[[check]]
+name = "glog"
+version = "0.7.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:37Z"
+
+[[check]]
+name = "graphite2"
+version = "1.3.15"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:19Z"
+
+[[check]]
+name = "graphite2"
+version = "1.3.15"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:02Z"
+
+[[check]]
+name = "graphite2"
+version = "1.3.15"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:38Z"
+
+[[check]]
+name = "gsl-lite"
+version = "1.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:19Z"
+
+[[check]]
+name = "gsl-lite"
+version = "1.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:36Z"
+
+[[check]]
+name = "gsl-lite"
+version = "1.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:52Z"
+
+[[check]]
+name = "gtest"
+version = "1.18.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:38Z"
+
+[[check]]
+name = "gtest"
+version = "1.18.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:07:21Z"
+
+[[check]]
+name = "gtest"
+version = "1.18.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:51Z"
+
+[[check]]
+name = "gtl"
+version = "1.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:48Z"
+
+[[check]]
+name = "gtl"
+version = "1.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:06:39Z"
+
+[[check]]
+name = "gtl"
+version = "1.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:40Z"
+
+[[check]]
+name = "h3"
+version = "4.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:25Z"
+
+[[check]]
+name = "h3"
+version = "4.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:10Z"
+
+[[check]]
+name = "h3"
+version = "4.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:47Z"
+
+[[check]]
+name = "happly"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:21Z"
+
+[[check]]
+name = "happly"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:40Z"
+
+[[check]]
+name = "happly"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:04:58Z"
+
+[[check]]
+name = "harfbuzz"
+version = "15.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:15:44Z"
+
+[[check]]
+name = "harfbuzz"
+version = "15.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:20:43Z"
+
+[[check]]
+name = "harfbuzz"
+version = "15.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:50Z"
+
+[[check]]
+name = "hash-library"
+version = "8.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:06Z"
+
+[[check]]
+name = "hash-library"
+version = "8.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:14:26Z"
+
+[[check]]
+name = "hash-library"
+version = "8.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:42Z"
+
+[[check]]
+name = "hdr-histogram"
+version = "0.12.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:29Z"
+
+[[check]]
+name = "hdr-histogram"
+version = "0.12.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:18Z"
+
+[[check]]
+name = "hdr-histogram"
+version = "0.12.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:00Z"
+
+[[check]]
+name = "hexi"
+version = "1.3.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:24Z"
+
+[[check]]
+name = "hexi"
+version = "1.3.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:44Z"
+
+[[check]]
+name = "hexi"
+version = "1.3.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:08Z"
+
+[[check]]
+name = "hfsm2"
+version = "2.12.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:26Z"
+
+[[check]]
+name = "hfsm2"
+version = "2.12.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:35Z"
+
+[[check]]
+name = "hfsm2"
+version = "2.12.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:17Z"
+
+[[check]]
+name = "highs"
+version = "1.16.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:18:17Z"
+
+[[check]]
+name = "highs"
+version = "1.16.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:15:58Z"
+
+[[check]]
+name = "highs"
+version = "1.16.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:23:02Z"
+
+[[check]]
+name = "highway"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:38Z"
+
+[[check]]
+name = "highway"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:31Z"
+
+[[check]]
+name = "highway"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:17Z"
+
+[[check]]
+name = "hiredis"
+version = "1.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:28Z"
+
+[[check]]
+name = "hiredis"
+version = "1.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:49Z"
+
+[[check]]
+name = "hiredis"
+version = "1.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:16Z"
+
+[[check]]
+name = "hjson-cpp"
+version = "2.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:36Z"
+
+[[check]]
+name = "hjson-cpp"
+version = "2.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:43Z"
+
+[[check]]
+name = "hjson-cpp"
+version = "2.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:26Z"
+
+[[check]]
+name = "hlslpp"
+version = "4.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:32Z"
+
+[[check]]
+name = "hlslpp"
+version = "4.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:19:21Z"
+
+[[check]]
+name = "hlslpp"
+version = "4.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:51Z"
+
+[[check]]
+name = "hnswlib"
+version = "0.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:41Z"
+
+[[check]]
+name = "hnswlib"
+version = "0.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:34Z"
+
+[[check]]
+name = "hnswlib"
+version = "0.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:20Z"
+
+[[check]]
+name = "icecream-cpp"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:30Z"
+
+[[check]]
+name = "icecream-cpp"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:53Z"
+
+[[check]]
+name = "icecream-cpp"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:23Z"
+
+[[check]]
+name = "if97"
+version = "2.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:38Z"
+
+[[check]]
+name = "if97"
+version = "2.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:47Z"
+
+[[check]]
+name = "if97"
+version = "2.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:30Z"
+
+[[check]]
+name = "iir1"
+version = "1.11.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:38Z"
+
+[[check]]
+name = "iir1"
+version = "1.11.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:28Z"
+
+[[check]]
+name = "iir1"
+version = "1.11.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:21Z"
+
+[[check]]
+name = "imath"
+version = "3.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:46Z"
+
+[[check]]
+name = "imath"
+version = "3.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:40Z"
+
+[[check]]
+name = "imath"
+version = "3.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:28Z"
+
+[[check]]
+name = "imgui"
+version = "1.93.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:58:45Z"
+
+[[check]]
+name = "imgui"
+version = "1.93.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:02Z"
+
+[[check]]
+name = "imgui"
+version = "1.93.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:39Z"
+
+[[check]]
+name = "imguizmo"
+version = "1.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:03Z"
+
+[[check]]
+name = "imguizmo"
+version = "1.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:03Z"
+
+[[check]]
+name = "imguizmo"
+version = "1.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:46Z"
+
+[[check]]
+name = "immer"
+version = "0.9.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:40Z"
+
+[[check]]
+name = "immer"
+version = "0.9.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:35Z"
+
+[[check]]
+name = "immer"
+version = "0.9.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:26Z"
+
+[[check]]
+name = "implot"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:47Z"
+
+[[check]]
+name = "implot"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:38Z"
+
+[[check]]
+name = "implot"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:22Z"
+
+[[check]]
+name = "implot3d"
+version = "0.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:30Z"
+
+[[check]]
+name = "implot3d"
+version = "0.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:25Z"
+
+[[check]]
+name = "implot3d"
+version = "0.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:06:16Z"
+
+[[check]]
+name = "ini-cpp"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:05Z"
+
+[[check]]
+name = "ini-cpp"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:06Z"
+
+[[check]]
+name = "ini-cpp"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:05:50Z"
+
+[[check]]
+name = "inih"
+version = "63.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:43Z"
+
+[[check]]
+name = "inih"
+version = "63.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:41Z"
+
+[[check]]
+name = "inih"
+version = "63.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:31Z"
+
+[[check]]
+name = "iniparser"
+version = "4.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:49Z"
+
+[[check]]
+name = "iniparser"
+version = "4.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:42Z"
+
+[[check]]
+name = "iniparser"
+version = "4.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:26Z"
+
+[[check]]
+name = "inipp"
+version = "1.0.13"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:31Z"
+
+[[check]]
+name = "inipp"
+version = "1.0.13"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:29Z"
+
+[[check]]
+name = "inipp"
+version = "1.0.13"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:06:22Z"
+
+[[check]]
+name = "inja"
+version = "3.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:13Z"
+
+[[check]]
+name = "inja"
+version = "3.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:18Z"
+
+[[check]]
+name = "inja"
+version = "3.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:06:02Z"
+
+[[check]]
+name = "intx"
+version = "0.16.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:45Z"
+
+[[check]]
+name = "intx"
+version = "0.16.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:08:44Z"
+
+[[check]]
+name = "intx"
+version = "0.16.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:35Z"
+
+[[check]]
+name = "itlib"
+version = "1.12.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:50Z"
+
+[[check]]
+name = "itlib"
+version = "1.12.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:45Z"
+
+[[check]]
+name = "itlib"
+version = "1.12.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:29Z"
+
+[[check]]
+name = "jansson"
+version = "2.15.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:37Z"
+
+[[check]]
+name = "jansson"
+version = "2.15.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:51Z"
+
+[[check]]
+name = "jansson"
+version = "2.15.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:07Z"
+
+[[check]]
+name = "joltphysics"
+version = "5.7.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:16:51Z"
+
+[[check]]
+name = "joltphysics"
+version = "5.7.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:21:51Z"
+
+[[check]]
+name = "joltphysics"
+version = "5.7.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:16:59Z"
+
+[[check]]
+name = "json-c"
+version = "0.19.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:53Z"
+
+[[check]]
+name = "json-c"
+version = "0.19.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:09Z"
+
+[[check]]
+name = "json-c"
+version = "0.19.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:07Z"
+
+[[check]]
+name = "json-dto"
+version = "0.3.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:08Z"
+
+[[check]]
+name = "json-dto"
+version = "0.3.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:14:31Z"
+
+[[check]]
+name = "json-dto"
+version = "0.3.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:48Z"
+
+[[check]]
+name = "json-rpc-cxx"
+version = "0.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T11:59:43Z"
+
+[[check]]
+name = "json-rpc-cxx"
+version = "0.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:04Z"
+
+[[check]]
+name = "json-rpc-cxx"
+version = "0.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:21Z"
+
+[[check]]
+name = "json-schema-validator"
+version = "2.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:22Z"
+
+[[check]]
+name = "json-schema-validator"
+version = "2.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:41Z"
+
+[[check]]
+name = "json-schema-validator"
+version = "2.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:37Z"
+
+[[check]]
+name = "jsoncons"
+version = "1.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:58Z"
+
+[[check]]
+name = "jsoncons"
+version = "1.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:15Z"
+
+[[check]]
+name = "jsoncons"
+version = "1.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:13Z"
+
+[[check]]
+name = "jsoncpp"
+version = "1.9.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:57Z"
+
+[[check]]
+name = "jsoncpp"
+version = "1.9.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:57Z"
+
+[[check]]
+name = "jsoncpp"
+version = "1.9.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:44Z"
+
+[[check]]
+name = "jwt-cpp"
+version = "0.7.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:47Z"
+
+[[check]]
+name = "jwt-cpp"
+version = "0.7.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:32Z"
+
+[[check]]
+name = "kaitai-struct-cpp-stl-runtime"
+version = "0.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:28Z"
+
+[[check]]
+name = "kaitai-struct-cpp-stl-runtime"
+version = "0.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:52Z"
+
+[[check]]
+name = "kaitai-struct-cpp-stl-runtime"
+version = "0.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:40Z"
+
+[[check]]
+name = "kangaru"
+version = "4.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:59Z"
+
+[[check]]
+name = "kangaru"
+version = "4.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:17Z"
+
+[[check]]
+name = "kangaru"
+version = "4.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:41Z"
+
+[[check]]
+name = "kissfft"
+version = "131.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:59Z"
+
+[[check]]
+name = "kissfft"
+version = "131.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:00Z"
+
+[[check]]
+name = "kissfft"
+version = "131.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:16Z"
+
+[[check]]
+name = "komihash"
+version = "5.34.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:01:48Z"
+
+[[check]]
+name = "komihash"
+version = "5.34.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:35Z"
+
+[[check]]
+name = "komihash"
+version = "5.34.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:47Z"
+
+[[check]]
+name = "kubazip"
+version = "0.3.16"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:34Z"
+
+[[check]]
+name = "kubazip"
+version = "0.3.16"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:56Z"
+
+[[check]]
+name = "kubazip"
+version = "0.3.16"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:47Z"
+
+[[check]]
+name = "lcms"
+version = "2.19.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:08Z"
+
+[[check]]
+name = "lcms"
+version = "2.19.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:26Z"
+
+[[check]]
+name = "lcms"
+version = "2.19.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:07:56Z"
+
+[[check]]
+name = "lerc"
+version = "4.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:16Z"
+
+[[check]]
+name = "lerc"
+version = "4.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:13Z"
+
+[[check]]
+name = "lerc"
+version = "4.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:27Z"
+
+[[check]]
+name = "leveldb"
+version = "2026.3.11"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:01Z"
+
+[[check]]
+name = "leveldb"
+version = "2026.3.11"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:58Z"
+
+[[check]]
+name = "leveldb"
+version = "2026.3.11"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:14:18Z"
+
+[[check]]
+name = "lexbor"
+version = "3.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:55Z"
+
+[[check]]
+name = "lexbor"
+version = "3.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:21Z"
+
+[[check]]
+name = "lexbor"
+version = "3.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:27Z"
+
+[[check]]
+name = "libadlmidi"
+version = "1.6.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:22Z"
+
+[[check]]
+name = "libadlmidi"
+version = "1.6.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:39Z"
+
+[[check]]
+name = "libadlmidi"
+version = "1.6.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:20Z"
+
+[[check]]
+name = "libaec"
+version = "1.1.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:18Z"
+
+[[check]]
+name = "libaec"
+version = "1.1.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:16Z"
+
+[[check]]
+name = "libaec"
+version = "1.1.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:33Z"
+
+[[check]]
+name = "libaribcaption"
+version = "1.1.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:06Z"
+
+[[check]]
+name = "libaribcaption"
+version = "1.1.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:05Z"
+
+[[check]]
+name = "libaribcaption"
+version = "1.1.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:14:27Z"
+
+[[check]]
+name = "libcbor"
+version = "0.15.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:59Z"
+
+[[check]]
+name = "libcbor"
+version = "0.15.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:30Z"
+
+[[check]]
+name = "libcbor"
+version = "0.15.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:43Z"
+
+[[check]]
+name = "libcoro"
+version = "0.17.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:33Z"
+
+[[check]]
+name = "libcoro"
+version = "0.17.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:50Z"
+
+[[check]]
+name = "libcoro"
+version = "0.17.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:38Z"
+
+[[check]]
+name = "libdeflate"
+version = "1.27.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:22Z"
+
+[[check]]
+name = "libdeflate"
+version = "1.27.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:23Z"
+
+[[check]]
+name = "libdeflate"
+version = "1.27.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:38Z"
+
+[[check]]
+name = "libdivide"
+version = "5.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:07Z"
+
+[[check]]
+name = "libdivide"
+version = "5.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:10Z"
+
+[[check]]
+name = "libdivide"
+version = "5.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:14:32Z"
+
+[[check]]
+name = "libdmtx"
+version = "0.7.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:03Z"
+
+[[check]]
+name = "libdmtx"
+version = "0.7.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:34Z"
+
+[[check]]
+name = "libdmtx"
+version = "0.7.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:51Z"
+
+[[check]]
+name = "libebur128"
+version = "1.2.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:18:20Z"
+
+[[check]]
+name = "libebur128"
+version = "1.2.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:16:02Z"
+
+[[check]]
+name = "libebur128"
+version = "1.2.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:23:09Z"
+
+[[check]]
+name = "libenvpp"
+version = "1.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:31Z"
+
+[[check]]
+name = "libenvpp"
+version = "1.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:33Z"
+
+[[check]]
+name = "libenvpp"
+version = "1.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:49Z"
+
+[[check]]
+name = "libflac"
+version = "1.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:18Z"
+
+[[check]]
+name = "libflac"
+version = "1.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:36Z"
+
+[[check]]
+name = "libflac"
+version = "1.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:14Z"
+
+[[check]]
+name = "libfort"
+version = "0.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:06Z"
+
+[[check]]
+name = "libfort"
+version = "0.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:37Z"
+
+[[check]]
+name = "libfort"
+version = "0.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:58Z"
+
+[[check]]
+name = "libguarded"
+version = "2.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:36Z"
+
+[[check]]
+name = "libguarded"
+version = "2.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:09:56Z"
+
+[[check]]
+name = "libguarded"
+version = "2.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:43Z"
+
+[[check]]
+name = "libharu"
+version = "2.4.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:40Z"
+
+[[check]]
+name = "libharu"
+version = "2.4.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:46Z"
+
+[[check]]
+name = "libharu"
+version = "2.4.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:08Z"
+
+[[check]]
+name = "libjpeg-turbo"
+version = "3.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:34Z"
+
+[[check]]
+name = "libjpeg-turbo"
+version = "3.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:55Z"
+
+[[check]]
+name = "libjpeg-turbo"
+version = "3.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:42Z"
+
+[[check]]
+name = "libjuice"
+version = "1.7.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:10Z"
+
+[[check]]
+name = "libjuice"
+version = "1.7.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:42Z"
+
+[[check]]
+name = "libjuice"
+version = "1.7.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:12Z"
+
+[[check]]
+name = "liblinear"
+version = "250.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:41Z"
+
+[[check]]
+name = "liblinear"
+version = "250.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:00Z"
+
+[[check]]
+name = "liblinear"
+version = "250.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:08:48Z"
+
+[[check]]
+name = "liblzma"
+version = "5.8.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:44Z"
+
+[[check]]
+name = "liblzma"
+version = "5.8.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:54Z"
+
+[[check]]
+name = "liblzma"
+version = "5.8.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:27Z"
+
+[[check]]
+name = "libmaxminddb"
+version = "1.14.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:37Z"
+
+[[check]]
+name = "libmaxminddb"
+version = "1.14.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:18:01Z"
+
+[[check]]
+name = "libmaxminddb"
+version = "1.14.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:15:51Z"
+
+[[check]]
+name = "libmodbus"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:12Z"
+
+[[check]]
+name = "libmorton"
+version = "0.2.13"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:43Z"
+
+[[check]]
+name = "libmorton"
+version = "0.2.13"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:45Z"
+
+[[check]]
+name = "libmorton"
+version = "0.2.13"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:17Z"
+
+[[check]]
+name = "libmt32emu"
+version = "2.8.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:49Z"
+
+[[check]]
+name = "libmt32emu"
+version = "2.8.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:08Z"
+
+[[check]]
+name = "libmt32emu"
+version = "2.8.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:00Z"
+
+[[check]]
+name = "libnsgif"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:38Z"
+
+[[check]]
+name = "libnsgif"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:58Z"
+
+[[check]]
+name = "libogg"
+version = "1.3.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:16Z"
+
+[[check]]
+name = "libogg"
+version = "1.3.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:18:10Z"
+
+[[check]]
+name = "libogg"
+version = "1.3.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:41Z"
+
+[[check]]
+name = "libopnmidi"
+version = "1.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:52Z"
+
+[[check]]
+name = "libopnmidi"
+version = "1.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:55Z"
+
+[[check]]
+name = "libopnmidi"
+version = "1.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:05Z"
+
+[[check]]
+name = "libpng"
+version = "1.6.59"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:55Z"
+
+[[check]]
+name = "libpng"
+version = "1.6.59"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:17Z"
+
+[[check]]
+name = "libpng"
+version = "1.6.59"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:40Z"
+
+[[check]]
+name = "libpopcnt"
+version = "4.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:02:40Z"
+
+[[check]]
+name = "libpopcnt"
+version = "4.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:01Z"
+
+[[check]]
+name = "libpopcnt"
+version = "4.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:04Z"
+
+[[check]]
+name = "librabbitmq"
+version = "0.18.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:19Z"
+
+[[check]]
+name = "librabbitmq"
+version = "0.18.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:18:17Z"
+
+[[check]]
+name = "librabbitmq"
+version = "0.18.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:48Z"
+
+[[check]]
+name = "libsamplerate"
+version = "0.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:57Z"
+
+[[check]]
+name = "libsamplerate"
+version = "0.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:02Z"
+
+[[check]]
+name = "libsamplerate"
+version = "0.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:14Z"
+
+[[check]]
+name = "libsigcpp"
+version = "3.8.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:57Z"
+
+[[check]]
+name = "libsigcpp"
+version = "3.8.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:23Z"
+
+[[check]]
+name = "libsigcpp"
+version = "3.8.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:48Z"
+
+[[check]]
+name = "libsndfile"
+version = "1.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:03Z"
+
+[[check]]
+name = "libsndfile"
+version = "1.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:31Z"
+
+[[check]]
+name = "libsndfile"
+version = "1.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:09:50Z"
+
+[[check]]
+name = "libsodium"
+version = "1.0.23"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:29Z"
+
+[[check]]
+name = "libsodium"
+version = "1.0.23"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:18:31Z"
+
+[[check]]
+name = "libsodium"
+version = "1.0.23"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:07Z"
+
+[[check]]
+name = "libspatialindex"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:28Z"
+
+[[check]]
+name = "libspatialindex"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:37Z"
+
+[[check]]
+name = "libspatialindex"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:55Z"
+
+[[check]]
+name = "libspng"
+version = "0.7.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:03Z"
+
+[[check]]
+name = "libspng"
+version = "0.7.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:31Z"
+
+[[check]]
+name = "libspng"
+version = "0.7.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:04Z"
+
+[[check]]
+name = "libsrtp"
+version = "2.8.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:07Z"
+
+[[check]]
+name = "libsrtp"
+version = "2.8.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:44Z"
+
+[[check]]
+name = "libsrtp"
+version = "2.8.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:17Z"
+
+[[check]]
+name = "libssh2"
+version = "1.11.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:29Z"
+
+[[check]]
+name = "libssh2"
+version = "1.11.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:01Z"
+
+[[check]]
+name = "libsvm"
+version = "3.37.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:31Z"
+
+[[check]]
+name = "libsvm"
+version = "3.37.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:40Z"
+
+[[check]]
+name = "libsvm"
+version = "3.37.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:11Z"
+
+[[check]]
+name = "libunibreak"
+version = "8.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:05Z"
+
+[[check]]
+name = "libunibreak"
+version = "8.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:35Z"
+
+[[check]]
+name = "libunibreak"
+version = "8.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:00Z"
+
+[[check]]
+name = "libusb"
+version = "1.0.30"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:57Z"
+
+[[check]]
+name = "libusb"
+version = "1.0.30"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:19:26Z"
+
+[[check]]
+name = "libusb"
+version = "1.0.30"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:03Z"
+
+[[check]]
+name = "libuv"
+version = "1.53.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:36Z"
+
+[[check]]
+name = "libuv"
+version = "1.53.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:12Z"
+
+[[check]]
+name = "libuv"
+version = "1.53.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:46Z"
+
+[[check]]
+name = "libversion"
+version = "3.0.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:33Z"
+
+[[check]]
+name = "libversion"
+version = "3.0.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:44Z"
+
+[[check]]
+name = "libversion"
+version = "3.0.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:15Z"
+
+[[check]]
+name = "libvorbis"
+version = "1.3.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:11Z"
+
+[[check]]
+name = "libvorbis"
+version = "1.3.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:10:48Z"
+
+[[check]]
+name = "libvorbis"
+version = "1.3.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:20Z"
+
+[[check]]
+name = "libwebm"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:14Z"
+
+[[check]]
+name = "libwebm"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:55Z"
+
+[[check]]
+name = "libwebm"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:10:19Z"
+
+[[check]]
+name = "libwebp"
+version = "1.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:53Z"
+
+[[check]]
+name = "libwebp"
+version = "1.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:32Z"
+
+[[check]]
+name = "libwebp"
+version = "1.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:16Z"
+
+[[check]]
+name = "libxml2"
+version = "2.15.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:50Z"
+
+[[check]]
+name = "libxml2"
+version = "2.15.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:59Z"
+
+[[check]]
+name = "libxml2"
+version = "2.15.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:35Z"
+
+[[check]]
+name = "libxmp"
+version = "4.7.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:26Z"
+
+[[check]]
+name = "libxmp"
+version = "4.7.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:28Z"
+
+[[check]]
+name = "libxmp"
+version = "4.7.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:52Z"
+
+[[check]]
+name = "libzip"
+version = "1.11.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:25Z"
+
+[[check]]
+name = "libzip"
+version = "1.11.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:32Z"
+
+[[check]]
+name = "libzip"
+version = "1.11.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:50Z"
+
+[[check]]
+name = "lightningscanner"
+version = "1.0.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:16:54Z"
+
+[[check]]
+name = "lightningscanner"
+version = "1.0.2"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:21:34Z"
+
+[[check]]
+name = "lightningscanner"
+version = "1.0.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:17:03Z"
+
+[[check]]
+name = "llhttp"
+version = "9.4.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:53Z"
+
+[[check]]
+name = "llhttp"
+version = "9.4.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:03Z"
+
+[[check]]
+name = "llhttp"
+version = "9.4.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:40Z"
+
+[[check]]
+name = "lmdb"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:29Z"
+
+[[check]]
+name = "lmdb"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:11:34Z"
+
+[[check]]
+name = "lmdb"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:59Z"
+
+[[check]]
+name = "lodepng"
+version = "2021.12.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:30Z"
+
+[[check]]
+name = "lodepng"
+version = "2021.12.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:39Z"
+
+[[check]]
+name = "lodepng"
+version = "2021.12.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:57Z"
+
+[[check]]
+name = "lua"
+version = "5.5.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:03Z"
+
+[[check]]
+name = "lua"
+version = "5.5.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:40Z"
+
+[[check]]
+name = "lua"
+version = "5.5.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:30Z"
+
+[[check]]
+name = "luabridge"
+version = "2.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:00Z"
+
+[[check]]
+name = "luabridge"
+version = "2.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:10Z"
+
+[[check]]
+name = "luabridge"
+version = "2.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:49Z"
+
+[[check]]
+name = "luau"
+version = "0.751.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:53Z"
+
+[[check]]
+name = "luau"
+version = "0.751.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:06Z"
+
+[[check]]
+name = "luau"
+version = "0.751.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:36Z"
+
+[[check]]
+name = "lunasvg"
+version = "3.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:44Z"
+
+[[check]]
+name = "lunasvg"
+version = "3.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:54Z"
+
+[[check]]
+name = "lunasvg"
+version = "3.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:25Z"
+
+[[check]]
+name = "lv2"
+version = "1.18.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:04Z"
+
+[[check]]
+name = "lv2"
+version = "1.18.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:42Z"
+
+[[check]]
+name = "lv2"
+version = "1.18.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:33Z"
+
+[[check]]
+name = "lz4"
+version = "1.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:14Z"
+
+[[check]]
+name = "lz4"
+version = "1.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:20Z"
+
+[[check]]
+name = "lz4"
+version = "1.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:57Z"
+
+[[check]]
+name = "lzav"
+version = "7.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:54Z"
+
+[[check]]
+name = "lzav"
+version = "7.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:09Z"
+
+[[check]]
+name = "lzav"
+version = "7.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:39Z"
+
+[[check]]
+name = "maddy"
+version = "1.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:47Z"
+
+[[check]]
+name = "maddy"
+version = "1.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:58Z"
+
+[[check]]
+name = "maddy"
+version = "1.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:32Z"
+
+[[check]]
+name = "magic-enum"
+version = "0.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:06Z"
+
+[[check]]
+name = "magic-enum"
+version = "0.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:45Z"
+
+[[check]]
+name = "magic-enum"
+version = "0.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:36Z"
+
+[[check]]
+name = "manif"
+version = "0.0.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:21Z"
+
+[[check]]
+name = "manif"
+version = "0.0.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:29Z"
+
+[[check]]
+name = "manif"
+version = "0.0.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:03Z"
+
+[[check]]
+name = "marisa-trie"
+version = "0.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:59Z"
+
+[[check]]
+name = "marisa-trie"
+version = "0.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:17Z"
+
+[[check]]
+name = "marisa-trie"
+version = "0.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:51Z"
+
+[[check]]
+name = "mas-bandwidth-serialize"
+version = "2.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:48Z"
+
+[[check]]
+name = "mas-bandwidth-serialize"
+version = "2.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:00Z"
+
+[[check]]
+name = "mas-bandwidth-serialize"
+version = "2.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:36Z"
+
+[[check]]
+name = "matchit"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:08Z"
+
+[[check]]
+name = "matchit"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:48Z"
+
+[[check]]
+name = "matchit"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:40Z"
+
+[[check]]
+name = "matio"
+version = "1.5.30"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:34Z"
+
+[[check]]
+name = "matio"
+version = "1.5.30"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:58Z"
+
+[[check]]
+name = "matio"
+version = "1.5.30"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:41Z"
+
+[[check]]
+name = "mbedtls"
+version = "3.6.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:09Z"
+
+[[check]]
+name = "mbedtls"
+version = "3.6.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:39Z"
+
+[[check]]
+name = "mbedtls"
+version = "3.6.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:13Z"
+
+[[check]]
+name = "mcap"
+version = "2.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:50Z"
+
+[[check]]
+name = "mcap"
+version = "2.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:05Z"
+
+[[check]]
+name = "mcap"
+version = "2.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:42Z"
+
+[[check]]
+name = "md4c"
+version = "0.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:12Z"
+
+[[check]]
+name = "md4c"
+version = "0.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:52Z"
+
+[[check]]
+name = "md4c"
+version = "0.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:44Z"
+
+[[check]]
+name = "mdns"
+version = "1.4.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:35Z"
+
+[[check]]
+name = "mdns"
+version = "1.4.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:00Z"
+
+[[check]]
+name = "mdns"
+version = "1.4.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:44Z"
+
+[[check]]
+name = "mdspan"
+version = "0.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:10Z"
+
+[[check]]
+name = "mdspan"
+version = "0.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:43Z"
+
+[[check]]
+name = "mdspan"
+version = "0.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:18Z"
+
+[[check]]
+name = "meshoptimizer"
+version = "1.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:55Z"
+
+[[check]]
+name = "meshoptimizer"
+version = "1.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:09Z"
+
+[[check]]
+name = "meshoptimizer"
+version = "1.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:51Z"
+
+[[check]]
+name = "mimalloc"
+version = "3.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:29Z"
+
+[[check]]
+name = "mimalloc"
+version = "3.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:05Z"
+
+[[check]]
+name = "mimalloc"
+version = "3.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:11:56Z"
+
+[[check]]
+name = "mimicpp"
+version = "9.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:42Z"
+
+[[check]]
+name = "mimicpp"
+version = "9.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:06Z"
+
+[[check]]
+name = "mimicpp"
+version = "9.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:54Z"
+
+[[check]]
+name = "miniaudio"
+version = "0.11.26"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:29Z"
+
+[[check]]
+name = "miniaudio"
+version = "0.11.26"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:12:56Z"
+
+[[check]]
+name = "miniaudio"
+version = "0.11.26"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:29Z"
+
+[[check]]
+name = "miniz"
+version = "3.1.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:03:58Z"
+
+[[check]]
+name = "miniz"
+version = "3.1.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:14Z"
+
+[[check]]
+name = "miniz"
+version = "3.1.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:59Z"
+
+[[check]]
+name = "minizip-ng"
+version = "4.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:35Z"
+
+[[check]]
+name = "minizip-ng"
+version = "4.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:14Z"
+
+[[check]]
+name = "minizip-ng"
+version = "4.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:09Z"
+
+[[check]]
+name = "minmea"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:11Z"
+
+[[check]]
+name = "minmea"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:21:55Z"
+
+[[check]]
+name = "minmea"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:14:53Z"
+
+[[check]]
+name = "mp-units"
+version = "2.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:32Z"
+
+[[check]]
+name = "mp-units"
+version = "2.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:03Z"
+
+[[check]]
+name = "mp-units"
+version = "2.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:38Z"
+
+[[check]]
+name = "mpark-variant"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:00Z"
+
+[[check]]
+name = "mpark-variant"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:18Z"
+
+[[check]]
+name = "mpark-variant"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:02Z"
+
+[[check]]
+name = "ms-gsl"
+version = "4.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:36Z"
+
+[[check]]
+name = "ms-gsl"
+version = "4.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:17Z"
+
+[[check]]
+name = "ms-gsl"
+version = "4.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:12Z"
+
+[[check]]
+name = "msdfgen"
+version = "1.13.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:52Z"
+
+[[check]]
+name = "msdfgen"
+version = "1.13.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:19Z"
+
+[[check]]
+name = "msdfgen"
+version = "1.13.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:05Z"
+
+[[check]]
+name = "msgpack"
+version = "9.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:34Z"
+
+[[check]]
+name = "msgpack"
+version = "9.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:07Z"
+
+[[check]]
+name = "msgpack"
+version = "9.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:43Z"
+
+[[check]]
+name = "msgpack-c"
+version = "7.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:01Z"
+
+[[check]]
+name = "msgpack-c"
+version = "7.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:22Z"
+
+[[check]]
+name = "msgpack-c"
+version = "7.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:09Z"
+
+[[check]]
+name = "mujs"
+version = "1.3.11"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:46Z"
+
+[[check]]
+name = "mujs"
+version = "1.3.11"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:23Z"
+
+[[check]]
+name = "mujs"
+version = "1.3.11"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:19Z"
+
+[[check]]
+name = "muparser"
+version = "2.3.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:05Z"
+
+[[check]]
+name = "muparser"
+version = "2.3.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:32Z"
+
+[[check]]
+name = "muparser"
+version = "2.3.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:20Z"
+
+[[check]]
+name = "nameof"
+version = "0.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:35Z"
+
+[[check]]
+name = "nameof"
+version = "0.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:10Z"
+
+[[check]]
+name = "nameof"
+version = "0.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:46Z"
+
+[[check]]
+name = "nanoarrow"
+version = "0.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:05Z"
+
+[[check]]
+name = "nanoarrow"
+version = "0.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:27Z"
+
+[[check]]
+name = "nanoarrow"
+version = "0.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:17Z"
+
+[[check]]
+name = "nanobench"
+version = "4.7.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:54Z"
+
+[[check]]
+name = "nanobench"
+version = "4.7.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:30Z"
+
+[[check]]
+name = "nanobench"
+version = "4.7.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:25Z"
+
+[[check]]
+name = "nanoflann"
+version = "2.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:08Z"
+
+[[check]]
+name = "nanoflann"
+version = "2.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:36Z"
+
+[[check]]
+name = "nanoflann"
+version = "2.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:25Z"
+
+[[check]]
+name = "nanopb"
+version = "0.4.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:37Z"
+
+[[check]]
+name = "nanopb"
+version = "0.4.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:14Z"
+
+[[check]]
+name = "nanopb"
+version = "0.4.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:51Z"
+
+[[check]]
+name = "nanoprintf"
+version = "0.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:06Z"
+
+[[check]]
+name = "nanoprintf"
+version = "0.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:29Z"
+
+[[check]]
+name = "nanoprintf"
+version = "0.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:21Z"
+
+[[check]]
+name = "nayuki-qr-code-generator"
+version = "1.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:59Z"
+
+[[check]]
+name = "nayuki-qr-code-generator"
+version = "1.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:35Z"
+
+[[check]]
+name = "nayuki-qr-code-generator"
+version = "1.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:31Z"
+
+[[check]]
+name = "neargye-semver"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:10Z"
+
+[[check]]
+name = "neargye-semver"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:39Z"
+
+[[check]]
+name = "neargye-semver"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:28Z"
+
+[[check]]
+name = "nghttp2"
+version = "1.72.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:44Z"
+
+[[check]]
+name = "nghttp2"
+version = "1.72.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:13:44Z"
+
+[[check]]
+name = "nghttp2"
+version = "1.72.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:18Z"
+
+[[check]]
+name = "ngtcp2"
+version = "1.27.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:04:14Z"
+
+[[check]]
+name = "ngtcp2"
+version = "1.27.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:40Z"
+
+[[check]]
+name = "ngtcp2"
+version = "1.27.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:13:55Z"
+
+[[check]]
+name = "nlohmann-json"
+version = "3.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:02Z"
+
+[[check]]
+name = "nlohmann-json"
+version = "3.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:40Z"
+
+[[check]]
+name = "nlohmann-json"
+version = "3.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:37Z"
+
+[[check]]
+name = "nlopt"
+version = "2.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:28Z"
+
+[[check]]
+name = "nlopt"
+version = "2.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:57Z"
+
+[[check]]
+name = "nlopt"
+version = "2.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:51Z"
+
+[[check]]
+name = "nng"
+version = "1.12.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:52Z"
+
+[[check]]
+name = "nng"
+version = "1.12.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:05Z"
+
+[[check]]
+name = "nng"
+version = "1.12.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:46Z"
+
+[[check]]
+name = "nonstd-bit-lite"
+version = "3.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:18:21Z"
+
+[[check]]
+name = "nonstd-bit-lite"
+version = "3.1.0"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:26:42Z"
+
+[[check]]
+name = "nonstd-bit-lite"
+version = "3.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:23:12Z"
+
+[[check]]
+name = "nonstd-scope-lite"
+version = "0.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:03Z"
+
+[[check]]
+name = "nonstd-scope-lite"
+version = "0.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:22:43Z"
+
+[[check]]
+name = "nonstd-scope-lite"
+version = "0.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:12:40Z"
+
+[[check]]
+name = "nu-book-zxing-cpp"
+version = "3.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:24Z"
+
+[[check]]
+name = "nu-book-zxing-cpp"
+version = "3.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:38Z"
+
+[[check]]
+name = "nu-book-zxing-cpp"
+version = "3.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:38Z"
+
+[[check]]
+name = "nuklear"
+version = "4.13.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:53Z"
+
+[[check]]
+name = "nuklear"
+version = "4.13.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:08Z"
+
+[[check]]
+name = "nuklear"
+version = "4.13.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:20:49Z"
+
+[[check]]
+name = "oatpp"
+version = "1.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:20Z"
+
+[[check]]
+name = "oatpp"
+version = "1.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:12Z"
+
+[[check]]
+name = "oatpp"
+version = "1.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:16:29Z"
+
+[[check]]
+name = "observer-ptr-lite"
+version = "0.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:59Z"
+
+[[check]]
+name = "observer-ptr-lite"
+version = "0.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:14:34Z"
+
+[[check]]
+name = "observer-ptr-lite"
+version = "0.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:06Z"
+
+[[check]]
+name = "octomap"
+version = "2.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:37Z"
+
+[[check]]
+name = "octomap"
+version = "2.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:15:57Z"
+
+[[check]]
+name = "octomap"
+version = "2.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:49Z"
+
+[[check]]
+name = "oniguruma"
+version = "6.9.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:58Z"
+
+[[check]]
+name = "oniguruma"
+version = "6.9.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:19Z"
+
+[[check]]
+name = "oniguruma"
+version = "6.9.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:05Z"
+
+[[check]]
+name = "open62541"
+version = "1.5.11"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:39Z"
+
+[[check]]
+name = "open62541"
+version = "1.5.11"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:54Z"
+
+[[check]]
+name = "open62541"
+version = "1.5.11"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:03Z"
+
+[[check]]
+name = "openal-soft"
+version = "1.25.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:10Z"
+
+[[check]]
+name = "openal-soft"
+version = "1.25.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:02Z"
+
+[[check]]
+name = "openal-soft"
+version = "1.25.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:17:15Z"
+
+[[check]]
+name = "openexr"
+version = "3.5.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:14:50Z"
+
+[[check]]
+name = "openexr"
+version = "3.5.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:26Z"
+
+[[check]]
+name = "openexr"
+version = "3.5.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:23Z"
+
+[[check]]
+name = "openjpeg"
+version = "2.5.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:15:06Z"
+
+[[check]]
+name = "openjpeg"
+version = "2.5.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:14:37Z"
+
+[[check]]
+name = "openjpeg"
+version = "2.5.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:35Z"
+
+[[check]]
+name = "openjph"
+version = "0.32.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:51Z"
+
+[[check]]
+name = "openjph"
+version = "0.32.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:03Z"
+
+[[check]]
+name = "openjph"
+version = "0.32.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:28Z"
+
+[[check]]
+name = "openmesh"
+version = "11.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:16Z"
+
+[[check]]
+name = "openmesh"
+version = "11.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:49Z"
+
+[[check]]
+name = "openmesh"
+version = "11.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:07Z"
+
+[[check]]
+name = "openssl"
+version = "3.5.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:19Z"
+
+[[check]]
+name = "openssl"
+version = "3.5.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:19:44Z"
+
+[[check]]
+name = "opentelemetry-cpp"
+version = "1.30.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:13Z"
+
+[[check]]
+name = "opentelemetry-cpp"
+version = "1.30.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:14Z"
+
+[[check]]
+name = "opentelemetry-cpp"
+version = "1.30.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:17Z"
+
+[[check]]
+name = "optional-lite"
+version = "3.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:52Z"
+
+[[check]]
+name = "optional-lite"
+version = "3.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:06Z"
+
+[[check]]
+name = "optional-lite"
+version = "3.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:37Z"
+
+[[check]]
+name = "opus"
+version = "1.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:35Z"
+
+[[check]]
+name = "opus"
+version = "1.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:15Z"
+
+[[check]]
+name = "opus"
+version = "1.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:13Z"
+
+[[check]]
+name = "otl"
+version = "4.0.516"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:21Z"
+
+[[check]]
+name = "otl"
+version = "4.0.516"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:19:51Z"
+
+[[check]]
+name = "otl"
+version = "4.0.516"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:11Z"
+
+[[check]]
+name = "p-ranav-glob"
+version = "0.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:15Z"
+
+[[check]]
+name = "p-ranav-glob"
+version = "0.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:17Z"
+
+[[check]]
+name = "p-ranav-glob"
+version = "0.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:21Z"
+
+[[check]]
+name = "palsigslot"
+version = "1.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:05:53Z"
+
+[[check]]
+name = "palsigslot"
+version = "1.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:11Z"
+
+[[check]]
+name = "palsigslot"
+version = "1.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:21:42Z"
+
+[[check]]
+name = "parallel-hashmap"
+version = "2.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:37Z"
+
+[[check]]
+name = "parallel-hashmap"
+version = "2.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:18Z"
+
+[[check]]
+name = "parallel-hashmap"
+version = "2.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:18Z"
+
+[[check]]
+name = "pcre2"
+version = "10.50.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:37Z"
+
+[[check]]
+name = "pcre2"
+version = "10.50.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:14Z"
+
+[[check]]
+name = "pcre2"
+version = "10.50.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:38Z"
+
+[[check]]
+name = "pegtl"
+version = "3.2.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:17Z"
+
+[[check]]
+name = "pegtl"
+version = "3.2.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:22Z"
+
+[[check]]
+name = "pegtl"
+version = "3.2.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:27Z"
+
+[[check]]
+name = "perfetto"
+version = "53.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:18:45Z"
+
+[[check]]
+name = "perfetto"
+version = "53.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:17:44Z"
+
+[[check]]
+name = "perfetto"
+version = "53.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:18:26Z"
+
+[[check]]
+name = "physfs"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:41Z"
+
+[[check]]
+name = "physfs"
+version = "3.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:23Z"
+
+[[check]]
+name = "physfs"
+version = "3.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:27Z"
+
+[[check]]
+name = "picobench"
+version = "2.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:39Z"
+
+[[check]]
+name = "picobench"
+version = "2.10.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:17Z"
+
+[[check]]
+name = "picobench"
+version = "2.10.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:42Z"
+
+[[check]]
+name = "picosha2"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:18Z"
+
+[[check]]
+name = "picosha2"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:25Z"
+
+[[check]]
+name = "picosha2"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:30Z"
+
+[[check]]
+name = "platform-folders"
+version = "4.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:07:59Z"
+
+[[check]]
+name = "platform-folders"
+version = "4.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:06Z"
+
+[[check]]
+name = "platform-folders"
+version = "4.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:22:08Z"
+
+[[check]]
+name = "plog"
+version = "1.1.11"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:42Z"
+
+[[check]]
+name = "plog"
+version = "1.1.11"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:25Z"
+
+[[check]]
+name = "plog"
+version = "1.1.11"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:19:30Z"
+
+[[check]]
+name = "plutosvg"
+version = "0.0.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:48Z"
+
+[[check]]
+name = "plutosvg"
+version = "0.0.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:25Z"
+
+[[check]]
+name = "plutosvg"
+version = "0.0.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:53Z"
+
+[[check]]
+name = "plutovg"
+version = "1.3.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:24Z"
+
+[[check]]
+name = "plutovg"
+version = "1.3.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:31Z"
+
+[[check]]
+name = "plutovg"
+version = "1.3.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:40Z"
+
+[[check]]
+name = "pocketpy"
+version = "1.4.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:35Z"
+
+[[check]]
+name = "pocketpy"
+version = "1.4.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:50Z"
+
+[[check]]
+name = "pocketpy"
+version = "1.4.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:22:51Z"
+
+[[check]]
+name = "poco"
+version = "1.15.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:06Z"
+
+[[check]]
+name = "poco"
+version = "1.15.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:19Z"
+
+[[check]]
+name = "poco"
+version = "1.15.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:06Z"
+
+[[check]]
+name = "poolstl"
+version = "0.3.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:50Z"
+
+[[check]]
+name = "poolstl"
+version = "0.3.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:20:29Z"
+
+[[check]]
+name = "poolstl"
+version = "0.3.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:18:59Z"
+
+[[check]]
+name = "portable-file-dialogs"
+version = "0.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:26Z"
+
+[[check]]
+name = "portable-file-dialogs"
+version = "0.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:34Z"
+
+[[check]]
+name = "portable-file-dialogs"
+version = "0.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:45Z"
+
+[[check]]
+name = "prometheus-cpp"
+version = "1.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:42Z"
+
+[[check]]
+name = "prometheus-cpp"
+version = "1.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:02Z"
+
+[[check]]
+name = "prometheus-cpp"
+version = "1.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:06Z"
+
+[[check]]
+name = "promise-cpp"
+version = "2.1.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:13Z"
+
+[[check]]
+name = "promise-cpp"
+version = "2.1.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:32Z"
+
+[[check]]
+name = "promise-cpp"
+version = "2.1.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:28Z"
+
+[[check]]
+name = "protobuf"
+version = "7.37.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:10Z"
+
+[[check]]
+name = "protobuf"
+version = "7.37.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:37Z"
+
+[[check]]
+name = "protobuf"
+version = "7.37.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:14Z"
+
+[[check]]
+name = "protozero"
+version = "1.8.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:28Z"
+
+[[check]]
+name = "protozero"
+version = "1.8.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:37Z"
+
+[[check]]
+name = "protozero"
+version = "1.8.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:48Z"
+
+[[check]]
+name = "proxy"
+version = "4.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:44Z"
+
+[[check]]
+name = "proxy"
+version = "4.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:05Z"
+
+[[check]]
+name = "proxy"
+version = "4.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:10Z"
+
+[[check]]
+name = "pugixml"
+version = "1.16.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:21Z"
+
+[[check]]
+name = "pugixml"
+version = "1.16.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:37Z"
+
+[[check]]
+name = "pugixml"
+version = "1.16.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:35Z"
+
+[[check]]
+name = "pystring"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:14Z"
+
+[[check]]
+name = "pystring"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:42Z"
+
+[[check]]
+name = "pystring"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:19Z"
+
+[[check]]
+name = "qcbor"
+version = "1.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:30Z"
+
+[[check]]
+name = "qcbor"
+version = "1.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:41Z"
+
+[[check]]
+name = "qcbor"
+version = "1.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:52Z"
+
+[[check]]
+name = "qdldl"
+version = "0.1.9"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:45Z"
+
+[[check]]
+name = "qdldl"
+version = "0.1.9"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:08Z"
+
+[[check]]
+name = "qdldl"
+version = "0.1.9"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:13Z"
+
+[[check]]
+name = "qoixx"
+version = "0.1.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:24Z"
+
+[[check]]
+name = "qoixx"
+version = "0.1.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:40Z"
+
+[[check]]
+name = "qoixx"
+version = "0.1.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:40Z"
+
+[[check]]
+name = "quickjs-ng"
+version = "0.16.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:46Z"
+
+[[check]]
+name = "quickjs-ng"
+version = "0.16.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:05Z"
+
+[[check]]
+name = "quickjs-ng"
+version = "0.16.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:25:00Z"
+
+[[check]]
+name = "quill"
+version = "14.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:32Z"
+
+[[check]]
+name = "quill"
+version = "14.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:45Z"
+
+[[check]]
+name = "quill"
+version = "14.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:58Z"
+
+[[check]]
+name = "random123"
+version = "1.14.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:48Z"
+
+[[check]]
+name = "random123"
+version = "1.14.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:11Z"
+
+[[check]]
+name = "random123"
+version = "1.14.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:17Z"
+
+[[check]]
+name = "rang"
+version = "3.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:25Z"
+
+[[check]]
+name = "rang"
+version = "3.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:42Z"
+
+[[check]]
+name = "rang"
+version = "3.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:45Z"
+
+[[check]]
+name = "range-v3"
+version = "0.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:51Z"
+
+[[check]]
+name = "range-v3"
+version = "0.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:16Z"
+
+[[check]]
+name = "range-v3"
+version = "0.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:25:18Z"
+
+[[check]]
+name = "rapidcsv"
+version = "9.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:34Z"
+
+[[check]]
+name = "rapidcsv"
+version = "9.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:49Z"
+
+[[check]]
+name = "rapidcsv"
+version = "9.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:01Z"
+
+[[check]]
+name = "rapidfuzz-cpp"
+version = "4.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:08:50Z"
+
+[[check]]
+name = "rapidfuzz-cpp"
+version = "4.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:14Z"
+
+[[check]]
+name = "rapidfuzz-cpp"
+version = "4.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:23:20Z"
+
+[[check]]
+name = "rapidjson"
+version = "2025.2.26"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:27Z"
+
+[[check]]
+name = "rapidjson"
+version = "2025.2.26"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:44Z"
+
+[[check]]
+name = "rapidjson"
+version = "2025.2.26"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:49Z"
+
+[[check]]
+name = "re2"
+version = "2026.12.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:24:23Z"
+
+[[check]]
+name = "re2"
+version = "2026.12.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:57Z"
+
+[[check]]
+name = "re2"
+version = "2026.12.8"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:15Z"
+
+[[check]]
+name = "reactiveplusplus"
+version = "2.2.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:36Z"
+
+[[check]]
+name = "reactiveplusplus"
+version = "2.2.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:54Z"
+
+[[check]]
+name = "reactiveplusplus"
+version = "2.2.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:08Z"
+
+[[check]]
+name = "reactphysics3d"
+version = "0.10.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:37Z"
+
+[[check]]
+name = "reactphysics3d"
+version = "0.10.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:33:10Z"
+
+[[check]]
+name = "reactphysics3d"
+version = "0.10.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:28Z"
+
+[[check]]
+name = "readerwriterqueue"
+version = "1.0.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:28Z"
+
+[[check]]
+name = "readerwriterqueue"
+version = "1.0.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:47Z"
+
+[[check]]
+name = "readerwriterqueue"
+version = "1.0.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:54Z"
+
+[[check]]
+name = "recastnavigation"
+version = "1.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:24:33Z"
+
+[[check]]
+name = "recastnavigation"
+version = "1.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:27:05Z"
+
+[[check]]
+name = "recastnavigation"
+version = "1.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:24Z"
+
+[[check]]
+name = "red0124-ssp"
+version = "1.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:39Z"
+
+[[check]]
+name = "red0124-ssp"
+version = "1.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:16:58Z"
+
+[[check]]
+name = "red0124-ssp"
+version = "1.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:13Z"
+
+[[check]]
+name = "refl-cpp"
+version = "0.12.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:38Z"
+
+[[check]]
+name = "refl-cpp"
+version = "0.12.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:33:14Z"
+
+[[check]]
+name = "refl-cpp"
+version = "0.12.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:32Z"
+
+[[check]]
+name = "replxx"
+version = "0.0.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:38Z"
+
+[[check]]
+name = "replxx"
+version = "0.0.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:55Z"
+
+[[check]]
+name = "replxx"
+version = "0.0.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:16Z"
+
+[[check]]
+name = "restclient-cpp"
+version = "0.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:38Z"
+
+[[check]]
+name = "restclient-cpp"
+version = "0.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:42Z"
+
+[[check]]
+name = "restinio"
+version = "0.7.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:51Z"
+
+[[check]]
+name = "restinio"
+version = "0.7.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:12Z"
+
+[[check]]
+name = "restinio"
+version = "0.7.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:47Z"
+
+[[check]]
+name = "rgfw"
+version = "1.8.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:40Z"
+
+[[check]]
+name = "rgfw"
+version = "1.8.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:33:17Z"
+
+[[check]]
+name = "rgfw"
+version = "1.8.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:16Z"
+
+[[check]]
+name = "rhash"
+version = "1.4.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:42Z"
+
+[[check]]
+name = "rhash"
+version = "1.4.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:01Z"
+
+[[check]]
+name = "rhash"
+version = "1.4.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:42Z"
+
+[[check]]
+name = "ring-span-lite"
+version = "0.7.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:39Z"
+
+[[check]]
+name = "ring-span-lite"
+version = "0.7.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:44Z"
+
+[[check]]
+name = "ring-span-lite"
+version = "0.7.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:19Z"
+
+[[check]]
+name = "roaring"
+version = "5.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:18Z"
+
+[[check]]
+name = "roaring"
+version = "5.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:50Z"
+
+[[check]]
+name = "roaring"
+version = "5.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:14Z"
+
+[[check]]
+name = "robin-hood-hashing"
+version = "3.11.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:09:41Z"
+
+[[check]]
+name = "robin-hood-hashing"
+version = "3.11.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:33:20Z"
+
+[[check]]
+name = "robin-hood-hashing"
+version = "3.11.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:19Z"
+
+[[check]]
+name = "robin-map"
+version = "1.4.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:44Z"
+
+[[check]]
+name = "robin-map"
+version = "1.4.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:03Z"
+
+[[check]]
+name = "robin-map"
+version = "1.4.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:45Z"
+
+[[check]]
+name = "rply"
+version = "1.1.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:42Z"
+
+[[check]]
+name = "rply"
+version = "1.1.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:48Z"
+
+[[check]]
+name = "rply"
+version = "1.1.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:27Z"
+
+[[check]]
+name = "rtmidi"
+version = "6.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:20Z"
+
+[[check]]
+name = "rtmidi"
+version = "6.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:17:58Z"
+
+[[check]]
+name = "rtmidi"
+version = "6.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:22Z"
+
+[[check]]
+name = "ruckig"
+version = "0.19.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:10:09Z"
+
+[[check]]
+name = "ruckig"
+version = "0.19.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:33:52Z"
+
+[[check]]
+name = "ruckig"
+version = "0.19.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:44Z"
+
+[[check]]
+name = "rxcpp"
+version = "4.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:47Z"
+
+[[check]]
+name = "rxcpp"
+version = "4.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:24:52Z"
+
+[[check]]
+name = "ryu"
+version = "2.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:46Z"
+
+[[check]]
+name = "ryu"
+version = "2.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:08Z"
+
+[[check]]
+name = "ryu"
+version = "2.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:34Z"
+
+[[check]]
+name = "scope-guard"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:21Z"
+
+[[check]]
+name = "scope-guard"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:50Z"
+
+[[check]]
+name = "scope-guard"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:24Z"
+
+[[check]]
+name = "sdl2"
+version = "2.32.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:11:01Z"
+
+[[check]]
+name = "sdl2"
+version = "2.32.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:19:49Z"
+
+[[check]]
+name = "sdl2"
+version = "2.32.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:52Z"
+
+[[check]]
+name = "sdl2-gfx"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:25:02Z"
+
+[[check]]
+name = "sdl2-gfx"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:05Z"
+
+[[check]]
+name = "sdl2-gfx"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:26:21Z"
+
+[[check]]
+name = "sdl2-image"
+version = "2.8.12"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:01Z"
+
+[[check]]
+name = "sdl2-image"
+version = "2.8.12"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:34:05Z"
+
+[[check]]
+name = "sdl2-image"
+version = "2.8.12"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:31Z"
+
+[[check]]
+name = "sdl2-mixer"
+version = "2.8.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:18:12Z"
+
+[[check]]
+name = "sdl2-mixer"
+version = "2.8.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:32:49Z"
+
+[[check]]
+name = "sdl2-mixer"
+version = "2.8.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:54Z"
+
+[[check]]
+name = "sdl2-ttf"
+version = "2.24.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:12:08Z"
+
+[[check]]
+name = "sdl2-ttf"
+version = "2.24.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:21:45Z"
+
+[[check]]
+name = "sdl2-ttf"
+version = "2.24.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:04Z"
+
+[[check]]
+name = "sdl3"
+version = "3.4.22"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:26:20Z"
+
+[[check]]
+name = "sdl3"
+version = "3.4.22"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:07Z"
+
+[[check]]
+name = "sdl3"
+version = "3.4.22"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:16Z"
+
+[[check]]
+name = "sdl3-image"
+version = "3.4.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:20Z"
+
+[[check]]
+name = "sdl3-image"
+version = "3.4.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:35:59Z"
+
+[[check]]
+name = "sdl3-image"
+version = "3.4.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:52Z"
+
+[[check]]
+name = "sdl3-net"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:06Z"
+
+[[check]]
+name = "sdl3-net"
+version = "3.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:34:47Z"
+
+[[check]]
+name = "sdl3-net"
+version = "3.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:51Z"
+
+[[check]]
+name = "sdl3-ttf"
+version = "3.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:22Z"
+
+[[check]]
+name = "sdl3-ttf"
+version = "3.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:55Z"
+
+[[check]]
+name = "sdl3-ttf"
+version = "3.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:00Z"
+
+[[check]]
+name = "seasocks"
+version = "1.4.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:23Z"
+
+[[check]]
+name = "seasocks"
+version = "1.4.6"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:38:09Z"
+
+[[check]]
+name = "seasocks"
+version = "1.4.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:25Z"
+
+[[check]]
+name = "secp256k1"
+version = "0.7.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:28Z"
+
+[[check]]
+name = "secp256k1"
+version = "0.7.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:11Z"
+
+[[check]]
+name = "secp256k1"
+version = "0.7.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:04Z"
+
+[[check]]
+name = "sfl"
+version = "2.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:08Z"
+
+[[check]]
+name = "sfl"
+version = "2.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:34:50Z"
+
+[[check]]
+name = "sfl"
+version = "2.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:55Z"
+
+[[check]]
+name = "shapelib"
+version = "1.6.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:24Z"
+
+[[check]]
+name = "shapelib"
+version = "1.6.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:23:59Z"
+
+[[check]]
+name = "shapelib"
+version = "1.6.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:04Z"
+
+[[check]]
+name = "sheenbidi"
+version = "3.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:26:35Z"
+
+[[check]]
+name = "sheenbidi"
+version = "3.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:13Z"
+
+[[check]]
+name = "sheenbidi"
+version = "3.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:44Z"
+
+[[check]]
+name = "si"
+version = "2.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:29Z"
+
+[[check]]
+name = "si"
+version = "2.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:13Z"
+
+[[check]]
+name = "si"
+version = "2.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:08Z"
+
+[[check]]
+name = "signalsmith-dsp"
+version = "1.7.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:09Z"
+
+[[check]]
+name = "signalsmith-dsp"
+version = "1.7.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:34:53Z"
+
+[[check]]
+name = "signalsmith-dsp"
+version = "1.7.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:58Z"
+
+[[check]]
+name = "signalsmith-linear"
+version = "0.6.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:26Z"
+
+[[check]]
+name = "signalsmith-linear"
+version = "0.6.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:08Z"
+
+[[check]]
+name = "signalsmith-linear"
+version = "0.6.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:07Z"
+
+[[check]]
+name = "signalsmith-stretch"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:26:38Z"
+
+[[check]]
+name = "signalsmith-stretch"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:19Z"
+
+[[check]]
+name = "signalsmith-stretch"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:48Z"
+
+[[check]]
+name = "simde"
+version = "0.8.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:32Z"
+
+[[check]]
+name = "simde"
+version = "0.8.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:18Z"
+
+[[check]]
+name = "simde"
+version = "0.8.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:14Z"
+
+[[check]]
+name = "simdjson"
+version = "5.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:42Z"
+
+[[check]]
+name = "simdjson"
+version = "5.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:35:12Z"
+
+[[check]]
+name = "simdjson"
+version = "5.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:47Z"
+
+[[check]]
+name = "simdutf"
+version = "9.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:43Z"
+
+[[check]]
+name = "simdutf"
+version = "9.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:23Z"
+
+[[check]]
+name = "simdutf"
+version = "9.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:23Z"
+
+[[check]]
+name = "simpleini"
+version = "4.28.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:26:39Z"
+
+[[check]]
+name = "simpleini"
+version = "4.28.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:22Z"
+
+[[check]]
+name = "simpleini"
+version = "4.28.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:27:53Z"
+
+[[check]]
+name = "small-gicp"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:31:08Z"
+
+[[check]]
+name = "small-gicp"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:45Z"
+
+[[check]]
+name = "small-gicp"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:38:19Z"
+
+[[check]]
+name = "snappy"
+version = "1.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:48Z"
+
+[[check]]
+name = "snappy"
+version = "1.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:35:29Z"
+
+[[check]]
+name = "snappy"
+version = "1.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:08Z"
+
+[[check]]
+name = "snitch"
+version = "1.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:13:51Z"
+
+[[check]]
+name = "snitch"
+version = "1.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:24:31Z"
+
+[[check]]
+name = "snitch"
+version = "1.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:36Z"
+
+[[check]]
+name = "snmalloc"
+version = "0.7.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:26:47Z"
+
+[[check]]
+name = "snmalloc"
+version = "0.7.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:36Z"
+
+[[check]]
+name = "snmalloc"
+version = "0.7.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:05Z"
+
+[[check]]
+name = "so5extra"
+version = "1.6.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:32:47Z"
+
+[[check]]
+name = "so5extra"
+version = "1.6.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:37:51Z"
+
+[[check]]
+name = "so5extra"
+version = "1.6.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:41:37Z"
+
+[[check]]
+name = "soapysdr"
+version = "0.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:19:58Z"
+
+[[check]]
+name = "soapysdr"
+version = "0.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:35:49Z"
+
+[[check]]
+name = "soapysdr"
+version = "0.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:30Z"
+
+[[check]]
+name = "sobjectizer"
+version = "5.8.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:15:16Z"
+
+[[check]]
+name = "sobjectizer"
+version = "5.8.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:47Z"
+
+[[check]]
+name = "sobjectizer"
+version = "5.8.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:27Z"
+
+[[check]]
+name = "soci"
+version = "4.1.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:17Z"
+
+[[check]]
+name = "soci"
+version = "4.1.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:10Z"
+
+[[check]]
+name = "soci"
+version = "4.1.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:37Z"
+
+[[check]]
+name = "sockpp"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:32:52Z"
+
+[[check]]
+name = "sockpp"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:37:58Z"
+
+[[check]]
+name = "sockpp"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:41:51Z"
+
+[[check]]
+name = "sol2"
+version = "3.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:06Z"
+
+[[check]]
+name = "sol2"
+version = "3.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:07Z"
+
+[[check]]
+name = "sol2"
+version = "3.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:45Z"
+
+[[check]]
+name = "sophus"
+version = "1.24.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:15:21Z"
+
+[[check]]
+name = "sophus"
+version = "1.24.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:25:58Z"
+
+[[check]]
+name = "sophus"
+version = "1.24.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:34Z"
+
+[[check]]
+name = "soundtouch"
+version = "2.4.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:25Z"
+
+[[check]]
+name = "soundtouch"
+version = "2.4.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:20Z"
+
+[[check]]
+name = "soundtouch"
+version = "2.4.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:47Z"
+
+[[check]]
+name = "span-lite"
+version = "0.11.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:32:53Z"
+
+[[check]]
+name = "span-lite"
+version = "0.11.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:01Z"
+
+[[check]]
+name = "span-lite"
+version = "0.11.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:41:55Z"
+
+[[check]]
+name = "sparsepp"
+version = "1.23.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:07Z"
+
+[[check]]
+name = "sparsepp"
+version = "1.23.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:10Z"
+
+[[check]]
+name = "sparsepp"
+version = "1.23.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:49Z"
+
+[[check]]
+name = "spdlog"
+version = "1.17.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:15:36Z"
+
+[[check]]
+name = "spdlog"
+version = "1.17.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:15Z"
+
+[[check]]
+name = "spdlog"
+version = "1.17.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:49Z"
+
+[[check]]
+name = "spectra"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:31Z"
+
+[[check]]
+name = "spectra"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:28Z"
+
+[[check]]
+name = "spectra"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:28:55Z"
+
+[[check]]
+name = "speexdsp"
+version = "1.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:25:06Z"
+
+[[check]]
+name = "speexdsp"
+version = "1.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:25:12Z"
+
+[[check]]
+name = "speexdsp"
+version = "1.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:25:24Z"
+
+[[check]]
+name = "spglib"
+version = "2.8.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:10Z"
+
+[[check]]
+name = "spglib"
+version = "2.8.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:17Z"
+
+[[check]]
+name = "spglib"
+version = "2.8.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:56Z"
+
+[[check]]
+name = "spirv-headers"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:15:37Z"
+
+[[check]]
+name = "spirv-headers"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:18Z"
+
+[[check]]
+name = "spirv-headers"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:52Z"
+
+[[check]]
+name = "spirv-reflect"
+version = "1.4.370"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:27:36Z"
+
+[[check]]
+name = "spirv-reflect"
+version = "1.4.370"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:34Z"
+
+[[check]]
+name = "spirv-reflect"
+version = "1.4.370"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:00Z"
+
+[[check]]
+name = "spirv-tools"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:39:22Z"
+
+[[check]]
+name = "spirv-tools"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:43:18Z"
+
+[[check]]
+name = "spirv-tools"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:52:25Z"
+
+[[check]]
+name = "sqlite-orm"
+version = "1.10.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:47Z"
+
+[[check]]
+name = "sqlite-orm"
+version = "1.10.0"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:36:24Z"
+
+[[check]]
+name = "sqlite-orm"
+version = "1.10.0"
+platform = "windows-x86_64"
+ok = false
+checked = "2027-01-02T12:33:01Z"
+
+[[check]]
+name = "sqlite3"
+version = "3.55.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:15:47Z"
+
+[[check]]
+name = "sqlite3"
+version = "3.55.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:22:28Z"
+
+[[check]]
+name = "sqlite3"
+version = "3.55.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:32Z"
+
+[[check]]
+name = "sqlitecpp"
+version = "3.3.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:35Z"
+
+[[check]]
+name = "sqlitecpp"
+version = "3.3.3"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:39:41Z"
+
+[[check]]
+name = "sqlitecpp"
+version = "3.3.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:33Z"
+
+[[check]]
+name = "sqlpp11"
+version = "0.66.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:39:27Z"
+
+[[check]]
+name = "sqlpp11"
+version = "0.66.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:43:25Z"
+
+[[check]]
+name = "sqlpp11"
+version = "0.66.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:52:35Z"
+
+[[check]]
+name = "staticjson"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:53Z"
+
+[[check]]
+name = "staticjson"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:34Z"
+
+[[check]]
+name = "staticjson"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:09Z"
+
+[[check]]
+name = "stduuid"
+version = "1.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:24Z"
+
+[[check]]
+name = "stduuid"
+version = "1.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:26:51Z"
+
+[[check]]
+name = "stduuid"
+version = "1.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:34:14Z"
+
+[[check]]
+name = "stlab-copy-on-write"
+version = "1.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:36Z"
+
+[[check]]
+name = "stlab-copy-on-write"
+version = "1.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:43Z"
+
+[[check]]
+name = "stlab-copy-on-write"
+version = "1.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:35Z"
+
+[[check]]
+name = "stlab-enum-ops"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:39:28Z"
+
+[[check]]
+name = "stlab-enum-ops"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:43:27Z"
+
+[[check]]
+name = "stlab-enum-ops"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:52:38Z"
+
+[[check]]
+name = "string-view-lite"
+version = "1.8.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:20:54Z"
+
+[[check]]
+name = "string-view-lite"
+version = "1.8.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:37Z"
+
+[[check]]
+name = "string-view-lite"
+version = "1.8.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:11Z"
+
+[[check]]
+name = "stringzilla"
+version = "5.3.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:31Z"
+
+[[check]]
+name = "stringzilla"
+version = "5.3.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:27:02Z"
+
+[[check]]
+name = "stringzilla"
+version = "5.3.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:34:23Z"
+
+[[check]]
+name = "strong-type"
+version = "17.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:38Z"
+
+[[check]]
+name = "strong-type"
+version = "17.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:46Z"
+
+[[check]]
+name = "strong-type"
+version = "17.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:39Z"
+
+[[check]]
+name = "structopt"
+version = "0.1.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:39:31Z"
+
+[[check]]
+name = "structopt"
+version = "0.1.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:43:32Z"
+
+[[check]]
+name = "structopt"
+version = "0.1.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:52:45Z"
+
+[[check]]
+name = "stx"
+version = "1.0.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:21:00Z"
+
+[[check]]
+name = "stx"
+version = "1.0.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:36:53Z"
+
+[[check]]
+name = "stx"
+version = "1.0.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:30Z"
+
+[[check]]
+name = "sundials"
+version = "7.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:47Z"
+
+[[check]]
+name = "sundials"
+version = "7.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:27:28Z"
+
+[[check]]
+name = "sundials"
+version = "7.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:34:52Z"
+
+[[check]]
+name = "svector"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:39Z"
+
+[[check]]
+name = "svector"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:49Z"
+
+[[check]]
+name = "svector"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:29:44Z"
+
+[[check]]
+name = "tabulate"
+version = "2.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:39:32Z"
+
+[[check]]
+name = "tabulate"
+version = "2.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:43:34Z"
+
+[[check]]
+name = "tabulate"
+version = "2.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:52:48Z"
+
+[[check]]
+name = "taglib"
+version = "2.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:21:47Z"
+
+[[check]]
+name = "taglib"
+version = "2.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:32Z"
+
+[[check]]
+name = "taglib"
+version = "2.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:12Z"
+
+[[check]]
+name = "task-thread-pool"
+version = "1.0.10"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:48Z"
+
+[[check]]
+name = "task-thread-pool"
+version = "1.0.10"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:27:31Z"
+
+[[check]]
+name = "task-thread-pool"
+version = "1.0.10"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:34:56Z"
+
+[[check]]
+name = "taskflow"
+version = "4.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:50Z"
+
+[[check]]
+name = "taskflow"
+version = "4.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:04Z"
+
+[[check]]
+name = "taskflow"
+version = "4.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:00Z"
+
+[[check]]
+name = "tbb"
+version = "2023.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:40:03Z"
+
+[[check]]
+name = "tbb"
+version = "2023.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:44:00Z"
+
+[[check]]
+name = "tbb"
+version = "2023.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:53:40Z"
+
+[[check]]
+name = "tclap"
+version = "1.2.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:21:50Z"
+
+[[check]]
+name = "tclap"
+version = "1.2.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:36Z"
+
+[[check]]
+name = "tclap"
+version = "1.2.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:16Z"
+
+[[check]]
+name = "tiff"
+version = "4.7.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:57Z"
+
+[[check]]
+name = "tiff"
+version = "4.7.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:27:56Z"
+
+[[check]]
+name = "tiff"
+version = "4.7.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:21Z"
+
+[[check]]
+name = "tiny-optional"
+version = "1.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:18:46Z"
+
+[[check]]
+name = "tiny-optional"
+version = "1.5.3"
+platform = "macos-aarch64"
+ok = false
+checked = "2027-01-02T12:40:06Z"
+
+[[check]]
+name = "tiny-optional"
+version = "1.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:18:29Z"
+
+[[check]]
+name = "tiny-process-library"
+version = "2.0.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:40:06Z"
+
+[[check]]
+name = "tiny-process-library"
+version = "2.0.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:44:08Z"
+
+[[check]]
+name = "tiny-process-library"
+version = "2.0.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:53:53Z"
+
+[[check]]
+name = "tinycbor"
+version = "0.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:21:52Z"
+
+[[check]]
+name = "tinycbor"
+version = "0.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:40Z"
+
+[[check]]
+name = "tinycbor"
+version = "0.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:21Z"
+
+[[check]]
+name = "tinydir"
+version = "1.2.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:58Z"
+
+[[check]]
+name = "tinydir"
+version = "1.2.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:00Z"
+
+[[check]]
+name = "tinydir"
+version = "1.2.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:24Z"
+
+[[check]]
+name = "tinyexif"
+version = "1.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:58Z"
+
+[[check]]
+name = "tinyexif"
+version = "1.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:16Z"
+
+[[check]]
+name = "tinyexif"
+version = "1.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:12Z"
+
+[[check]]
+name = "tinyexpr"
+version = "1.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:40:08Z"
+
+[[check]]
+name = "tinyexpr"
+version = "1.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:44:13Z"
+
+[[check]]
+name = "tinyexpr"
+version = "1.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:53:59Z"
+
+[[check]]
+name = "tinyexr"
+version = "3.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:03Z"
+
+[[check]]
+name = "tinyexr"
+version = "3.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:38:57Z"
+
+[[check]]
+name = "tinyexr"
+version = "3.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:35Z"
+
+[[check]]
+name = "tinyformat"
+version = "2.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:16:59Z"
+
+[[check]]
+name = "tinyformat"
+version = "2.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:04Z"
+
+[[check]]
+name = "tinyformat"
+version = "2.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:27Z"
+
+[[check]]
+name = "tinyfsm"
+version = "0.3.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:28:59Z"
+
+[[check]]
+name = "tinyfsm"
+version = "0.3.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:18Z"
+
+[[check]]
+name = "tinyfsm"
+version = "0.3.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:14Z"
+
+[[check]]
+name = "tinyobjloader"
+version = "2.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:40:25Z"
+
+[[check]]
+name = "tinyobjloader"
+version = "2.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:44:30Z"
+
+[[check]]
+name = "tinyobjloader"
+version = "2.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:54:17Z"
+
+[[check]]
+name = "tinyspline"
+version = "0.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:05Z"
+
+[[check]]
+name = "tinyspline"
+version = "0.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:01Z"
+
+[[check]]
+name = "tinyspline"
+version = "0.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:40Z"
+
+[[check]]
+name = "tinytiff"
+version = "4.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:02Z"
+
+[[check]]
+name = "tinytiff"
+version = "4.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:15Z"
+
+[[check]]
+name = "tinytiff"
+version = "4.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:38Z"
+
+[[check]]
+name = "tinyutf8"
+version = "4.4.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:01Z"
+
+[[check]]
+name = "tinyutf8"
+version = "4.4.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:23Z"
+
+[[check]]
+name = "tinyutf8"
+version = "4.4.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:17Z"
+
+[[check]]
+name = "tinyxml2"
+version = "11.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:40:29Z"
+
+[[check]]
+name = "tinyxml2"
+version = "11.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:44:35Z"
+
+[[check]]
+name = "tinyxml2"
+version = "11.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:54:24Z"
+
+[[check]]
+name = "tl-expected"
+version = "1.3.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:06Z"
+
+[[check]]
+name = "tl-expected"
+version = "1.3.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:04Z"
+
+[[check]]
+name = "tl-expected"
+version = "1.3.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:43Z"
+
+[[check]]
+name = "tl-function-ref"
+version = "1.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:03Z"
+
+[[check]]
+name = "tl-function-ref"
+version = "1.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:18Z"
+
+[[check]]
+name = "tl-function-ref"
+version = "1.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:40Z"
+
+[[check]]
+name = "tl-optional"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:02Z"
+
+[[check]]
+name = "tl-optional"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:26Z"
+
+[[check]]
+name = "tl-optional"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:20Z"
+
+[[check]]
+name = "tmxlite"
+version = "1.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:41:14Z"
+
+[[check]]
+name = "tmxlite"
+version = "1.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:45:21Z"
+
+[[check]]
+name = "tmxlite"
+version = "1.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:55:35Z"
+
+[[check]]
+name = "toml11"
+version = "4.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:12Z"
+
+[[check]]
+name = "toml11"
+version = "4.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:14Z"
+
+[[check]]
+name = "toml11"
+version = "4.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:55Z"
+
+[[check]]
+name = "tomlplusplus"
+version = "3.5.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:11Z"
+
+[[check]]
+name = "tomlplusplus"
+version = "3.5.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:26Z"
+
+[[check]]
+name = "tomlplusplus"
+version = "3.5.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:47Z"
+
+[[check]]
+name = "transwarp"
+version = "2.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:04Z"
+
+[[check]]
+name = "transwarp"
+version = "2.2.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:31Z"
+
+[[check]]
+name = "transwarp"
+version = "2.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:26Z"
+
+[[check]]
+name = "trantor"
+version = "1.5.29"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:08Z"
+
+[[check]]
+name = "trantor"
+version = "1.5.29"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:15Z"
+
+[[check]]
+name = "tree-sitter"
+version = "0.27.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:15Z"
+
+[[check]]
+name = "tree-sitter"
+version = "0.27.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:20Z"
+
+[[check]]
+name = "tree-sitter"
+version = "0.27.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:55:46Z"
+
+[[check]]
+name = "trianglemeshdistance"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:13Z"
+
+[[check]]
+name = "trianglemeshdistance"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:29Z"
+
+[[check]]
+name = "trianglemeshdistance"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:59Z"
+
+[[check]]
+name = "trompeloeil"
+version = "50.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:07Z"
+
+[[check]]
+name = "trompeloeil"
+version = "50.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:35Z"
+
+[[check]]
+name = "trompeloeil"
+version = "50.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:50Z"
+
+[[check]]
+name = "tsl-array-hash"
+version = "0.7.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:11Z"
+
+[[check]]
+name = "tsl-array-hash"
+version = "0.7.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:18Z"
+
+[[check]]
+name = "tsl-array-hash"
+version = "0.7.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:30Z"
+
+[[check]]
+name = "tsl-hat-trie"
+version = "0.7.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:17Z"
+
+[[check]]
+name = "tsl-hat-trie"
+version = "0.7.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:23Z"
+
+[[check]]
+name = "tsl-hat-trie"
+version = "0.7.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:55:51Z"
+
+[[check]]
+name = "tsl-hopscotch-map"
+version = "2.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:15Z"
+
+[[check]]
+name = "tsl-hopscotch-map"
+version = "2.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:33Z"
+
+[[check]]
+name = "tsl-hopscotch-map"
+version = "2.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:03Z"
+
+[[check]]
+name = "tsl-ordered-map"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:09Z"
+
+[[check]]
+name = "tsl-ordered-map"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:38Z"
+
+[[check]]
+name = "tsl-ordered-map"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:53Z"
+
+[[check]]
+name = "tsl-sparse-map"
+version = "0.7.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:12Z"
+
+[[check]]
+name = "tsl-sparse-map"
+version = "0.7.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:21Z"
+
+[[check]]
+name = "tsl-sparse-map"
+version = "0.7.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:33Z"
+
+[[check]]
+name = "tuplet"
+version = "2.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:18Z"
+
+[[check]]
+name = "tuplet"
+version = "2.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:26Z"
+
+[[check]]
+name = "tuplet"
+version = "2.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:55:54Z"
+
+[[check]]
+name = "type-safe"
+version = "0.2.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:17Z"
+
+[[check]]
+name = "type-safe"
+version = "0.2.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:38Z"
+
+[[check]]
+name = "type-safe"
+version = "0.2.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:08Z"
+
+[[check]]
+name = "uni-algo"
+version = "1.7.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:13Z"
+
+[[check]]
+name = "uni-algo"
+version = "1.7.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:43Z"
+
+[[check]]
+name = "uni-algo"
+version = "1.7.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:35:58Z"
+
+[[check]]
+name = "units"
+version = "3.6.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:23Z"
+
+[[check]]
+name = "units"
+version = "3.6.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:35Z"
+
+[[check]]
+name = "units"
+version = "3.6.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:30:49Z"
+
+[[check]]
+name = "unittest-cpp"
+version = "2.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:21Z"
+
+[[check]]
+name = "unittest-cpp"
+version = "2.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:36Z"
+
+[[check]]
+name = "unittest-cpp"
+version = "2.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:07Z"
+
+[[check]]
+name = "unordered-dense"
+version = "5.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:19Z"
+
+[[check]]
+name = "unordered-dense"
+version = "5.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:44Z"
+
+[[check]]
+name = "unordered-dense"
+version = "5.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:12Z"
+
+[[check]]
+name = "unqlite"
+version = "1.2.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:31Z"
+
+[[check]]
+name = "unqlite"
+version = "1.2.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:52Z"
+
+[[check]]
+name = "unqlite"
+version = "1.2.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:05Z"
+
+[[check]]
+name = "upa-url"
+version = "2.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:31Z"
+
+[[check]]
+name = "upa-url"
+version = "2.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:42Z"
+
+[[check]]
+name = "upa-url"
+version = "2.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:00Z"
+
+[[check]]
+name = "urdfdom-headers"
+version = "1.1.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:23Z"
+
+[[check]]
+name = "urdfdom-headers"
+version = "1.1.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:39:40Z"
+
+[[check]]
+name = "urdfdom-headers"
+version = "1.1.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:12Z"
+
+[[check]]
+name = "uriparser"
+version = "1.0.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:22Z"
+
+[[check]]
+name = "uriparser"
+version = "1.0.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:51Z"
+
+[[check]]
+name = "uriparser"
+version = "1.0.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:22Z"
+
+[[check]]
+name = "usearch"
+version = "2.25.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:34Z"
+
+[[check]]
+name = "usearch"
+version = "2.25.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:57Z"
+
+[[check]]
+name = "usearch"
+version = "2.25.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:12Z"
+
+[[check]]
+name = "usockets"
+version = "0.8.8"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:33Z"
+
+[[check]]
+name = "usockets"
+version = "0.8.8"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:45Z"
+
+[[check]]
+name = "usrsctp"
+version = "0.9.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T13:14:31Z"
+
+[[check]]
+name = "usrsctp"
+version = "0.9.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T13:14:41Z"
+
+[[check]]
+name = "usrsctp"
+version = "0.9.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T13:15:47Z"
+
+[[check]]
+name = "utf8proc"
+version = "2.12.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:24Z"
+
+[[check]]
+name = "utf8proc"
+version = "2.12.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:28:54Z"
+
+[[check]]
+name = "utf8proc"
+version = "2.12.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:17Z"
+
+[[check]]
+name = "utfcpp"
+version = "5.0.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:35Z"
+
+[[check]]
+name = "utfcpp"
+version = "5.0.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:00Z"
+
+[[check]]
+name = "utfcpp"
+version = "5.0.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:25Z"
+
+[[check]]
+name = "uthash"
+version = "2.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:34Z"
+
+[[check]]
+name = "uthash"
+version = "2.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:48Z"
+
+[[check]]
+name = "uthash"
+version = "2.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:15Z"
+
+[[check]]
+name = "uvw"
+version = "3.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:22:37Z"
+
+[[check]]
+name = "uvw"
+version = "3.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:07Z"
+
+[[check]]
+name = "uvw"
+version = "3.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:50Z"
+
+[[check]]
+name = "uwebsockets"
+version = "20.81.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:30Z"
+
+[[check]]
+name = "uwebsockets"
+version = "20.81.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:07Z"
+
+[[check]]
+name = "valijson"
+version = "1.1.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:37Z"
+
+[[check]]
+name = "valijson"
+version = "1.1.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:03Z"
+
+[[check]]
+name = "valijson"
+version = "1.1.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:23Z"
+
+[[check]]
+name = "variant-lite"
+version = "3.0.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:35Z"
+
+[[check]]
+name = "variant-lite"
+version = "3.0.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:51Z"
+
+[[check]]
+name = "variant-lite"
+version = "3.0.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:28Z"
+
+[[check]]
+name = "vc"
+version = "1.4.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:05Z"
+
+[[check]]
+name = "vc"
+version = "1.4.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:17Z"
+
+[[check]]
+name = "vc"
+version = "1.4.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:47Z"
+
+[[check]]
+name = "vectorclass"
+version = "2.2.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:32Z"
+
+[[check]]
+name = "vectorclass"
+version = "2.2.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:31:54Z"
+
+[[check]]
+name = "vincentlaucsb-classify-scalar"
+version = "1.1.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:39Z"
+
+[[check]]
+name = "vincentlaucsb-classify-scalar"
+version = "1.1.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:11Z"
+
+[[check]]
+name = "vincentlaucsb-classify-scalar"
+version = "1.1.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:27Z"
+
+[[check]]
+name = "visit-struct"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:36Z"
+
+[[check]]
+name = "visit-struct"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:05Z"
+
+[[check]]
+name = "visit-struct"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:30Z"
+
+[[check]]
+name = "vit-vit-ctpl"
+version = "0.0.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:06Z"
+
+[[check]]
+name = "vit-vit-ctpl"
+version = "0.0.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:54Z"
+
+[[check]]
+name = "vit-vit-ctpl"
+version = "0.0.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:51Z"
+
+[[check]]
+name = "vk-bootstrap"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:47Z"
+
+[[check]]
+name = "vk-bootstrap"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:35Z"
+
+[[check]]
+name = "vk-bootstrap"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:09Z"
+
+[[check]]
+name = "volk"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:42Z"
+
+[[check]]
+name = "volk"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:20Z"
+
+[[check]]
+name = "volk"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:34Z"
+
+[[check]]
+name = "vulkan-headers"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:38Z"
+
+[[check]]
+name = "vulkan-headers"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:09Z"
+
+[[check]]
+name = "vulkan-headers"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:33Z"
+
+[[check]]
+name = "vulkan-memory-allocator"
+version = "3.5.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:09Z"
+
+[[check]]
+name = "vulkan-memory-allocator"
+version = "3.5.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:48:59Z"
+
+[[check]]
+name = "vulkan-memory-allocator"
+version = "3.5.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:56Z"
+
+[[check]]
+name = "vulkan-utility-libraries"
+version = "1.4.363"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:56Z"
+
+[[check]]
+name = "vulkan-utility-libraries"
+version = "1.4.363"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:50Z"
+
+[[check]]
+name = "vulkan-utility-libraries"
+version = "1.4.363"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:23Z"
+
+[[check]]
+name = "wavpack"
+version = "5.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:29:48Z"
+
+[[check]]
+name = "wavpack"
+version = "5.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:29:33Z"
+
+[[check]]
+name = "wavpack"
+version = "5.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:56:58Z"
+
+[[check]]
+name = "wildcards"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:39Z"
+
+[[check]]
+name = "wildcards"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:11Z"
+
+[[check]]
+name = "wildcards"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:36Z"
+
+[[check]]
+name = "wildmidi"
+version = "0.4.6"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:12Z"
+
+[[check]]
+name = "wildmidi"
+version = "0.4.6"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:08Z"
+
+[[check]]
+name = "wildmidi"
+version = "0.4.6"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:04Z"
+
+[[check]]
+name = "xbyak"
+version = "7.28.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:58Z"
+
+[[check]]
+name = "xbyak"
+version = "7.28.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:40:55Z"
+
+[[check]]
+name = "xbyak"
+version = "7.28.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:27Z"
+
+[[check]]
+name = "xlsxio"
+version = "0.2.39"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:11Z"
+
+[[check]]
+name = "xlsxio"
+version = "0.2.39"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:30Z"
+
+[[check]]
+name = "xlsxio"
+version = "0.2.39"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:58:48Z"
+
+[[check]]
+name = "xsimd"
+version = "14.3.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:43Z"
+
+[[check]]
+name = "xsimd"
+version = "14.3.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:15Z"
+
+[[check]]
+name = "xsimd"
+version = "14.3.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:36:41Z"
+
+[[check]]
+name = "xtensor"
+version = "0.28.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:17Z"
+
+[[check]]
+name = "xtensor"
+version = "0.28.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:18Z"
+
+[[check]]
+name = "xtensor"
+version = "0.28.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:13Z"
+
+[[check]]
+name = "xtl"
+version = "0.8.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:17:59Z"
+
+[[check]]
+name = "xtl"
+version = "0.8.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:00Z"
+
+[[check]]
+name = "xtl"
+version = "0.8.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:32Z"
+
+[[check]]
+name = "xxhash"
+version = "0.8.4"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:13Z"
+
+[[check]]
+name = "xxhash"
+version = "0.8.4"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:32Z"
+
+[[check]]
+name = "xxhash"
+version = "0.8.4"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:58:50Z"
+
+[[check]]
+name = "yaml-cpp"
+version = "0.9.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:44:58Z"
+
+[[check]]
+name = "yaml-cpp"
+version = "0.9.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:34Z"
+
+[[check]]
+name = "yaml-cpp"
+version = "0.9.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:02Z"
+
+[[check]]
+name = "yoga"
+version = "3.2.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:29Z"
+
+[[check]]
+name = "yoga"
+version = "3.2.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:34Z"
+
+[[check]]
+name = "yoga"
+version = "3.2.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:29Z"
+
+[[check]]
+name = "yyjson"
+version = "0.13.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:18:11Z"
+
+[[check]]
+name = "yyjson"
+version = "0.13.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:10Z"
+
+[[check]]
+name = "yyjson"
+version = "0.13.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:32:50Z"
+
+[[check]]
+name = "z4kn4fein-semver"
+version = "0.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:15Z"
+
+[[check]]
+name = "z4kn4fein-semver"
+version = "0.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:37Z"
+
+[[check]]
+name = "z4kn4fein-semver"
+version = "0.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:58:55Z"
+
+[[check]]
+name = "zeromq"
+version = "4.3.5"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:45:35Z"
+
+[[check]]
+name = "zeromq"
+version = "4.3.5"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:42:40Z"
+
+[[check]]
+name = "zeromq"
+version = "4.3.5"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:38:55Z"
+
+[[check]]
+name = "zfp"
+version = "1.0.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:34Z"
+
+[[check]]
+name = "zfp"
+version = "1.0.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:42Z"
+
+[[check]]
+name = "zfp"
+version = "1.0.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:37Z"
+
+[[check]]
+name = "zlib"
+version = "1.4.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:18:14Z"
+
+[[check]]
+name = "zlib"
+version = "1.4.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:19Z"
+
+[[check]]
+name = "zlib"
+version = "1.4.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:00Z"
+
+[[check]]
+name = "zlib-ng"
+version = "2.3.3"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:32Z"
+
+[[check]]
+name = "zlib-ng"
+version = "2.3.3"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:30:56Z"
+
+[[check]]
+name = "zlib-ng"
+version = "2.3.3"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:59:34Z"
+
+[[check]]
+name = "zmij"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:45:39Z"
+
+[[check]]
+name = "zmij"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:42:45Z"
+
+[[check]]
+name = "zmij"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:39:00Z"
+
+[[check]]
+name = "zpp-bits"
+version = "4.7.7"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:36Z"
+
+[[check]]
+name = "zpp-bits"
+version = "4.7.7"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:46Z"
+
+[[check]]
+name = "zpp-bits"
+version = "4.7.7"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:41Z"
+
+[[check]]
+name = "zstd"
+version = "1.6.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:18:37Z"
+
+[[check]]
+name = "zstd"
+version = "1.6.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:45Z"
+
+[[check]]
+name = "zstd"
+version = "1.6.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:18Z"
+
+[[check]]
+name = "zstr"
+version = "1.2.0"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:30:37Z"
+
+[[check]]
+name = "zstr"
+version = "1.2.0"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:31:07Z"
+
+[[check]]
+name = "zstr"
+version = "1.2.0"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:59:50Z"
+
+[[check]]
+name = "zug"
+version = "0.1.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:45:40Z"
+
+[[check]]
+name = "zug"
+version = "0.1.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:42:47Z"
+
+[[check]]
+name = "zug"
+version = "0.1.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:39:04Z"
+
+[[check]]
+name = "zycore"
+version = "1.5.2"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:23:38Z"
+
+[[check]]
+name = "zycore"
+version = "1.5.2"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:49:50Z"
+
+[[check]]
+name = "zycore"
+version = "1.5.2"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:37:45Z"
+
+[[check]]
+name = "zydis"
+version = "4.1.1"
+platform = "linux-x86_64"
+ok = true
+checked = "2027-01-02T12:18:42Z"
+
+[[check]]
+name = "zydis"
+version = "4.1.1"
+platform = "macos-aarch64"
+ok = true
+checked = "2027-01-02T12:41:52Z"
+
+[[check]]
+name = "zydis"
+version = "4.1.1"
+platform = "windows-x86_64"
+ok = true
+checked = "2027-01-02T12:33:28Z"
