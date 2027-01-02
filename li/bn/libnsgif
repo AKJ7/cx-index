@@ -1,3 +1,4 @@
+# Its archive has test files with a colon in their names, which Windows doesn't allow.
 [[version]]
 version = "1.0.1"
 description = "GIF image decompression library written in C"
@@ -6,6 +7,7 @@ homepage = "https://www.netsurf-browser.org/projects/libnsgif/"
 build = "cmake"
 checksum = "sha256:b2880c32d92a168e1534301889872ddfce54f808a128085096b2a22373cf9e25"
 published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(not(windows))"]
 targets = ["libnsgif::libnsgif"]
 url = "https://github.com/netsurf-browser/libnsgif/archive/release/1.0.1.tar.gz"
 header = "nsgif.h"

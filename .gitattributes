@@ -1,0 +1,3 @@
+# The index has the checksum of every overlay file, so git must not change line endings at a checkout, as it does
+# on Windows by default.
+* -text

@@ -41,11 +41,18 @@ gh secret delete CX_INDEX_KEY
 
 ## Going live
 
-1. Release cx 1.7.0, and see that the tag `v1` of cortex exists: the workflows use it.
-2. `gh workflow enable publish.yml` and `gh workflow run publish.yml`.
-3. Check it on a machine without a cx configuration, with an empty cache: `cx search fmt`, then `cx add fmt` and
+cx 1.8.0 is released, and cortex's tag `v1`, which the workflows use, exists. What is left:
+
+1. Look through the `check` run of the first packages, the first one on macOS and Windows. Repair what fails, or
+   leave the system out with `platforms`. Until the index is published, nobody has the entries in a `cx.lock`, so
+   they can still be edited without a new revision. `cx index lint --changed-since` doesn't know that, and refuses
+   it for entries that are on `main`.
+2. Apply the rules for `main` from the [settings](#settings). The key is in the environment already.
+3. `gh workflow enable publish.yml` and `gh workflow run publish.yml`.
+4. Check it on a machine without a cx configuration, with an empty cache: `cx search fmt`, then `cx add fmt` and
    `cx build` in a new project.
-4. `gh workflow enable bump.yml`, and remove "Not launched yet" from the README.
+5. `gh workflow enable bump.yml`, and update the README: "Not launched yet", and what is said about macOS and
+   Windows.
 
 The index's URL is in the `cx.lock` of every project that uses it. Moving it needs a redirect from the old one.
 
@@ -56,6 +63,17 @@ section that says nobody here checked them; that list is as old as the last publ
 publish.yml` renews it). It isn't signed, and cx never reads it. "Also available in" on a package's page comes
 from its name and website; `.github/same.toml` has those that are called something else there. Publishing warns
 about lines in it that name nothing any more.
+
+To look at the website before it is published:
+
+```sh
+cx index site . public --url http://127.0.0.1:8000 --intro --repository https://github.com/AKJ7/cx-index
+python3 -m http.server 8000 --bind 127.0.0.1 --directory public
+```
+
+Then open <http://127.0.0.1:8000>. `public/` is ignored by git. This copy has no READMEs (`--readme` downloads
+every archive), no advisories (`--advisories <DIR>`, a checkout of cx-advisories) and nothing from Conan, vcpkg and
+xmake (`--outside <DIR>`). It is only for looking at: it isn't signed, and it has to be written again after a change.
 
 ## When something is reported
 

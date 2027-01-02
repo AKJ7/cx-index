@@ -1,5 +1,6 @@
 # vcpkg also has alsa, dbus, ibus, samplerate, vulkan, wayland, x11 as features; they are not offered here.
 # vcpkg's changes to the sources are left out: it builds without them.
+# On Windows, SDL.h renames the program's main, and SDL2main has the one that calls it.
 [[version]]
 version = "2.32.10"
 description = "Simple DirectMedia Layer is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D."
@@ -8,7 +9,7 @@ homepage = "https://www.libsdl.org/download-2.0.php"
 build = "cmake"
 checksum = "sha256:03f9d7c191a837525c9cda6406af2f2e48be02b5e7eb03d949cc9f1e9ca41c8b"
 published = "2026-12-31T18:00:00Z"
-targets = ["SDL2::SDL2"]
+targets = ["SDL2::SDL2main", "SDL2::SDL2"]
 url = "https://github.com/libsdl-org/SDL/archive/release-2.32.10.tar.gz"
 header = "SDL.h"
 options = { CMAKE_DISABLE_FIND_PACKAGE_Git = "ON", SDL_INSTALL_CMAKEDIR = "cmake", SDL_LIBC = "ON", SDL_LIBSAMPLERATE_SHARED = "OFF", SDL_TEST = "OFF" }

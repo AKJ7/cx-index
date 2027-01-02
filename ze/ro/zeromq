@@ -1,5 +1,6 @@
 # vcpkg also has curve, draft, sodium, websockets, websockets-secure as features; they are not offered here.
 # vcpkg's changes to the sources are left out: it builds without them.
+# With MSVC and Ninja, upstream's precompiled header is made by two rules, which Ninja refuses.
 [[version]]
 version = "4.3.5"
 description = "The ZeroMQ lightweight messaging kernel is a library which extends the standard socket interfaces with features traditionally provided by specialised messaging middleware products"
@@ -10,4 +11,4 @@ published = "2026-12-31T18:00:00Z"
 targets = ["libzmq-static"]
 url = "https://github.com/zeromq/libzmq/archive/v4.3.5.tar.gz"
 header = "zmq.h"
-options = { CMAKE_POLICY_VERSION_MINIMUM = "3.5", ENABLE_CURVE = "OFF", WITH_DOCS = "OFF", WITH_LIBBSD = "OFF", WITH_LIBSODIUM = "OFF" }
+options = { BUILD_SHARED = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5", ENABLE_CURVE = "OFF", ENABLE_PRECOMPILED = "OFF", WITH_DOCS = "OFF", WITH_LIBBSD = "OFF", WITH_LIBSODIUM = "OFF" }

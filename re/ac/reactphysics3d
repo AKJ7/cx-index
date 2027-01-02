@@ -1,4 +1,4 @@
-# vcpkg's changes to the sources are left out: it builds without them.
+# DefaultLogger.h includes <chrono>, which it uses: https://github.com/DanielChappuis/reactphysics3d/pull/421
 [[version]]
 version = "0.10.2"
 description = "Open source C++ physics engine library in 3D"
@@ -10,3 +10,6 @@ published = "2027-01-01T12:00:00Z"
 targets = ["ReactPhysics3D::reactphysics3d"]
 url = "https://github.com/DanielChappuis/reactphysics3d/archive/v0.10.2.tar.gz"
 header = "reactphysics3d/reactphysics3d.h"
+
+[version.overlay]
+"include/reactphysics3d/utils/DefaultLogger.h" = "sha256:f52945efb71bc1f4b714e68300e11855208cfac323ed404108144129effb1070"

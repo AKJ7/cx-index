@@ -10,6 +10,7 @@ published = "2027-01-01T12:00:00Z"
 targets = ["easyloggingpp::easyloggingpp"]
 url = "https://github.com/abumq/easyloggingpp/archive/v9.97.1.tar.gz"
 header = "easylogging++.h"
+link-all = false # the program defines el::base::elStorage, with INITIALIZE_EASYLOGGINGPP
 
 [version.overlay]
 "CMakeLists.txt" = "sha256:c3bf594ec9254a933ef4776f3418c019eb367c9d48a458dbbb2f4c60ea6dc8a3"

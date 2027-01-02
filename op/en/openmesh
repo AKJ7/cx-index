@@ -1,4 +1,5 @@
 # vcpkg's changes to the sources are left out: it builds without them.
+# src/OpenMesh/Core/CMakeLists.txt passes on _USE_MATH_DEFINES, which the headers want with MSVC.
 [[version]]
 version = "11.0.0"
 upstream-version = "11.0"
@@ -12,3 +13,6 @@ targets = ["OpenMeshCore"]
 url = "https://www.openmesh.org/media/Releases/11.0/OpenMesh-11.0.0.tar.gz"
 header = "OpenMesh/Core/Mesh/TriMesh_ArrayKernelT.hh"
 options = { BUILD_APPS = "OFF", VCI_COMMON_DO_NOT_COPY_POST_BUILD = "ON", VCI_NO_LIBRARY_INSTALL = "ON" }
+
+[version.overlay]
+"src/OpenMesh/Core/CMakeLists.txt" = "sha256:d59317e35c2c47741679de0f49869bea5e0118c908650f386c932a214f44674e"

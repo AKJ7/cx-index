@@ -1,6 +1,6 @@
 # Contributing to the index
 
-You need [cx](https://github.com/AKJ7/cortex) 1.7.0 or newer, git, a C++ compiler, and a checkout of
+You need [cx](https://github.com/AKJ7/cortex) 1.8.0 or newer, git, a C++ compiler, and a checkout of
 [vcpkg](https://github.com/microsoft/vcpkg) or
 [conan-center-index](https://github.com/conan-io/conan-center-index) to import from.
 
@@ -17,8 +17,8 @@ cx index lint --changed-since origin/main        # what is missing or wrong
 cx index check <NAME>                            # builds it as a user would
 ```
 
-Open a pull request with **one package**. It is built on Linux, macOS and Windows. Dependencies that the index
-doesn't have yet go first, each in a pull request of its own.
+Open a pull request with **one package**. It is built on Linux (GCC and Clang), macOS and Windows. Dependencies
+that the index doesn't have yet go first, each in a pull request of its own.
 
 ## What can be listed
 
@@ -59,7 +59,18 @@ for a version nobody should use any more.
 
 ## When a library doesn't build as it is
 
-Use the first of these that works:
+Common causes that need no overlay:
+
+- **"Compatibility with CMake < 3.5 has been removed":** add `CMAKE_POLICY_VERSION_MINIMUM = "3.5"` to `options`.
+- **The header isn't found:** name the right one in `header`. If upstream's target doesn't pass on its include
+  directory, it does need an overlay.
+- **The library needs a newer standard than C++17:** set `language = "c++"` and, for example, `standard = 20`.
+- **CMake downloads something** (`FetchContent`, CPM, a git clone): turn it off in `options`, and list the library
+  as a dependency. Nobody checks such downloads, and they fail offline.
+- **Files are missing that upstream has as git submodules:** GitHub's archive of a tag leaves them out. Look for a
+  release file that upstream uploaded.
+
+Else use the first of these that works:
 
 1. **Upstream's CMake with `options`.**
 2. **An overlay `CMakeLists.txt` that points at upstream's,** when that one is in a subdirectory.
@@ -67,6 +78,11 @@ Use the first of these that works:
 3. **An overlay `cx.toml`** (with `build = "cx"`), when upstream has no CMake or users need features.
    [`xxhash`](xx/ha/xxhash) is an example.
 4. **Changed sources,** only for a fix that upstream has accepted.
+
+`cx index overlay <NAME>` writes the `CMakeLists.txt` of a library that has none, and brings the entry's checksums
+up to date after you edited an overlay. If your overlay lists the library's source files itself, `cx index check`
+links all of them and names what nothing defines, so a missing file is found. If users have to define such a symbol
+themselves, set `link-all = false` in the entry, with a comment that says which.
 
 Every overlay is copied for each new version, so keep it small. Say in a comment why it is needed, with a link to
 upstream's issue if there is one. Leave out patches that only matter to vcpkg, such as those for install paths.

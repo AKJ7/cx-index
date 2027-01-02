@@ -1,5 +1,5 @@
 # This is the protocol alone, without the TCP module that needs OpenSSL.
-# vcpkg's changes to the sources are left out: it builds without them.
+# message.h has vcpkg's fix for the macros min and max of windows.h.
 [[version]]
 version = "4.3.27"
 description = "AMQP-CPP is a C++ library for communicating with a RabbitMQ message broker"
@@ -11,3 +11,6 @@ targets = ["amqpcpp"]
 url = "https://github.com/CopernicaMarketingSoftware/AMQP-CPP/archive/v4.3.27.tar.gz"
 header = "amqpcpp.h"
 options = { AMQP-CPP_BUILD_EXAMPLES = "OFF", AMQP-CPP_BUILD_SHARED = "OFF", AMQP-CPP_LINUX_TCP = "OFF", CMAKE_POLICY_VERSION_MINIMUM = "3.5" }
+
+[version.overlay]
+"include/amqpcpp/message.h" = "sha256:506889ae93578489044bb739261bf592308d4d5f5e792d15bd58d7becd9c10d7"

@@ -15,4 +15,4 @@ header = "SDL_mixer.h"
 sdl2 = "^2.32.10"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:be7d066f6429facc9b7cf6b6574c4175fd4302795951a4365a682da5a188d8a8"
+"CMakeLists.txt" = "sha256:77867241059a79bbbabd7de73b17860af0fe615cde2a81ea9fd896ef71093138"

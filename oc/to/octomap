@@ -9,4 +9,4 @@ published = "2027-01-01T12:00:00Z"
 targets = ["octomap::octomap"]
 url = "https://github.com/OctoMap/octomap/archive/v2.0.1.tar.gz"
 header = "octomap/octomap.h"
-options = { BUILD_DYNAMICETD3D_SUBPROJECT = "OFF", BUILD_OCTOVIS_SUBPROJECT = "OFF", BUILD_TESTING = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Doxygen = "ON", OCTOMAP_OMP = "OFF" }
+options = { BUILD_DYNAMICETD3D_SUBPROJECT = "OFF", BUILD_OCTOVIS_SUBPROJECT = "OFF", BUILD_SHARED_LIBS = "OFF", BUILD_TESTING = "OFF", CMAKE_DISABLE_FIND_PACKAGE_Doxygen = "ON", OCTOMAP_OMP = "OFF" }

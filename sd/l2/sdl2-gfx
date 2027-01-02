@@ -14,4 +14,4 @@ header = "SDL2_gfxPrimitives.h"
 sdl2 = "^2.32.10"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:97e7e1ad78c6e8ff9f5ee08505ee6069675ba1397b4763b811ff22067035d4fc"
+"CMakeLists.txt" = "sha256:2aa281d3dd4fe0b68066a31c5be1a9bbb415322bba4d19999db0a19a0b7a64cf"

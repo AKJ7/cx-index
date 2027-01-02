@@ -6,7 +6,8 @@ name: results
 on:
   push:
     branches: [main]
-    paths: ["[0-9]/**", "??/**", "scopes/**"]
+    # Entries are `3/f/fmt`, `2/h3` or `sp/dl/spdlog`. `?` doesn't stand for a character in these patterns.
+    paths: ["[0-9]/**", "*/*/*", "scopes/**", "!.github/**"]
   schedule:
     - cron: "41 4 * * 6"
   workflow_dispatch:
@@ -31,6 +32,11 @@ jobs:
         with:
           fetch-depth: 0
       - uses: AKJ7/cortex/setup-cx@v1
+      # Object files of a deep source tree would have paths longer than the 260 characters that MSVC can open.
+      - if: runner.os == 'Windows'
+        run: |
+          mkdir -p /d/t
+          printf '%s\n' 'TMP=D:\t' 'TEMP=D:\t' >> "$GITHUB_ENV"
       - env:
           BEFORE: ${{ github.event.before }}
           SHARD: ${{ matrix.shard }}/4

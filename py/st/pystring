@@ -8,3 +8,4 @@ published = "2027-01-01T12:00:00Z"
 targets = ["pystring"]
 url = "https://github.com/imageworks/pystring/archive/v1.2.0.tar.gz"
 header = "pystring.h"
+options = { BUILD_SHARED_LIBS = "OFF" }

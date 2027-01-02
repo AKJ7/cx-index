@@ -64,6 +64,11 @@ jobs:
         run: |
           mkdir -p ~/.config/cx
           printf '[toolchain]\ncompiler = "%s"\n' "${{ matrix.compiler }}" >> ~/.config/cx/config.toml
+      # Object files of a deep source tree would have paths longer than the 260 characters that MSVC can open.
+      - if: runner.os == 'Windows'
+        run: |
+          mkdir -p /d/t
+          printf '%s\n' 'TMP=D:\t' 'TEMP=D:\t' >> "$GITHUB_ENV"
       - run: cx index check --changed-since "$BASE" --shard "${{ matrix.shard }}" --feature-sets
 
   # What will use the new versions. A failure is worth a look, but isn't this change's fault alone.

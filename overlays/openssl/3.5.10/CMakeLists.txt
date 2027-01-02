@@ -29,14 +29,13 @@ add_custom_command(OUTPUT "${dir}/libssl.a" "${dir}/libcrypto.a"
     COMMAND "${OPENSSL_MAKE}" -s "-j${cores}" build_libs
     WORKING_DIRECTORY "${dir}" COMMENT "Building OpenSSL" VERBATIM)
 add_custom_target(openssl_build DEPENDS "${dir}/libssl.a" "${dir}/libcrypto.a")
-# With -l instead of a path, cx 1.7 puts them behind every library that uses them, which static linking needs.
 foreach(name crypto ssl)
-    add_library(openssl_${name} INTERFACE IMPORTED GLOBAL)
+    add_library(openssl_${name} STATIC IMPORTED GLOBAL)
+    set_target_properties(openssl_${name} PROPERTIES IMPORTED_LOCATION "${dir}/lib${name}.a")
     target_include_directories(openssl_${name} INTERFACE "${dir}/include" "${CMAKE_CURRENT_SOURCE_DIR}/include")
     add_dependencies(openssl_${name} openssl_build)
 endforeach()
-target_link_libraries(openssl_crypto INTERFACE "-L${dir}" -lcrypto Threads::Threads ${CMAKE_DL_LIBS})
-target_link_libraries(openssl_ssl INTERFACE "-L${dir}" -lssl)
+target_link_libraries(openssl_crypto INTERFACE Threads::Threads ${CMAKE_DL_LIBS})
 target_link_libraries(openssl_ssl INTERFACE openssl_crypto)
 add_library(OpenSSL::Crypto ALIAS openssl_crypto)
 add_library(OpenSSL::SSL ALIAS openssl_ssl)

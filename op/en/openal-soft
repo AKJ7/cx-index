@@ -1,7 +1,8 @@
 # On Linux it plays sound only if the development files of ALSA, PulseAudio or PipeWire are installed where it is built.
 # HAVE_WFUNCTION_EFFECTS turns off a check of upstream's own code that fails with Clang and GCC's standard library.
 # vcpkg has pipewire, pulseaudio as features; they can't be switched on or off here.
-# vcpkg's changes to the sources are left out: it builds without them.
+# vcpkg's changes to the sources are left out. alc.cpp has one line of upstream's fix for MSVC 14.52:
+# https://github.com/kcat/openal-soft/issues/1303
 [[version]]
 version = "1.25.2"
 description = "OpenAL Soft is an LGPL-licensed, cross-platform, software implementation of the OpenAL 3D audio API."
@@ -13,3 +14,6 @@ targets = ["OpenAL::OpenAL"]
 url = "https://github.com/kcat/openal-soft/archive/1.25.2.tar.gz"
 header = "AL/al.h"
 options = { ALSOFT_BACKEND_JACK = "OFF", ALSOFT_BACKEND_OBOE = "OFF", ALSOFT_BACKEND_OSS = "OFF", ALSOFT_BACKEND_PORTAUDIO = "OFF", ALSOFT_BACKEND_SNDIO = "OFF", ALSOFT_BACKEND_SOLARIS = "OFF", ALSOFT_BACKEND_WAVE = "ON", ALSOFT_BACKEND_WINMM = "OFF", ALSOFT_EMBED_HRTF_DATA = "ON", ALSOFT_ENABLE_MODULES = "OFF", ALSOFT_EXAMPLES = "OFF", ALSOFT_INSTALL = "OFF", ALSOFT_INSTALL_AMBDEC_PRESETS = "OFF", ALSOFT_INSTALL_CONFIG = "OFF", ALSOFT_INSTALL_HRTF_DATA = "OFF", ALSOFT_NO_CONFIG_UTIL = "ON", ALSOFT_RTKIT = "OFF", ALSOFT_TESTS = "OFF", ALSOFT_UPDATE_BUILD_VERSION = "OFF", ALSOFT_UTILS = "OFF", HAVE_WFUNCTION_EFFECTS = "OFF", LIBTYPE = "STATIC" }
+
+[version.overlay]
+"alc/alc.cpp" = "sha256:0eb14be6b72bbadc40139f3eac43a0b065d49a390cf28b0ac41f9f5aec4a92f7"

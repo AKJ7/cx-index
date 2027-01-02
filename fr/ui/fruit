@@ -1,4 +1,5 @@
-# Clang refuses its headers, so it doesn't build with Xcode's compiler.
+# normalized_component_storage_holder.h and .cpp are upstream's from after 3.7.1, which Clang accepts:
+# https://github.com/google/fruit/commit/ad1597aaedc408c8a9f403231939b774c74b930b
 [[version]]
 version = "3.7.1"
 description = "Fruit, a dependency injection framework for C++ by Google"
@@ -6,10 +7,11 @@ license = "Apache-2.0"
 build = "cmake"
 checksum = "sha256:ed4c6b7ebfbf75e14a74e21eb74ce2703b8485bfc9e660b1c36fb7fe363172d0"
 published = "2027-01-01T18:00:00Z"
-platforms = ["cfg(not(target_os = \"macos\"))"]
 targets = ["fruit"]
 url = "https://github.com/google/fruit/archive/v3.7.1.tar.gz"
 header = "fruit/fruit.h"
 
 [version.overlay]
 "CMakeLists.txt" = "sha256:4a140dfe3abc9eea1375eebd8e6e151f8aa276cdd1230afb854e4765c7166062"
+"include/fruit/impl/normalized_component_storage/normalized_component_storage_holder.h" = "sha256:d7c6af08008239751b32179b9a3f319296ee7bf4cff2b7dad81ff699a95c630d"
+"src/normalized_component_storage_holder.cpp" = "sha256:94cf1b508e25f7996e4088840a5b737bb76d488aeed5d875a999e3fe0026b3b6"

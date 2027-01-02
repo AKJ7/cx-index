@@ -15,4 +15,4 @@ url = "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/opens
 header = "openssl/ssl.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:82e25925755eb9e035b6febdfb03c9f96225679b246def6861bebf64f5b4a81f"
+"CMakeLists.txt" = "sha256:035f0ec5b423edc91ef993c969d31827ab6e663b6dd94b9e08171ba50c198651"

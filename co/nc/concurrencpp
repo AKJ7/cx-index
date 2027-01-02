@@ -1,4 +1,4 @@
-# vcpkg's changes to the sources are left out: it builds without them.
+# Two headers have vcpkg's fix: they use <string> and <chrono> without including them.
 [[version]]
 version = "0.1.7"
 description = "concurrencpp is a tasking library for C++ allowing developers to write highly concurrent applications easily and safely by using tasks, executors and coroutines."
@@ -11,3 +11,7 @@ published = "2027-01-01T12:00:00Z"
 targets = ["concurrencpp::concurrencpp"]
 url = "https://github.com/David-Haim/concurrencpp/archive/v.0.1.7.tar.gz"
 header = "concurrencpp/concurrencpp.h"
+
+[version.overlay]
+"include/concurrencpp/results/impl/shared_result_state.h" = "sha256:d2d6231212c9944ac6e9ee0fdae025e41ff72e89e386f18bbe7a3d4cc058b44f"
+"include/concurrencpp/threads/thread.h" = "sha256:61998315551471d2ff7b6725ab317bc579fb8eccf6298116866693e9b981eb6a"

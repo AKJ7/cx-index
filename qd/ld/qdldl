@@ -1,3 +1,4 @@
+# Only the static library: with MSVC, both would write qdldl.lib.
 [[version]]
 version = "0.1.9"
 description = "A free LDL factorisation routine"
@@ -6,7 +7,7 @@ homepage = "https://osqp.org/"
 build = "cmake"
 checksum = "sha256:7d1285b2db15cf2730dc83b3d16ed28412f558591108cca4f28d4438bf72ceed"
 published = "2027-01-01T12:00:00Z"
-targets = ["qdldl"]
+targets = ["qdldlstatic"]
 url = "https://github.com/osqp/qdldl/archive/v0.1.9.tar.gz"
 header = "qdldl.h"
-options = { QDLDL_BUILD_DEMO_EXE = "OFF" }
+options = { QDLDL_BUILD_DEMO_EXE = "OFF", QDLDL_BUILD_SHARED_LIB = "OFF" }

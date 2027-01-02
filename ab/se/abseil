@@ -1,4 +1,5 @@
 # vcpkg's changes to the sources are left out: it builds without them.
+# MSVC compiles C++14 by default, which abseil refuses. 17 is what GCC and Clang use by default.
 [[version]]
 version = "20260817.0.0"
 upstream-version = "20260817.0"
@@ -10,4 +11,4 @@ published = "2026-12-31T18:00:00Z"
 targets = ["absl::base", "absl::strings", "absl::status", "absl::statusor", "absl::flat_hash_map", "absl::flat_hash_set", "absl::synchronization", "absl::time", "absl::hash", "absl::span", "absl::optional", "absl::log", "absl::check", "absl::random_random", "absl::str_format", "absl::any_invocable", "absl::cord"]
 url = "https://github.com/abseil/abseil-cpp/archive/20260817.0.tar.gz"
 header = "absl/strings/str_cat.h"
-options = { ABSL_BUILD_TESTING = "OFF", ABSL_BUILD_TEST_HELPERS = "OFF", ABSL_PROPAGATE_CXX_STD = "ON" }
+options = { ABSL_BUILD_TESTING = "OFF", ABSL_BUILD_TEST_HELPERS = "OFF", ABSL_PROPAGATE_CXX_STD = "ON", CMAKE_CXX_STANDARD = "17" }
