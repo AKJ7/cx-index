@@ -8,4 +8,6 @@ published = "2027-01-01T18:00:00Z"
 targets = ["nonstd::observer-ptr-lite"]
 url = "https://github.com/martinmoene/observer-ptr-lite/archive/v0.4.0.tar.gz"
 header = "nonstd/observer_ptr.hpp"
-options = { NSOP_OPT_BUILD_EXAMPLES = "OFF", NSOP_OPT_BUILD_TESTS = "OFF" }
+
+[version.overlay]
+"CMakeLists.txt" = "sha256:13f9011ab0ccd9b37b6a347b348fcbfe64e34fa4755d93868082b1ec13fda3b0"

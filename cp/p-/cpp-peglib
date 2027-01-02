@@ -10,4 +10,4 @@ url = "https://github.com/yhirose/cpp-peglib/archive/v1.32.0.tar.gz"
 header = "peglib.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:08b8d2a260e6753ee3c6f2cc601f2a19d771efc8bee964b831503cb87d9100fa"
+"CMakeLists.txt" = "sha256:659209ff512f344dc20da7df8d961657c0e6ca3d1654a252d75c60b9a34db12f"

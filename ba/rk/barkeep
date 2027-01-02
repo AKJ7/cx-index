@@ -10,4 +10,4 @@ url = "https://github.com/oir/barkeep/archive/v0.1.6.tar.gz"
 header = "barkeep/barkeep.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:eeb5aa9a55b356d8e693f2eae22f5cad24b8bfdd2114165ecef48a7c7a542173"
+"CMakeLists.txt" = "sha256:9c832628f8127768350d4f05b8c5f49439f68a722f1442eea5a23325dd7f64ba"

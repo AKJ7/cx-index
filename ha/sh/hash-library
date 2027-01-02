@@ -11,4 +11,4 @@ targets = ["hash-library"]
 url = "https://github.com/stbrumme/hash-library/archive/hash_library_v8.tar.gz"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:32311a926464b3bd4608c60705e3631195d8d3dec600b602196a94458bddfb49"
+"CMakeLists.txt" = "sha256:4d88d6eb622abe2a6aec95872ef2736232c8d38b90d0b4979c3069bd4de6d0ea"

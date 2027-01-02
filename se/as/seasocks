@@ -1,5 +1,5 @@
 # vcpkg has zlib as features; they can't be switched on or off here.
-# vcpkg supports it on: !osx & !android
+# Upstream refuses Apple's systems.
 [[version]]
 version = "1.4.6"
 description = "Simple, small, C++ embeddable webserver with WebSockets support"
@@ -7,6 +7,7 @@ license = "BSD-2-Clause"
 build = "cmake"
 checksum = "sha256:fc69636ce1205d338d4c02784333b04cd774fa368843fcf9f4fe6f8530a2cd67"
 published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(not(target_os = \"macos\"))"]
 targets = ["Seasocks::seasocks"]
 url = "https://github.com/mattgodbolt/seasocks/archive/v1.4.6.tar.gz"
 header = "seasocks/Server.h"

@@ -13,4 +13,4 @@ url = "https://github.com/google/perfetto/archive/v53.0.tar.gz"
 header = "perfetto.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:29e53c3e2004623bba3a056c53eef774d2c6f8efb23d53662aa3fbe97f33983b"
+"CMakeLists.txt" = "sha256:c30263048242eaa3912042a6779778e2eeca17568b6ba78b38683246971351fa"

@@ -10,4 +10,4 @@ url = "https://github.com/kosma/minmea/archive/v1.0.0.tar.gz"
 header = "minmea.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:8dedd7e0fe5a497b7778e48217cd5a70f3048dd45b3eb5f0517e041a93b4179e"
+"CMakeLists.txt" = "sha256:1c3480ec152965d755545ae211439fb724d50da39a728b33c4a8bc1ae51d2bf5"

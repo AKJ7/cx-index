@@ -11,4 +11,4 @@ url = "https://github.com/sctplab/usrsctp/archive/0.9.5.0.tar.gz"
 header = "usrsctp.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:23cadf8183a750f8f5b2ffbc9002de2391a31d52daf10cf00c44e9dcb9cb7cac"
+"CMakeLists.txt" = "sha256:992eefc2d10d229d7a3d777dded916ee635a7eff0682551d4ce901e3c47e0520"

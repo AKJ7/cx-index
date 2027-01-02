@@ -22,6 +22,11 @@ set(SRCS
 )
 
 add_library(hash-library ${SRCS})
+if(APPLE)
+    # macOS has no endian.h. Without its macros, the sources assume little endian, which is right there.
+    file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/compat/endian.h" "")
+    target_include_directories(hash-library PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/compat")
+endif()
 
 target_include_directories(hash-library PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}> $<INSTALL_INTERFACE:include/hash-library>)
 

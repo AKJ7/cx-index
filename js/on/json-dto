@@ -1,3 +1,4 @@
+# pub.hpp includes <string>, which it uses and MSVC's other headers don't bring.
 [[version]]
 version = "0.3.4"
 description = "A small header-only library for converting data between json representation and c++ structs."
@@ -14,3 +15,4 @@ rapidjson = "*"
 
 [version.overlay]
 "CMakeLists.txt" = "sha256:299ac72dfc65d9e109baf1e08a82d7d5147777b660fe978bc799895d4d7456ba"
+"dev/json_dto/pub.hpp" = "sha256:8feaef65df5075801d882fd835de5b2796e408d30fd180210cc3926b599d67b3"

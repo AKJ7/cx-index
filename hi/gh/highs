@@ -1,4 +1,5 @@
 # vcpkg has extras as features; they can't be switched on or off here.
+# With link-time optimization, which upstream turns on in release builds, it doesn't link with GCC 15.
 # vcpkg's changes to the sources are left out: it builds without them.
 [[version]]
 version = "1.16.1"
@@ -11,4 +12,4 @@ published = "2027-01-01T18:00:00Z"
 targets = ["highs::highs"]
 url = "https://github.com/ERGO-Code/HiGHS/archive/v1.16.1.tar.gz"
 header = "highs/Highs.h"
-options = { BUILD_CXX_EXE = "OFF", BUILD_EXAMPLES = "OFF", BUILD_SHARED_EXTRAS_LIB = "OFF", BUILD_TESTING = "OFF", CMAKE_REQUIRE_FIND_PACKAGE_ZLIB = "ON", CSHARP = "OFF", CUPDLP_GPU = "OFF", FAST_BUILD = "ON", FORTRAN = "OFF", HIPO = "OFF", ZLIB = "OFF" }
+options = { BUILD_CXX_EXE = "OFF", BUILD_EXAMPLES = "OFF", BUILD_SHARED_EXTRAS_LIB = "OFF", BUILD_TESTING = "OFF", CMAKE_INTERPROCEDURAL_OPTIMIZATION = "OFF", CMAKE_REQUIRE_FIND_PACKAGE_ZLIB = "ON", CSHARP = "OFF", CUPDLP_GPU = "OFF", FAST_BUILD = "ON", FORTRAN = "OFF", HIPO = "OFF", ZLIB = "OFF" }

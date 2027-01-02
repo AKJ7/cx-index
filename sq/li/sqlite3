@@ -11,4 +11,4 @@ url = "https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz"
 header = "sqlite3.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:afbb99215768eba8f30f4b352a84f5b0974024c1c580851be4b890308037570b"
+"CMakeLists.txt" = "sha256:4f4ec975b5051c32b9196e5bfec2d761a7023e119b770d71d2d8b81b009864e3"

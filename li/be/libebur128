@@ -10,4 +10,4 @@ url = "https://github.com/jiixyj/libebur128/archive/v1.2.6.tar.gz"
 header = "ebur128.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:161dbdb066a1b47de017975c04e4e437f1b8b6e6b4b3abe51f9a869741519245"
+"CMakeLists.txt" = "sha256:a8da3913f135cd6c402292256bd230c31baa15d9f9bf7f64f2f6197be4b26e43"

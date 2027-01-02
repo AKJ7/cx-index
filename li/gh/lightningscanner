@@ -1,4 +1,4 @@
-# vcpkg supports it on: !arm
+# It uses SSE and AVX2, which only x86 has.
 [[version]]
 version = "1.0.2"
 description = "A lightning-fast memory signature/pattern scanner, capable of scanning gigabytes of data per second."
@@ -7,6 +7,7 @@ homepage = "https://localcc.github.io/LightningScanner/"
 build = "cmake"
 checksum = "sha256:09d2f0d8b84e64542bce6096922efb8c7a6683038f2f11321931928a815055ac"
 published = "2027-01-01T18:00:00Z"
+platforms = ["cfg(any(target_arch = \"x86\", target_arch = \"x86_64\"))"]
 targets = ["LightningScanner"]
 url = "https://github.com/localcc/LightningScanner/archive/v1.0.2.tar.gz"
 header = "LightningScanner/LightningScanner.hpp"

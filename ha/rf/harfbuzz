@@ -14,4 +14,4 @@ header = "hb.h"
 freetype = "^2.15.0"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:4092426e175e6933d860fea8b123265d523d58044b651164bae2156d98d15ecf"
+"CMakeLists.txt" = "sha256:881040e384ae1daa7559a9a99ce52b4d30869577c9fcc72657cc7a3e61d0b128"

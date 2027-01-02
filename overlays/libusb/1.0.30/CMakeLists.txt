@@ -11,6 +11,8 @@ if(WIN32)
     target_sources(libusb PRIVATE ${dir}/os/events_windows.c ${dir}/os/threads_windows.c ${dir}/os/windows_common.c
         ${dir}/os/windows_hotplug.c ${dir}/os/windows_usbdk.c ${dir}/os/windows_winusb.c)
     target_include_directories(libusb PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/msvc")
+    target_compile_definitions(libusb PRIVATE LIBUSB_WINDOWS_HOTPLUG)
+    target_link_libraries(libusb PUBLIC user32)
 elseif(APPLE)
     target_sources(libusb PRIVATE ${dir}/os/events_posix.c ${dir}/os/threads_posix.c ${dir}/os/darwin_usb.c)
     target_include_directories(libusb PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/Xcode")

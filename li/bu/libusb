@@ -11,4 +11,4 @@ url = "https://github.com/libusb/libusb/archive/v1.0.30.tar.gz"
 header = "libusb.h"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:f09b1493d3586d41850518c941e0bd93617292e8b30fcc5173b877dc15000379"
+"CMakeLists.txt" = "sha256:92e7674d9a755dc011e15b83d568c039e4ce7b928cfa2aed0b1efb9b9657d6c3"
