@@ -15,4 +15,4 @@ header = "SDL_image.h"
 sdl2 = "^2.32.10"
 
 [version.overlay]
-"CMakeLists.txt" = "sha256:e96e7ea5fe1b9e2120c97d85243e3a937007a66c766bb7ea5c439eb516097fdd"
+"CMakeLists.txt" = "sha256:af1b05ccf7d732431168cc39c5c72a554208e08d0e250db961b4597415c26df3"
