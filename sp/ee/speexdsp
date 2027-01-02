@@ -1,13 +1,14 @@
+# The release file is on a mirror whose certificate cx refuses on macOS. This archive of the tag has the same sources.
 [[version]]
 version = "1.2.1"
 description = "A patent-free, Open Source/Free Software DSP library."
 license = "BSD-3-Clause"
 homepage = "https://speex.org/"
 build = "cmake"
-checksum = "sha256:8c777343e4a6399569c72abc38a95b24db56882c83dbdb6c6424a5f4aeb54d3d"
+checksum = "sha256:d17ca363654556a4ff1d02cc13d9eb1fc5a8642c90b40bd54ce266c3807b91a7"
 published = "2027-01-01T12:00:00Z"
 targets = ["speexdsp::speexdsp"]
-url = "https://ftp.osuosl.org/pub/xiph/releases/speex/speexdsp-1.2.1.tar.gz"
+url = "https://github.com/xiph/speexdsp/archive/SpeexDSP-1.2.1.tar.gz"
 header = "speex/speex_preprocess.h"
 
 [version.overlay]
